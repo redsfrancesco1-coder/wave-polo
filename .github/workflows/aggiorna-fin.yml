@@ -7,19 +7,39 @@ on:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+
       - run: npm install --ignore-scripts
-      - run: node scripts/update-fin.mjs
-      - uses: actions/upload-artifact@v4
+
+      - name: Aggiorna dati FIN
+        run: node scripts/update-fin.mjs
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
         with:
-          name: dati-fin
-          path: public/data/fin-a1-maschile.json
+          path: './public'
+
+      - name: Pubblica WAVE POLO
+        id: deployment
+        uses: actions/deploy-pages@v5
