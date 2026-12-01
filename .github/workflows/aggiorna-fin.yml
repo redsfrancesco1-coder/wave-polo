@@ -1,4 +1,4 @@
-name: Verifica aggiornamento FIN
+name: Aggiornamento automatico FIN
 
 on:
   workflow_dispatch:
@@ -9,18 +9,17 @@ permissions:
   contents: read
 
 jobs:
-  verifica:
+  aggiorna:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
-      - name: Scarica progetto
-        uses: actions/checkout@v4
-      - name: Prepara Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Installa dipendenze
-        run: npm install --ignore-scripts
-      - name: Test connessione FIN
-        run: |
-          node --input-type=module -e "import { loadOfficial } from './netlify/server/fin.mjs'; const d = await loadOfficial({view:'classifica',round:1}); if (!d.standings.length) throw Error('Classifica vuota'); console.log('FIN raggiungibile - squadre:',d.standings.length);"
+      - run: npm install --ignore-scripts
+      - run: node scripts/update-fin.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dati-fin
+          path: public/data/fin-a1-maschile.json
