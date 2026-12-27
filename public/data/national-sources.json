@@ -1,0 +1,83 @@
+[
+  {
+    "id": "a1f",
+    "league": "a1f",
+    "group": "Unico",
+    "title": "Regular Season Campionato A1 femminile 2026-2027",
+    "teams": 10,
+    "rounds": 18,
+    "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a1-femminile/2026-2027-pn-f/regular-season-pn-f-2026-2027.html"
+  },
+  {
+    "id": "a2m-nord",
+    "league": "a2m",
+    "group": "Nord",
+    "title": "Regular Season Campionato A2 maschile Girone Nord",
+    "teams": 12,
+    "rounds": 22,
+    "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a2-maschile/2026-2027-a2m/pn-a2-m-regular-season-2026-2027/a2m-girone-nord-2026-2027.html"
+  },
+  {
+    "id": "a2f-nord",
+    "league": "a2f",
+    "group": "Nord",
+    "title": "Regular Season Campionato A2 femminile - girone nord - 2026-2027",
+    "teams": 8,
+    "rounds": 14,
+    "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a2-femminile/2026-2027-a2f/pn-a2-f-regular-season-2026-2027/girone-nord-a2f-2026-2027.html"
+  },
+  {
+    "id": "a2m-sud",
+    "league": "a2m",
+    "group": "Sud",
+    "title": "Regular Season Campionato A2 maschile Girone Sud",
+    "teams": 12,
+    "rounds": 22,
+    "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a2-maschile/2026-2027-a2m/pn-a2-m-regular-season-2026-2027/a2m-girone-sud-2026-2027.html"
+  },
+  {
+    "id": "a2f-sud",
+    "league": "a2f",
+    "group": "Sud",
+    "title": "Regular Season Campionato A2 femminile - girone sud - 2026-2027",
+    "teams": 8,
+    "rounds": 14,
+    "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a2-femminile/2026-2027-a2f/pn-a2-f-regular-season-2026-2027/girone-sud-a2f-2026-2027.html"
+  },
+  {
+    "id": "bm-1",
+    "league": "bm",
+    "group": "1",
+    "title": "Regular Season Campionato B maschile - Girone 1 - 2026-2027",
+    "teams": 10,
+    "rounds": 18,
+    "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-b-maschile/pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027-girone-1.html"
+  },
+  {
+    "id": "bm-2",
+    "league": "bm",
+    "group": "2",
+    "title": "Regular Season Campionato B maschile - Girone 2 - 2026-2027",
+    "teams": 10,
+    "rounds": 18,
+    "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-b-maschile/pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027-girone-2.html"
+  },
+  {
+    "id": "bm-3",
+    "league": "bm",
+    "group": "3",
+    "title": "Regular Season Campionato B maschile - Girone 3 - 2026-2027",
+    "teams": 10,
+    "rounds": 18,
+    "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-b-maschile/pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027-girone-3.html"
+  },
+  {
+    "id": "bm-4",
+    "league": "bm",
+    "group": "4",
+    "title": "Regular Season Campionato B maschile - Girone 4 - 2026-2027",
+    "teams": 10,
+    "rounds": 18,
+    "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-b-maschile/pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027-girone-4.html"
+  }
+]
