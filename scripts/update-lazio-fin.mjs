@@ -88,13 +88,14 @@ export function parseGroup(raw,meta,checkedAt=new Date().toISOString()){
   if(/a tavolino/i.test(row.detail))status=result?'Risultato a tavolino FIN':status;
   fixtures.push({round,home:pair[0],away:pair[1],...parseDate(row.detail),homeScore:result?Number(result[1]):null,awayScore:result?Number(result[2]):null,status});
  }
- const group={...meta,season,checkedAt,standings,fixtures};
+ const group={...meta,season,checkedAt,standings,fixtures,standingsWarning:standings.some(t=>t.played!==t.won+t.drawn+t.lost)};
  validateGroup(group);return group;
 }
 export function validateGroup(g){
  ensure(validMeta(g)&&g.season===season&&Number.isFinite(Date.parse(g.checkedAt))&&Array.isArray(g.standings)&&Array.isArray(g.fixtures)&&(g.standings.length||g.fixtures.length),'Gruppo Lazio senza dati validi');
  const fields=['points','played','won','drawn','lost','goalsFor','goalsAgainst','goalDifference'];
- ensure(new Set(g.standings.map(t=>t.name)).size===g.standings.length&&g.standings.every(t=>t.name&&fields.every(k=>Number.isSafeInteger(t[k]))&&fields.slice(1,-1).every(k=>t[k]>=0)&&t.played===t.won+t.drawn+t.lost&&t.goalDifference===t.goalsFor-t.goalsAgainst),'Classifica incoerente');
+ ensure(new Set(g.standings.map(t=>t.name)).size===g.standings.length&&g.standings.every(t=>t.name&&fields.every(k=>Number.isSafeInteger(t[k]))&&fields.slice(1,-1).every(k=>t[k]>=0)&&t.goalDifference===t.goalsFor-t.goalsAgainst),'Classifica incoerente');
+ ensure(Boolean(g.standingsWarning)===g.standings.some(t=>t.played!==t.won+t.drawn+t.lost),'Classifica incoerente: anomalia non segnalata');
  const keys=g.fixtures.map(f=>JSON.stringify([f.round,f.home,f.away]));
  ensure(new Set(keys).size===keys.length&&g.fixtures.every(f=>f.round&&f.home&&f.away&&f.home!==f.away&&['date','time','venue','status'].every(k=>typeof f[k]==='string')&&(f.homeScore===null&&f.awayScore===null||Number.isSafeInteger(f.homeScore)&&Number.isSafeInteger(f.awayScore)&&f.homeScore>=0&&f.awayScore>=0)),'Calendario incoerente');
  return true;
@@ -156,7 +157,7 @@ async function readSection(browser,section,source,previous,catalog,groups,attemp
      ensure(!groups[m.id].fixtures.some(f=>f.homeScore!==null&&scores.get(JSON.stringify([f.round,f.home,f.away]))==null),'Risultato precedente non più presente');
     }
     groups[m.id]=fresh;attempts[m.id]={ok:true};
-    console.log(m.id+' '+m.title+': '+fresh.standings.length+' squadre, '+fresh.fixtures.length+' gare, '+fresh.fixtures.filter(f=>f.homeScore!==null).length+' risultati');
+    console.log(m.id+' '+m.title+': '+fresh.standings.length+' squadre, '+fresh.fixtures.length+' gare, '+fresh.fixtures.filter(f=>f.homeScore!==null).length+' risultati'+(fresh.standingsWarning?' · anomalia PG dalla fonte FIN':''));
    }catch(e){attempts[m.id]={ok:false};console.warn(m.id+' '+m.title+': '+e.message);}
    await pause(300);
   }
