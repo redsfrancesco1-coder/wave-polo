@@ -13,6 +13,15 @@ export const sources={
  esordienti:'https://www.finlazio.it/pn-esordienti/',
  senior:'https://www.finlazio.it/reg-li-senior/'
 };
+// Public result frames linked by the season 2026/27 FIN Lazio category pages.
+export const resultFrames={
+ cadetti:'https://ac.1x2db.it/framer/finlazio-cat-Cadetti/frame.html',
+ juniores:'https://ac.1x2db.it/framer/finlazio-cat-Juniores/frame.html',
+ allievi:'https://ac.1x2db.it/framer/finlazio-cat-Allievi/frame.html',
+ ragazzi:'https://ac.1x2db.it/framer/finlazio-cat-Ragazzi/frame.html',
+ esordienti:'https://ac.1x2db.it/framer/finlazio-cat-Esordienti/frame.html',
+ senior:'https://ac.1x2db.it/framer/finlazio-rs/frame.html'
+};
 const norm=s=>String(s??'').replace(/\s+/g,' ').trim();
 const ensure=(test,message)=>{if(!test)throw Error(message);};
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
@@ -117,9 +126,12 @@ async function readSection(browser,section,source,previous,catalog,groups,attemp
  try{
   await page.goto(source,{waitUntil:'domcontentloaded',timeout:30000});
   ensure((await page.locator('article').first().innerText()).includes('Campionati 2026-2027'),'Pagina della stagione attuale non identificata');
-  const iframe=await page.locator('iframe[src*="ac.1x2db.it/framer/"]').first().getAttribute('src',{timeout:10000});
-  const u=new URL(iframe);
-  ensure(u.origin==='https://ac.1x2db.it'&&/^\/framer\/finlazio-[a-zA-Z0-9-]+\/frame\.html$/.test(u.pathname)&&!u.search&&!u.hash,'Fonte incorporata inattesa');
+  // Some browser environments receive the season page without its embedded
+  // iframe. Use the exact public result URL advertised by that FIN page.
+  const iframe=page.locator('iframe[src*="ac.1x2db.it/framer/"]').first();
+  const linked=await iframe.count()?await iframe.getAttribute('src'):null;
+  const u=new URL(resultFrames[section]);
+  ensure(!linked||new URL(linked,source).href===u.href,'Collegamento FIN cambiato: verificare la nuova fonte');
   await page.goto(u.href,{waitUntil:'domcontentloaded',timeout:30000});
   await page.locator('#groupInclude li[id] a').first().waitFor({state:'attached',timeout:15000});
   const items=await page.locator('#groupInclude li[id] a').evaluateAll(els=>els.map(e=>({id:e.parentElement.id,title:e.textContent.trim()})));
