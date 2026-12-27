@@ -16,8 +16,9 @@ concurrency:
 
 jobs:
   aggiorna:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -29,10 +30,20 @@ jobs:
         with:
           node-version: '24'
 
-      - run: npm install --ignore-scripts
+      - run: npm ci --ignore-scripts
 
       - name: Aggiorna dati FIN
         run: node scripts/update-fin.mjs
+
+      - name: Ripristina ultimo feed nazionale verificato
+        uses: actions/cache@v4
+        with:
+          path: public/data/fin-national.json
+          key: fin-national-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            fin-national-v1-${{ runner.os }}-
+      - name: Aggiorna A1F, A2 e B
+        run: node scripts/update-national-fin.mjs
 
       - uses: actions/configure-pages@v5
 
