@@ -9,7 +9,7 @@ function app() {
   let payload, requests=0;
   const content={innerHTML:'',insertAdjacentHTML(_,value){this.innerHTML=value+this.innerHTML}};
   const nav={innerHTML:''}, selector={value:'0'};
-  const context={location:{protocol:'http:'},document:{getElementById(id){return {content,nav,'league-select':selector}[id]??null},querySelectorAll(){return []}},localStorage:{getItem(){return '[]'}},fetch:async()=>{requests++;return {ok:true,json:async()=>payload}},console};
+  const context={location:{protocol:'http:'},document:{getElementById(id){return {content,nav,'league-select':selector}[id]??null},querySelectorAll(){return []}},localStorage:{getItem(){return '[]'}},fetch:async url=>{requests++;const data=payload?.byFile?payload.byFile.find(([key])=>String(url).includes(key))?.[1]:payload;return {ok:!!data,json:async()=>data}},console};
   const api=runInNewContext(script+`
     ({nationalSources,refreshNationalFeed,nationalData,nationalSelection,refreshRegionalFeed,regionalGroups,setRegion(v){regionalSelection=v},fixtures:a1Fixtures,standings,refreshOfficialFeed,calendarPage,statsPage,teamProfile,finRankingNotice,
     show(t,l=0){tab=t;selectedLeague=l;selectedTeam=null;selectedPlayer=null;render()},
@@ -72,7 +72,7 @@ test('national group selection is independent, unavailable data is labelled, and
  assert.match(content.innerHTML,/Test squadra 0/);
  api.show('Calendario',4);assert.match(content.innerHTML,/Test data/);assert.match(content.innerHTML,/match-score">—/);
  api.nationalSelection[4]='bm-2';api.show('Classifiche',4);assert.match(content.innerHTML,/In attesa/);assert.doesNotMatch(content.innerHTML,/Test squadra 0/);
- api.show('Classifiche',8);assert.match(content.innerHTML,/Importazione automatica non ancora attiva/);
+ api.show('Classifiche',8);assert.match(content.innerHTML,/In attesa del primo aggiornamento verificato/);
  api.show('Preferiti',4);assert.match(content.innerHTML,/I tuoi preferiti/);
 });
 
@@ -89,4 +89,16 @@ test('regional feed displays mixed U14 matches and preserves absence of results'
  api.show('Classifiche',10);assert.match(content.innerHTML,/Squadra test A/);
  api.setRegion('Lazio');api.show('Calendario',10);
  assert.match(content.innerHTML,/Calendari Lazio già importati/);assert.doesNotMatch(content.innerHTML,/Squadra test A/);
+});
+
+test('Lazio and Lombardia feeds coexist and display separate verified results',async()=>{
+ const {api,content,set}=app();
+ const lm={id:'lom-100',region:'Lombardia',category:'u18-m',title:'Juniores (M)',phase:'Prima fase',group:'Girone 1',sourceUrl:'https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=100'};
+ const lz={id:'laz-juniores-1',region:'Lazio',category:'u18-m',title:'Juniores B gir A',phase:'',group:'',sourceUrl:'https://www.finlazio.it/pn-juniores/'};
+ const feed=(m,team)=>({schema:1,season:'2026/27',catalog:[m],groups:{[m.id]:{...m,season:'2026/27',checkedAt:new Date().toISOString(),standings:[],fixtures:[{home:team,away:'Squadra test B',round:'1ª',date:'Data di test',time:'',venue:'',status:'Risultato pubblicato FIN',homeScore:5,awayScore:2}]}}});
+ set({byFile:[['fin-regional.json',feed(lm,'Lombardia test')],['fin-lazio.json',feed(lz,'Lazio test')]]});
+ api.setRegion('Lazio');api.show('Calendario',8);await api.refreshRegionalFeed();
+ assert.match(content.innerHTML,/Lazio test/);assert.match(content.innerHTML,/5 : 2/);assert.match(content.innerHTML,/Comitato FIN Lazio/);assert.doesNotMatch(content.innerHTML,/Lombardia test/);
+ api.setRegion('Lombardia');api.show('Calendario',8);assert.match(content.innerHTML,/Lombardia test/);assert.doesNotMatch(content.innerHTML,/Lazio test/);
+ set({byFile:[['fin-regional.json',feed(lm,'Lombardia test')]]});await api.refreshRegionalFeed();api.setRegion('Lazio');api.show('Calendario',8);assert.match(content.innerHTML,/Lazio test/);assert.match(content.innerHTML,/ultimo dato valido/);
 });
