@@ -11,7 +11,7 @@ function app() {
   const nav={innerHTML:''}, selector={value:'0'};
   const context={location:{protocol:'http:'},document:{getElementById(id){return {content,nav,'league-select':selector}[id]??null},querySelectorAll(){return []}},localStorage:{getItem(){return '[]'}},fetch:async()=>{requests++;return {ok:true,json:async()=>payload}},console};
   const api=runInNewContext(script+`
-    ({nationalSources,refreshNationalFeed,nationalData,nationalSelection,fixtures:a1Fixtures,standings,refreshOfficialFeed,calendarPage,statsPage,teamProfile,finRankingNotice,
+    ({nationalSources,refreshNationalFeed,nationalData,nationalSelection,refreshRegionalFeed,regionalGroups,setRegion(v){regionalSelection=v},fixtures:a1Fixtures,standings,refreshOfficialFeed,calendarPage,statsPage,teamProfile,finRankingNotice,
     show(t,l=0){tab=t;selectedLeague=l;selectedTeam=null;selectedPlayer=null;render()},
     state(){return {feedStatus,feedError,finRanking,feedUpdated}}})`, context);
   return {api,content,requests:()=>requests,set(d){payload=d}};
@@ -74,4 +74,19 @@ test('national group selection is independent, unavailable data is labelled, and
  api.nationalSelection[4]='bm-2';api.show('Classifiche',4);assert.match(content.innerHTML,/In attesa/);assert.doesNotMatch(content.innerHTML,/Test squadra 0/);
  api.show('Classifiche',8);assert.match(content.innerHTML,/Importazione automatica non ancora attiva/);
  api.show('Preferiti',4);assert.match(content.innerHTML,/I tuoi preferiti/);
+});
+
+test('regional feed displays mixed U14 matches and preserves absence of results',async()=>{
+ const {api,content,set}=app();
+ const m={id:'lom-100',region:'Lombardia',category:'u14-x',title:'Ragazzi (M/F)',phase:'Qualificazioni',group:'Girone 1',sourceUrl:'https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=100'};
+ const r={name:'Squadra test A',points:0,played:0,won:0,drawn:0,lost:0,goalsFor:0,goalsAgainst:0,goalDifference:0};
+ const f={round:'1ª giornata',home:'Squadra test A',away:'Squadra test B',date:'Data test',time:'15:00',venue:'Impianto test',homeScore:null,awayScore:null,status:'Da disputare'};
+ set({schema:1,season:'2026/27',catalog:[m],groups:{[m.id]:{...m,season:'2026/27',checkedAt:new Date().toISOString(),standings:[r,{...r,name:f.away}],fixtures:[f]}}});
+ api.setRegion('Lombardia');api.show('Calendario',17);await api.refreshRegionalFeed();
+ assert.match(content.innerHTML,/Ragazzi \(M\/F\)/);
+ assert.match(content.innerHTML,/Squadra test A/);
+ assert.match(content.innerHTML,/match-score">—/);
+ api.show('Classifiche',10);assert.match(content.innerHTML,/Squadra test A/);
+ api.setRegion('Lazio');api.show('Calendario',10);
+ assert.match(content.innerHTML,/Calendari Lazio già importati/);assert.doesNotMatch(content.innerHTML,/Squadra test A/);
 });
