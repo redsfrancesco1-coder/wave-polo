@@ -30,3 +30,13 @@ test('Lazio rejects stale season, malformed rank and mislabeled group',()=>{
  assert.throws(()=>parseGroup({...raw,title:'Altro girone'},m),/Titolo/);
  assert.throws(()=>parseGroup({...raw,ranks:[['1','A','3','1','0','0','1','8','3','0']]},m),/Classifica/);
 });
+
+test('Lazio conserva le partite della fonte quando PG non coincide con V + N + P, segnalandolo',()=>{
+ const g=parseGroup({...raw,ranks:[['1','Squadra A','6','2','2','0','3','38','34','4']]},m);
+ assert.equal(g.standingsWarning,true);
+ assert.equal(g.standings[0].played,3);
+ assert.equal(g.standings[0].lost,2);
+ assert.equal(g.fixtures.length,2);
+ assert.equal(validateGroup(g),true);
+ assert.throws(()=>validateGroup({...g,standingsWarning:false}),/anomalia non segnalata/);
+});

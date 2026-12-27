@@ -102,3 +102,12 @@ test('Lazio and Lombardia feeds coexist and display separate verified results',a
  api.setRegion('Lombardia');api.show('Calendario',8);assert.match(content.innerHTML,/Lombardia test/);assert.doesNotMatch(content.innerHTML,/Lazio test/);
  set({byFile:[['fin-regional.json',feed(lm,'Lombardia test')]]});await api.refreshRegionalFeed();api.setRegion('Lazio');api.show('Calendario',8);assert.match(content.innerHTML,/Lazio test/);assert.match(content.innerHTML,/ultimo dato valido/);
 });
+
+test('Lazio mostra dati originali con avviso di incongruenza partite',async()=>{
+ const {api,content,set}=app();
+ const m={id:'laz-allievi-106',region:'Lazio',category:'u16-m',title:'Allievi Naz 1a Fase gir B',phase:'',group:'',sourceUrl:'https://www.finlazio.it/pn-allievi/'};
+ const g={...m,season:'2026/27',checkedAt:new Date().toISOString(),standingsWarning:true,standings:[{name:'Squadra di test',points:6,played:3,won:2,drawn:0,lost:2,goalsFor:38,goalsAgainst:34,goalDifference:4}],fixtures:[]};
+ set({byFile:[['fin-lazio.json',{schema:1,season:'2026/27',catalog:[m],groups:{[m.id]:g}}]]});
+ api.setRegion('Lazio');api.show('Classifiche',9);await api.refreshRegionalFeed();
+ assert.match(content.innerHTML,/Squadra di test/);assert.match(content.innerHTML,/Classifica FIN da verificare/);
+});
