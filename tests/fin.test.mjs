@@ -40,8 +40,9 @@ test('API rejects unsupported routes, methods and parameters before contacting F
   }
 });
 
-test('browser integration uses official endpoint and has no Google Sheets dependency', async () => {
-  const data = await readFile(new URL('../public/data/championships.js', import.meta.url), 'utf8');
-  assert.ok(data.includes('/api/fin/'));
+test('deployed browser integration uses generated FIN snapshots without Google Sheets', async () => {
+  const data = await readFile(new URL('../public/index.html', import.meta.url), 'utf8');
+  assert.ok(data.includes('./data/fin-a1-maschile.json'));
+  assert.ok(data.includes('./data/fin-national.json'));
   assert.ok(!data.includes('sheets.js'));
 });

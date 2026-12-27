@@ -1,0 +1,77 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { runInNewContext } from 'node:vm';
+
+const html = await readFile(new URL('../public/index.html', import.meta.url), 'utf8');
+const script = html.match(/<script>([\s\S]*?)<\/script>/)[1].split('render();refreshOfficialFeed();if(location.protocol')[0];
+function app() {
+  let payload, requests=0;
+  const content={innerHTML:'',insertAdjacentHTML(_,value){this.innerHTML=value+this.innerHTML}};
+  const nav={innerHTML:''}, selector={value:'0'};
+  const context={location:{protocol:'http:'},document:{getElementById(id){return {content,nav,'league-select':selector}[id]??null},querySelectorAll(){return []}},localStorage:{getItem(){return '[]'}},fetch:async()=>{requests++;return {ok:true,json:async()=>payload}},console};
+  const api=runInNewContext(script+`
+    ({nationalSources,refreshNationalFeed,nationalData,nationalSelection,fixtures:a1Fixtures,standings,refreshOfficialFeed,calendarPage,statsPage,teamProfile,finRankingNotice,
+    show(t,l=0){tab=t;selectedLeague=l;selectedTeam=null;selectedPlayer=null;render()},
+    state(){return {feedStatus,feedError,finRanking,feedUpdated}}})`, context);
+  return {api,content,requests:()=>requests,set(d){payload=d}};
+}
+function syntheticFeed(api) {
+  // Synthetic protocol fixture based on the existing archive; never served to users.
+  const standings=api.standings.map(([name,points,played,won,drawn,lost,goalsFor,goalsAgainst],i)=>({name,teamId:String(i+1),points,played,won,drawn,lost,goalsFor,goalsAgainst,goalDifference:goalsFor-goalsAgainst}));
+  standings[0].points+=3;
+  const ids=new Map(standings.map(r=>[r.name,r.teamId]));
+  const fixtures=Object.entries(api.fixtures).flatMap(([round,games])=>games.map((g,i)=>({round:Number(round),id:round+'-'+i,homeTeamId:ids.get(g.home),awayTeamId:ids.get(g.away),status:g.status==='finale'?'disputata':'prevista',homeScore:g.homeScore??null,awayScore:g.awayScore??null,dateLabel:'Data di test'})));
+  return {status:'available',season:'2026/27',checkedAt:new Date().toISOString(),standings,fixtures};
+}
+test('one verified feed supplies calendar, official matches, standings and team statistics', async()=>{
+  const {api,content,requests,set}=app();
+  const data=syntheticFeed(api); set(data);
+  await Promise.all([api.refreshOfficialFeed(),api.refreshOfficialFeed()]);
+  assert.equal(requests(),1);
+  assert.equal(api.state().feedStatus,'feed');
+  assert.equal(api.standings[0][1],data.standings[0].points);
+  api.show('Partite');
+  assert.match(content.innerHTML,/Partite e risultati/);
+  assert.match(content.innerHTML,/Data di test/);
+  assert.match(content.innerHTML,/Archivio personale/);
+  assert.doesNotMatch(content.innerHTML,/Sincronizzazione dei risultati FIN non è ancora attiva/i);
+  api.show('Classifiche');assert.match(content.innerHTML,/Fonte FIN/);
+  assert.match(api.statsPage(),/Fonte FIN/);
+  assert.match(api.teamProfile(api.standings[0][0]),/Fonte FIN/);
+});
+test('incomplete or older feed cannot replace previously verified data',async()=>{
+  const {api,set}=app();
+  const data=syntheticFeed(api); set(data); await api.refreshOfficialFeed();
+  const before=api.state().feedUpdated;
+  set({...data,checkedAt:new Date(Date.now()+1000).toISOString(),fixtures:data.fixtures.slice(1)});
+  await api.refreshOfficialFeed();
+  assert.equal(api.state().feedUpdated,before);
+  assert.match(api.state().feedError,/incompleto/);
+  set({...data,checkedAt:'2026-01-01T00:00:00Z'});
+  await api.refreshOfficialFeed();
+  assert.equal(api.state().feedUpdated,before);
+  assert.match(api.state().feedError,/precedente/);
+});
+test('other competitions cannot display the A1 male archive',()=>{
+  const {api,content}=app();api.show('Partite',4);
+  assert.match(content.innerHTML,/Serie B/);
+  assert.doesNotMatch(content.innerHTML,/Partite e risultati/);
+});
+
+test('national group selection is independent, unavailable data is labelled, and regional sources are explicit',async()=>{
+ const {api,content,set}=app();
+ const source=api.nationalSources.find(s=>s.id==='bm-1');
+ const teams=Array.from({length:source.teams},(_,i)=>'t'+i);
+ const standings=teams.map((id,i)=>({teamId:id,name:'Test squadra '+i,points:0,penalty:0,played:0,won:0,drawn:0,lost:0,goalsFor:0,goalsAgainst:0,goalDifference:0}));
+ const fixtures=[];const ring=[...teams];
+ for(let r=1;r<=source.teams-1;r++){for(let i=0;i<source.teams/2;i++){const a=ring[i],b=ring[ring.length-1-i];for(const [round,homeTeamId,awayTeamId] of [[r,a,b],[r+source.teams-1,b,a]])fixtures.push({id:round+'-'+i,round,homeTeamId,awayTeamId,status:'prevista',homeScore:null,awayScore:null,dateLabel:'Test data'});}ring.splice(1,0,ring.pop());}
+ const group={...source,season:'2026/27',checkedAt:new Date().toISOString(),standings,fixtures,rounds:Array.from({length:source.rounds},(_,i)=>i+1)};
+ api.show('Classifiche',4);assert.match(content.innerHTML,/In attesa/);
+ set({schema:1,season:'2026/27',groups:{'bm-1':group}});await api.refreshNationalFeed();
+ assert.match(content.innerHTML,/Test squadra 0/);
+ api.show('Calendario',4);assert.match(content.innerHTML,/Test data/);assert.match(content.innerHTML,/match-score">—/);
+ api.nationalSelection[4]='bm-2';api.show('Classifiche',4);assert.match(content.innerHTML,/In attesa/);assert.doesNotMatch(content.innerHTML,/Test squadra 0/);
+ api.show('Classifiche',8);assert.match(content.innerHTML,/Importazione automatica non ancora attiva/);
+ api.show('Preferiti',4);assert.match(content.innerHTML,/I tuoi preferiti/);
+});
