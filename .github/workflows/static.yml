@@ -48,6 +48,17 @@ jobs:
             fin-national-v1-${{ runner.os }}-
       - name: Aggiorna A1F, A2 e B
         run: node scripts/update-national-fin.mjs
+      - name: Ripristina ultimo feed regionale verificato
+        uses: actions/cache@v4
+        with:
+          path: public/data/fin-regional.json
+          key: fin-regional-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            fin-regional-v1-${{ runner.os }}-
+      - name: Aggiorna gironi regionali disponibili
+        run: node scripts/update-regional-fin.mjs
+        continue-on-error: true
+
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

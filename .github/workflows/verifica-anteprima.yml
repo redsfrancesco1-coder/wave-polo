@@ -1,7 +1,7 @@
 name: Verifica WAVE POLO (senza pubblicare)
 on:
   push:
-    branches: ['wave-polo-3.50-prova']
+    branches: ['wave-polo-3.51-prova']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,6 +22,8 @@ jobs:
         run: |
           node scripts/update-national-fin.mjs
           node --input-type=module -e 'import {readFileSync} from "node:fs";const d=JSON.parse(readFileSync("public/data/fin-national.json","utf8"));if(Object.keys(d.groups).length!==9)throw Error("Non tutti i gironi sono stati verificati");'
+      - name: Verifica importazione FIN Lombardia
+        run: node scripts/update-regional-fin.mjs
       - name: Salva i file di anteprima senza modificare il sito
         if: always()
         uses: actions/upload-artifact@v4
