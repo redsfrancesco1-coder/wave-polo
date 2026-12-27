@@ -1,0 +1,37 @@
+WAVE POLO 3.50 — VERSIONE DI PROVA
+Base: redsfrancesco1-coder/wave-polo, commit 416601ff33365853114ce88bae81232cdd632ff8.
+Questo ZIP è una PATCH, non un repository completo. Non cancellare i file esistenti.
+FANTAPOLO e il sito WAVE POLO attualmente pubblicato non sono stati modificati.
+
+Per vedere l'interfaccia offline: estrarre lo ZIP e aprire public/index.html.
+L'anteprima offline non riceve gli aggiornamenti FIN; mostra gli archivi preesistenti
+e gli stati espliciti in attesa di dati. I dati sintetici sono esclusivamente nei test.
+
+Per l'integrazione successiva:
+1. Creare un ramo wave-polo-3.50-prova a partire dalla versione attuale di GitHub.
+2. Confrontare i file con la base indicata; applicare la patch senza sostituire i loghi
+   o gli altri file già presenti. Non trasferire questo ZIP come singolo file.
+3. Il workflow Verifica WAVE POLO (senza pubblicare) prova i dati FIN e salva
+   un artefatto di anteprima, senza distribuzione a GitHub Pages.
+4. Controllare i test, i feed, la corrispondenza tra gironi e le schermate su Mac/iPhone.
+   Solo dopo l'approvazione integrare in main. I workflow di distribuzione sono limitati a main.
+
+Novità:
+- A1 maschile: calendario, risultati e classifica da un unico snapshot FIN, archivio
+  personale distinto.
+- A1 femminile; A2 maschile e femminile (Nord/Sud); B maschile (gironi 1–4):
+  nove nuove fonti FIN registrate; importazione programmata ogni 3 ore, controlli
+  di completezza, classifica ufficiale e filtri giornata/squadra/girone.
+- Le partite non disputate non sono mai indicate come 0–0.
+- Il feed nazionale conserva gli ultimi dati validi disponibili nella cache GitHub.
+  La cache non è un archivio permanente; se assente, attende il prossimo recupero.
+- Serie C, B femminile, Promozione e giovanili: selezione regionale e fonti FIN;
+  il loro import automatico non è ancora implementato. Calendari U14 Lazio già
+  presenti mantenuti, senza risultati inventati.
+- Preferiti accessibili da tutti i campionati, ricerca U14 corretta.
+
+VERIFICHE: 15 test automatici superati, 1 test di integrazione live FIN non eseguito
+per limiti di accesso; sintassi JavaScript verificata. I nove link FIN sono stati
+identificati; la lettura delle pagine principali e i rispettivi gironi sono stati
+controllati, ma i feed completi reali e il rendering su dispositivo non sono
+ancora testati. Non è stato eseguito alcun push o deploy.
