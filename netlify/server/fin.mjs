@@ -11,9 +11,12 @@ const required = value => {
   return value;
 };
 
-export function parsePage(html) {
+export function parsePage(html, competition = null) {
   const $ = load(html);
-  if (!/^Regular Season Campionato A1 maschile 2026-2027$/.test(clean($('title')))) throw new Error('Stagione o competizione FIN non corrispondente');
+  const title = clean($('title'));
+  const expectedTitle = competition?.title ?? 'Regular Season Campionato A1 maschile 2026-2027';
+  const normalized = value => value.toLocaleLowerCase('it').replace(/\s*[-–]\s*/g,' ').replace(/\s+/g,' ').trim();
+  if (normalized(title) !== normalized(expectedTitle)) throw new Error('Stagione o competizione FIN non corrispondente');
   const root = $('[data-com="com_solrconnect"][data-section="pallanuoto"]');
   const params = {};
   for (const key of ['itemid', 'solr[id_evento]', 'solr[id_fase]', 'solr[id_girone]']) {
@@ -24,7 +27,7 @@ export function parsePage(html) {
     const [day, turn, number] = $(e).attr('data-id').split(';');
     return { day: integer(day), turn: integer(turn), number: integer(number) };
   });
-  if (!rounds.length || new Set(rounds.map(r => r.number)).size !== rounds.length) throw new Error('Giornate FIN non valide');
+  if (!rounds.length || new Set(rounds.map(r => r.number)).size !== rounds.length || (competition?.rounds && (rounds.length !== competition.rounds || rounds.some(r=>r.number<1||r.number>competition.rounds)))) throw new Error('Giornate FIN non valide');
   return { params, rounds };
 }
 
@@ -67,14 +70,16 @@ export function parseFixtures(html, round) {
   return fixtures;
 }
 
-export async function loadOfficial({ view = 'squadre', round = 1, fetcher = fetch } = {}) {
+export async function loadOfficial({ view = 'squadre', round = 1, fetcher = fetch, competition = null, page = null } = {}) {
+  const officialUrl = competition?.sourceUrl ?? sourceUrl;
+  if (!officialUrl.startsWith('https://www.federnuoto.it/home/pallanuoto/') || !officialUrl.includes('2026-2027')) throw new Error('Fonte FIN non autorizzata');
   const signal = AbortSignal.timeout(17000);
   const read = async (url, options = {}) => {
     const response = await fetcher(url, { ...options, headers: { 'User-Agent': 'WAVE-POLO/2.0 (public FIN results reader)', Accept: 'text/html,application/json' }, signal, redirect: 'error' });
     if (!response.ok) throw new Error('Fonte FIN non disponibile');
     return response;
   };
-  const { params, rounds } = parsePage(await (await read(sourceUrl)).text());
+  const { params, rounds } = page ?? parsePage(await (await read(officialUrl)).text(), competition);
   const selected = rounds.find(r => r.number === round);
   if (!selected) throw new RangeError('Giornata non disponibile');
   const resultsView = ['calendario', 'risultati'].includes(view);
@@ -86,7 +91,7 @@ export async function loadOfficial({ view = 'squadre', round = 1, fetcher = fetc
   const standings = resultsView ? [] : parseStandings(fragment.content);
   const fixtures = resultsView ? parseFixtures(fragment.content, round) : [];
   return {
-    status: 'available', season: '2026/27', phase: 'Regular Season', sourceUrl,
+    status: 'available', season: '2026/27', phase: 'Regular Season', sourceUrl: officialUrl,
     checkedAt: new Date().toISOString(), updatedAt: null,
     rounds: rounds.map(r => r.number), round,
     teams: standings.map(t => ({ id: t.teamId, name: t.name })), standings, fixtures,
