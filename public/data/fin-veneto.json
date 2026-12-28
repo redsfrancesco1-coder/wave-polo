@@ -1,0 +1,5259 @@
+{
+  "schema": 1,
+  "season": "2026/27",
+  "checkedAt": "2026-12-28T12:06:40Z",
+  "catalog": [
+    {
+      "id": "ven-605",
+      "region": "Veneto",
+      "category": "u12-x",
+      "title": "Esordienti M/F",
+      "phase": "Precampionato",
+      "group": "Girone unico",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=605",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-606",
+      "region": "Veneto",
+      "category": "u14-x",
+      "title": "Ragazzi/e M/F",
+      "phase": "Precampionato",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=606",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-607",
+      "region": "Veneto",
+      "category": "u14-x",
+      "title": "Ragazzi/e M/F",
+      "phase": "Precampionato",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=607",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-608",
+      "region": "Veneto",
+      "category": "u14-x",
+      "title": "Ragazzi/e M/F",
+      "phase": "Precampionato",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=608",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-609",
+      "region": "Veneto",
+      "category": "u14-x",
+      "title": "Ragazzi/e M/F",
+      "phase": "Precampionato",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=609",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-610",
+      "region": "Veneto",
+      "category": "u18-m",
+      "title": "Juniores B maschile",
+      "phase": "Campionato",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=610",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-611",
+      "region": "Veneto",
+      "category": "u18-m",
+      "title": "Juniores B maschile",
+      "phase": "Campionato",
+      "group": "Girone B",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=611",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-614",
+      "region": "Veneto",
+      "category": "u20-f",
+      "title": "Cadette femminile",
+      "phase": "Campionato",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=614",
+      "sharedRegions": [
+        "Emilia-Romagna",
+        "Lombardia"
+      ]
+    },
+    {
+      "id": "ven-612",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Campionato",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=612",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-613",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Campionato",
+      "group": "Girone B",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=613",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-615",
+      "region": "Veneto",
+      "category": "c-m",
+      "title": "Serie C maschile",
+      "phase": "Campionato",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=615",
+      "sharedRegions": [
+        "Trentino-Alto Adige",
+        "Lombardia"
+      ]
+    },
+    {
+      "id": "ven-600",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Precampionato",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=600",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-601",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Precampionato",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=601",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-602",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Precampionato",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=602",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-603",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Precampionato",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=603",
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ]
+    },
+    {
+      "id": "ven-604",
+      "region": "Veneto",
+      "category": "u18-m",
+      "title": "Juniores A maschile",
+      "phase": "Preliminary round",
+      "group": "Girone 7",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=604"
+    }
+  ],
+  "groups": {
+    "ven-605": {
+      "id": "ven-605",
+      "region": "Veneto",
+      "category": "u12-x",
+      "title": "Esordienti M/F",
+      "phase": "Precampionato",
+      "group": "Girone unico",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=605",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "US TRIESTINA NUOTO",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 38,
+          "goalsAgainst": 12,
+          "goalDifference": 26
+        },
+        {
+          "name": "CS PLEBISCITO",
+          "points": 6,
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 41,
+          "goalsAgainst": 21,
+          "goalDifference": 20
+        },
+        {
+          "name": "NEO RN VERONA",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 29,
+          "goalsAgainst": 13,
+          "goalDifference": 16
+        },
+        {
+          "name": "ASD BOLZANO NUOTO",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 16,
+          "goalsAgainst": 6,
+          "goalDifference": 10
+        },
+        {
+          "name": "RANGERS PN VICENZA",
+          "points": 6,
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 53,
+          "goalsAgainst": 23,
+          "goalDifference": 30
+        },
+        {
+          "name": "RN TRENTO",
+          "points": 1,
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "goalsFor": 28,
+          "goalsAgainst": 43,
+          "goalDifference": -15
+        },
+        {
+          "name": "SL PREGANZIOL",
+          "points": 1,
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "goalsFor": 31,
+          "goalsAgainst": 58,
+          "goalDifference": -27
+        },
+        {
+          "name": "TEAM SPORT ISOLA",
+          "points": 0,
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 4,
+          "goalsAgainst": 27,
+          "goalDifference": -23
+        },
+        {
+          "name": "VIRGILIANA MN",
+          "points": 0,
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 6,
+          "goalsAgainst": 43,
+          "goalDifference": -37
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "RANGERS PN VICENZA",
+          "date": "07/11/2026",
+          "time": "19:45",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": 4,
+          "awayScore": 27,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "NEO RN VERONA",
+          "date": "08/11/2026",
+          "time": "14:00",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": 11,
+          "awayScore": 18,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "VIRGILIANA MN",
+          "date": "19/12/2026",
+          "time": "18:00",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": 23,
+          "awayScore": 3,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "US TRIESTINA NUOTO",
+          "away": "RN TRENTO",
+          "date": "",
+          "time": "",
+          "venue": "TRIESTE - Piscina San Giovanni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "15/11/2026",
+          "time": "12:00",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 1,
+          "awayScore": 9,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "US TRIESTINA NUOTO",
+          "away": "CS PLEBISCITO",
+          "date": "15/11/2026",
+          "time": "14:00",
+          "venue": "TRIESTE - Piscina San Giovanni",
+          "homeScore": 13,
+          "awayScore": 7,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "RN TRENTO",
+          "date": "22/11/2026",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": 21,
+          "awayScore": 8,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "NEO RN VERONA",
+          "date": "28/02/2027",
+          "time": "15:45",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "NEO RN VERONA",
+          "date": "05/12/2026",
+          "time": "18:00",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 2,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "RN TRENTO",
+          "away": "SL PREGANZIOL",
+          "date": "06/12/2026",
+          "time": "13:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": 15,
+          "awayScore": 15,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "14/02/2027",
+          "time": "14:45",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "US TRIESTINA NUOTO",
+          "away": "TEAM SPORT ISOLA",
+          "date": "14/03/2027",
+          "time": "12:00",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "RN TRENTO",
+          "date": "12/12/2026",
+          "time": "18:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": 7,
+          "awayScore": 5,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "RANGERS PN VICENZA",
+          "date": "13/12/2026",
+          "time": "10:30",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": 11,
+          "awayScore": 5,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "US TRIESTINA NUOTO",
+          "date": "13/12/2026",
+          "time": "14:00",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": 5,
+          "awayScore": 25,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "TEAM SPORT ISOLA",
+          "date": "14/03/2027",
+          "time": "10:45",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "RN TRENTO",
+          "away": "CS PLEBISCITO",
+          "date": "17/01/2027",
+          "time": "13:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "NEO RN VERONA",
+          "date": "17/01/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "VIRGILIANA MN",
+          "date": "17/01/2027",
+          "time": "14:00",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "US TRIESTINA NUOTO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "17/01/2027",
+          "time": "14:00",
+          "venue": "TRIESTE - Piscina San Giovanni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "SL PREGANZIOL",
+          "date": "31/01/2027",
+          "time": "10:30",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "31/01/2027",
+          "time": "15:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "US TRIESTINA NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "RN TRENTO",
+          "away": "TEAM SPORT ISOLA",
+          "date": "",
+          "time": "",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "SL PREGANZIOL",
+          "date": "13/02/2027",
+          "time": "16:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "CS PLEBISCITO",
+          "date": "14/02/2027",
+          "time": "13:45",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "VIRGILIANA MN",
+          "date": "14/02/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "RN TRENTO",
+          "away": "NEO RN VERONA",
+          "date": "",
+          "time": "",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "RN TRENTO",
+          "date": "28/02/2027",
+          "time": "11:00",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "28/02/2027",
+          "time": "13:45",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "US TRIESTINA NUOTO",
+          "date": "28/02/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "SL PREGANZIOL",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "28/02/2027",
+          "time": "14:45",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "US TRIESTINA NUOTO",
+          "date": "14/03/2027",
+          "time": "13:00",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "RANGERS PN VICENZA",
+          "date": "14/03/2027",
+          "time": "14:00",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "CS PLEBISCITO",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-606": {
+      "id": "ven-606",
+      "region": "Veneto",
+      "category": "u14-x",
+      "title": "Ragazzi/e M/F",
+      "phase": "Precampionato",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=606",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "NEO RN VERONA",
+          "points": 9,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 77,
+          "goalsAgainst": 15,
+          "goalDifference": 62
+        },
+        {
+          "name": "ASD BOLZANO NUOTO",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 41,
+          "goalsAgainst": 21,
+          "goalDifference": 20
+        },
+        {
+          "name": "SIS NUOTO VERONA M/F",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 24,
+          "goalsAgainst": 40,
+          "goalDifference": -16
+        },
+        {
+          "name": "RN TRENTO",
+          "points": 0,
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 17,
+          "goalsAgainst": 83,
+          "goalDifference": -66
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "RN TRENTO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "29/11/2026",
+          "time": "13:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": 4,
+          "awayScore": 35,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "SIS NUOTO VERONA M/F",
+          "away": "NEO RN VERONA",
+          "date": "29/11/2026",
+          "time": "14:30",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": 5,
+          "awayScore": 31,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "NEO RN VERONA",
+          "date": "13/12/2026",
+          "time": "12:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": 6,
+          "awayScore": 17,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "RN TRENTO",
+          "away": "SIS NUOTO VERONA M/F",
+          "date": "20/12/2026",
+          "time": "13:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": 9,
+          "awayScore": 19,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "RN TRENTO",
+          "away": "NEO RN VERONA",
+          "date": "28/11/2026",
+          "time": "19:30",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": 4,
+          "awayScore": 29,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "SIS NUOTO VERONA M/F",
+          "date": "10/01/2027",
+          "time": "12:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-607": {
+      "id": "ven-607",
+      "region": "Veneto",
+      "category": "u14-x",
+      "title": "Ragazzi/e M/F",
+      "phase": "Precampionato",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=607",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "SL PREGANZIOL",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 39,
+          "goalsAgainst": 20,
+          "goalDifference": 19
+        },
+        {
+          "name": "US TRIESTINA NUOTO",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 24,
+          "goalsAgainst": 15,
+          "goalDifference": 9
+        },
+        {
+          "name": "CS PLEBISCITO M/F",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 18,
+          "goalsAgainst": 27,
+          "goalDifference": -9
+        },
+        {
+          "name": "GABBIANO NUOTO",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 17,
+          "goalsAgainst": 36,
+          "goalDifference": -19
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "CS PLEBISCITO M/F",
+          "date": "29/11/2026",
+          "time": "14:00",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": 16,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "US TRIESTINA NUOTO",
+          "away": "GABBIANO NUOTO",
+          "date": "29/11/2026",
+          "time": "14:00",
+          "venue": "TRIESTE - Piscina San Giovanni",
+          "homeScore": 13,
+          "awayScore": 8,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "CS PLEBISCITO M/F",
+          "away": "US TRIESTINA NUOTO",
+          "date": "20/12/2026",
+          "time": "12:00",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": 7,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "SL PREGANZIOL",
+          "date": "20/12/2026",
+          "time": "12:00",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": 9,
+          "awayScore": 23,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "CS PLEBISCITO M/F",
+          "away": "GABBIANO NUOTO",
+          "date": "10/01/2027",
+          "time": "12:00",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "US TRIESTINA NUOTO",
+          "away": "SL PREGANZIOL",
+          "date": "10/01/2027",
+          "time": "14:00",
+          "venue": "TRIESTE - Piscina San Giovanni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-608": {
+      "id": "ven-608",
+      "region": "Veneto",
+      "category": "u14-x",
+      "title": "Ragazzi/e M/F",
+      "phase": "Precampionato",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=608",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "ASD MESTRINA NUOTO",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 52,
+          "goalsAgainst": 11,
+          "goalDifference": 41
+        },
+        {
+          "name": "CS PLEBISCITO",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 57,
+          "goalsAgainst": 19,
+          "goalDifference": 38
+        },
+        {
+          "name": "TRIESTINA FEMMINILE",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 26,
+          "goalsAgainst": 41,
+          "goalDifference": -15
+        },
+        {
+          "name": "GRIFONI ASD",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 8,
+          "goalsAgainst": 72,
+          "goalDifference": -64
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "GRIFONI ASD",
+          "away": "CS PLEBISCITO",
+          "date": "21/11/2026",
+          "time": "19:20",
+          "venue": "PADOVA - Piscina Padovanuoto",
+          "homeScore": 1,
+          "awayScore": 49,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "TRIESTINA FEMMINILE",
+          "date": "29/11/2026",
+          "time": "14:00",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": 34,
+          "awayScore": 3,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "GRIFONI ASD",
+          "away": "TRIESTINA FEMMINILE",
+          "date": "19/12/2026",
+          "time": "19:20",
+          "venue": "PADOVA - Piscina Padovanuoto",
+          "homeScore": 7,
+          "awayScore": 23,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "20/12/2026",
+          "time": "10:30",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": 8,
+          "awayScore": 18,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "GRIFONI ASD",
+          "date": "10/01/2027",
+          "time": "14:00",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "TRIESTINA FEMMINILE",
+          "away": "CS PLEBISCITO",
+          "date": "10/01/2027",
+          "time": "17:30",
+          "venue": "TRIESTE - Piscina San Giovanni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-609": {
+      "id": "ven-609",
+      "region": "Veneto",
+      "category": "u14-x",
+      "title": "Ragazzi/e M/F",
+      "phase": "Precampionato",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=609",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "TEAM SPORT ISOLA",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 23,
+          "goalsAgainst": 17,
+          "goalDifference": 6
+        },
+        {
+          "name": "RANGERS PN VICENZA",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 40,
+          "goalsAgainst": 12,
+          "goalDifference": 28
+        },
+        {
+          "name": "CSS VR",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 35,
+          "goalsAgainst": 15,
+          "goalDifference": 20
+        },
+        {
+          "name": "VIRGILIANA MN",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 4,
+          "goalsAgainst": 58,
+          "goalDifference": -54
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "CSS VR",
+          "date": "28/11/2026",
+          "time": "19:45",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": 12,
+          "awayScore": 7,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "RANGERS PN VICENZA",
+          "date": "29/11/2026",
+          "time": "11:00",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 1,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "TEAM SPORT ISOLA",
+          "date": "19/12/2026",
+          "time": "19:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": 10,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "CSS VR",
+          "away": "VIRGILIANA MN",
+          "date": "20/12/2026",
+          "time": "13:45",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": 28,
+          "awayScore": 3,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "TEAM SPORT ISOLA",
+          "date": "10/01/2027",
+          "time": "10:30",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "CSS VR",
+          "away": "RANGERS PN VICENZA",
+          "date": "10/01/2027",
+          "time": "13:45",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-610": {
+      "id": "ven-610",
+      "region": "Veneto",
+      "category": "u18-m",
+      "title": "Juniores B maschile",
+      "phase": "Campionato",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=610",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "RANGERS PN VICENZA",
+          "points": 9,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 70,
+          "goalsAgainst": 25,
+          "goalDifference": 45
+        },
+        {
+          "name": "RN TRENTO",
+          "points": 9,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 40,
+          "goalsAgainst": 32,
+          "goalDifference": 8
+        },
+        {
+          "name": "ASD BOLZANO NUOTO",
+          "points": 6,
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 39,
+          "goalsAgainst": 26,
+          "goalDifference": 13
+        },
+        {
+          "name": "TEAM SPORT ISOLA",
+          "points": 3,
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 27,
+          "goalsAgainst": 41,
+          "goalDifference": -14
+        },
+        {
+          "name": "ASD MESTRINA NUOTO",
+          "points": 0,
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 26,
+          "goalsAgainst": 43,
+          "goalDifference": -17
+        },
+        {
+          "name": "NEO RN VERONA",
+          "points": 0,
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 25,
+          "goalsAgainst": 60,
+          "goalDifference": -35
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "RN TRENTO",
+          "away": "NEO RN VERONA",
+          "date": "28/11/2026",
+          "time": "17:45",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": 17,
+          "awayScore": 12,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "28/11/2026",
+          "time": "19:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": 21,
+          "awayScore": 10,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "TEAM SPORT ISOLA",
+          "date": "29/11/2026",
+          "time": "11:45",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": 11,
+          "awayScore": 7,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "06/12/2026",
+          "time": "12:00",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 12,
+          "awayScore": 8,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "RN TRENTO",
+          "date": "08/12/2026",
+          "time": "11:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": 12,
+          "awayScore": 13,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "RANGERS PN VICENZA",
+          "date": "08/12/2026",
+          "time": "12:00",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": 7,
+          "awayScore": 27,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "RANGERS PN VICENZA",
+          "date": "13/12/2026",
+          "time": "13:15",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 8,
+          "awayScore": 22,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "NEO RN VERONA",
+          "date": "13/12/2026",
+          "time": "13:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": 16,
+          "awayScore": 6,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "RN TRENTO",
+          "date": "20/12/2026",
+          "time": "14:00",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": 8,
+          "awayScore": 10,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "RN TRENTO",
+          "date": "10/01/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "NEO RN VERONA",
+          "date": "20/01/2027",
+          "time": "21:30",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "24/01/2027",
+          "time": "10:00",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "24/01/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "RN TRENTO",
+          "away": "TEAM SPORT ISOLA",
+          "date": "",
+          "time": "",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "RN TRENTO",
+          "date": "07/02/2027",
+          "time": "16:30",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "NEO RN VERONA",
+          "date": "11/04/2027",
+          "time": "15:30",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "TEAM SPORT ISOLA",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "RN TRENTO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "TEAM SPORT ISOLA",
+          "date": "07/03/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "21/03/2027",
+          "time": "12:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "RN TRENTO",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "TEAM SPORT ISOLA",
+          "date": "04/04/2027",
+          "time": "10:00",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "04/04/2027",
+          "time": "14:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "RN TRENTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "",
+          "time": "",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "18/04/2027",
+          "time": "14:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "NEO RN VERONA",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "RN TRENTO",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-611": {
+      "id": "ven-611",
+      "region": "Veneto",
+      "category": "u18-m",
+      "title": "Juniores B maschile",
+      "phase": "Campionato",
+      "group": "Girone B",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=611",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "SPORTIVAMENTE BL",
+          "points": 9,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 69,
+          "goalsAgainst": 25,
+          "goalDifference": 44
+        },
+        {
+          "name": "CITTA' SPORT VICENZA",
+          "points": 6,
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 31,
+          "goalsAgainst": 19,
+          "goalDifference": 12
+        },
+        {
+          "name": "SL PREGANZIOL",
+          "points": 6,
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 29,
+          "goalsAgainst": 27,
+          "goalDifference": 2
+        },
+        {
+          "name": "SIS NUOTO VERONA",
+          "points": 3,
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 23,
+          "goalsAgainst": 42,
+          "goalDifference": -19
+        },
+        {
+          "name": "GABBIANO NUOTO",
+          "points": 1,
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "goalsFor": 22,
+          "goalsAgainst": 29,
+          "goalDifference": -7
+        },
+        {
+          "name": "SSD 2001 SRL",
+          "points": 1,
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "goalsFor": 28,
+          "goalsAgainst": 60,
+          "goalDifference": -32
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "29/11/2026",
+          "time": "13:30",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": 12,
+          "awayScore": 6,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "SSD 2001 SRL",
+          "date": "29/11/2026",
+          "time": "15:45",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": 16,
+          "awayScore": 9,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "GABBIANO NUOTO",
+          "date": "13/12/2026",
+          "time": "16:00",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": 11,
+          "awayScore": 7,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "SL PREGANZIOL",
+          "date": "05/12/2026",
+          "time": "17:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": 12,
+          "awayScore": 4,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "SSD 2001 SRL",
+          "date": "05/12/2026",
+          "time": "19:30",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": 9,
+          "awayScore": 9,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "SPORTIVAMENTE BL",
+          "date": "05/12/2026",
+          "time": "19:45",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": 9,
+          "awayScore": 22,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "SL PREGANZIOL",
+          "date": "20/12/2026",
+          "time": "10:00",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": 6,
+          "awayScore": 9,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "SSD 2001 SRL",
+          "date": "20/12/2026",
+          "time": "13:15",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": 35,
+          "awayScore": 10,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "20/12/2026",
+          "time": "17:00",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": 3,
+          "awayScore": 13,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "SSD 2001 SRL",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "10/01/2027",
+          "time": "14:00",
+          "venue": "PIOVE DI SACCO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "SIS NUOTO VERONA",
+          "date": "10/01/2027",
+          "time": "16:30",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "GABBIANO NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "GABBIANO NUOTO",
+          "date": "23/01/2027",
+          "time": "17:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "SSD 2001 SRL",
+          "away": "SIS NUOTO VERONA",
+          "date": "23/01/2027",
+          "time": "20:45",
+          "venue": "PIOVE DI SACCO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "SPORTIVAMENTE BL",
+          "date": "23/01/2027",
+          "time": "21:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "SPORTIVAMENTE BL",
+          "date": "06/02/2027",
+          "time": "17:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "SSD 2001 SRL",
+          "away": "SL PREGANZIOL",
+          "date": "07/02/2027",
+          "time": "14:00",
+          "venue": "PIOVE DI SACCO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "SIS NUOTO VERONA",
+          "date": "13/02/2027",
+          "time": "19:30",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "SIS NUOTO VERONA",
+          "date": "21/02/2027",
+          "time": "13:30",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "SSD 2001 SRL",
+          "away": "GABBIANO NUOTO",
+          "date": "21/02/2027",
+          "time": "14:00",
+          "venue": "PIOVE DI SACCO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "21/02/2027",
+          "time": "15:45",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "SIS NUOTO VERONA",
+          "date": "06/03/2027",
+          "time": "17:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "SSD 2001 SRL",
+          "away": "SPORTIVAMENTE BL",
+          "date": "07/03/2027",
+          "time": "14:00",
+          "venue": "PIOVE DI SACCO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "GABBIANO NUOTO",
+          "date": "07/03/2027",
+          "time": "15:45",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "SSD 2001 SRL",
+          "date": "03/04/2027",
+          "time": "17:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "SPORTIVAMENTE BL",
+          "date": "04/04/2027",
+          "time": "12:00",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "SL PREGANZIOL",
+          "date": "04/04/2027",
+          "time": "14:00",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "18/04/2027",
+          "time": "12:00",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "SL PREGANZIOL",
+          "date": "18/04/2027",
+          "time": "13:30",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "SSD 2001 SRL",
+          "date": "18/04/2027",
+          "time": "16:00",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-614": {
+      "id": "ven-614",
+      "region": "Veneto",
+      "category": "u20-f",
+      "title": "Cadette femminile",
+      "phase": "Campionato",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=614",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "CS PLEBISCITO",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "RN BOLOGNA",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "WP MILANO METANOPOLI",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "RN BOLOGNA",
+          "date": "",
+          "time": "",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "WP MILANO METANOPOLI",
+          "date": "",
+          "time": "",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "RN BOLOGNA",
+          "away": "CS PLEBISCITO",
+          "date": "",
+          "time": "",
+          "venue": "BOLOGNA - Piscina Sterlino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "RN BOLOGNA",
+          "away": "WP MILANO METANOPOLI",
+          "date": "",
+          "time": "",
+          "venue": "BOLOGNA - Piscina Sterlino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "WP MILANO METANOPOLI",
+          "away": "CS PLEBISCITO",
+          "date": "",
+          "time": "",
+          "venue": "MILANO - Piscina Cozzi",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "WP MILANO METANOPOLI",
+          "away": "RN BOLOGNA",
+          "date": "",
+          "time": "",
+          "venue": "MILANO - Piscina Cozzi",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        }
+      ],
+      "sharedRegions": [
+        "Emilia-Romagna",
+        "Lombardia"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-612": {
+      "id": "ven-612",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Campionato",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=612",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "NEO RN VERONA",
+          "points": 3,
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 25,
+          "goalsAgainst": 10,
+          "goalDifference": 15
+        },
+        {
+          "name": "RANGERS PN VICENZA",
+          "points": 3,
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 17,
+          "goalsAgainst": 5,
+          "goalDifference": 12
+        },
+        {
+          "name": "CS PLEBISCITO",
+          "points": 3,
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 18,
+          "goalsAgainst": 11,
+          "goalDifference": 7
+        },
+        {
+          "name": "ASD MESTRINA NUOTO",
+          "points": 3,
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 7,
+          "goalsAgainst": 6,
+          "goalDifference": 1
+        },
+        {
+          "name": "TEAM SPORT ISOLA",
+          "points": 1,
+          "played": 2,
+          "won": 0,
+          "drawn": 1,
+          "lost": 1,
+          "goalsFor": 12,
+          "goalsAgainst": 24,
+          "goalDifference": -12
+        },
+        {
+          "name": "ASD BOLZANO NUOTO",
+          "points": 1,
+          "played": 2,
+          "won": 0,
+          "drawn": 1,
+          "lost": 1,
+          "goalsFor": 17,
+          "goalsAgainst": 32,
+          "goalDifference": -15
+        },
+        {
+          "name": "PN TRIESTE",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "CSS VR",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 17,
+          "goalsAgainst": 25,
+          "goalDifference": -8
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "CSS VR",
+          "date": "20/12/2026",
+          "time": "15:00",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": 18,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "NEO RN VERONA",
+          "date": "13/01/2027",
+          "time": "21:30",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "PN TRIESTE",
+          "away": "RANGERS PN VICENZA",
+          "date": "07/02/2027",
+          "time": "18:00",
+          "venue": "TRIESTE - Piscina B. Bianchi",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "10/04/2027",
+          "time": "16:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "NEO RN VERONA",
+          "date": "13/12/2026",
+          "time": "10:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": 10,
+          "awayScore": 25,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "RANGERS PN VICENZA",
+          "date": "13/12/2026",
+          "time": "11:45",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 5,
+          "awayScore": 17,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "CSS VR",
+          "date": "13/12/2026",
+          "time": "14:00",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": 7,
+          "awayScore": 6,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "PN TRIESTE",
+          "away": "CS PLEBISCITO",
+          "date": "",
+          "time": "",
+          "venue": "TRIESTE - Piscina B. Bianchi",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "17/01/2027",
+          "time": "12:00",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "PN TRIESTE",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "31/01/2027",
+          "time": "13:30",
+          "venue": "TRIESTE - Piscina B. Bianchi",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "CSS VR",
+          "away": "TEAM SPORT ISOLA",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "RANGERS PN VICENZA",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "16/01/2027",
+          "time": "19:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "CSS VR",
+          "away": "PN TRIESTE",
+          "date": "24/01/2027",
+          "time": "15:15",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "TEAM SPORT ISOLA",
+          "date": "31/01/2027",
+          "time": "12:00",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "CSS VR",
+          "away": "NEO RN VERONA",
+          "date": "14/02/2027",
+          "time": "13:45",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "PN TRIESTE",
+          "date": "14/02/2027",
+          "time": "15:30",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "CS PLEBISCITO",
+          "date": "25/04/2027",
+          "time": "12:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "TEAM SPORT ISOLA",
+          "date": "20/12/2026",
+          "time": "14:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": 7,
+          "awayScore": 7,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "CSS VR",
+          "date": "28/02/2027",
+          "time": "15:30",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "PN TRIESTE",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "CS PLEBISCITO",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "RANGERS PN VICENZA",
+          "date": "14/03/2027",
+          "time": "12:00",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "CSS VR",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "14/03/2027",
+          "time": "13:45",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "14/03/2027",
+          "time": "14:00",
+          "venue": "VERONA - Piiscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "PN TRIESTE",
+          "away": "NEO RN VERONA",
+          "date": "",
+          "time": "",
+          "venue": "TRIESTE - Piscina B. Bianchi",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "30/01/2027",
+          "time": "19:45",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "PN TRIESTE",
+          "date": "21/03/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "CSS VR",
+          "away": "CS PLEBISCITO",
+          "date": "21/03/2027",
+          "time": "15:15",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "TEAM SPORT ISOLA",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "PN TRIESTE",
+          "date": "10/02/2027",
+          "time": "19:30",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "13/02/2027",
+          "time": "18:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "TEAM SPORT ISOLA",
+          "date": "07/03/2027",
+          "time": "15:30",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "CSS VR",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "04/04/2027",
+          "time": "15:15",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "NEO RN VERONA",
+          "date": "11/04/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "PN TRIESTE",
+          "date": "01/05/2027",
+          "time": "14:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "CS PLEBISCITO",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "CSS VR",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Piscina Belvedere",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "20/03/2027",
+          "time": "16:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "PN TRIESTE",
+          "away": "CSS VR",
+          "date": "18/04/2027",
+          "time": "15:15",
+          "venue": "TRIESTE - Piscina B. Bianchi",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "CS PLEBISCITO",
+          "date": "25/04/2027",
+          "time": "14:00",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "NEO RN VERONA",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "02/05/2027",
+          "time": "12:00",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "02/05/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "PN TRIESTE",
+          "away": "TEAM SPORT ISOLA",
+          "date": "02/05/2027",
+          "time": "15:30",
+          "venue": "TRIESTE - Piscina B. Bianchi",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "CSS VR",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "28/02/2027",
+          "time": "14:00",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "CS PLEBISCITO",
+          "away": "NEO RN VERONA",
+          "date": "09/05/2027",
+          "time": "12:00",
+          "venue": "PADOVA - Piscina CS Plebiscito",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "CSS VR",
+          "away": "RANGERS PN VICENZA",
+          "date": "09/05/2027",
+          "time": "15:15",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "PN TRIESTE",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "TRIESTE - Piscina B. Bianchi",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "CS PLEBISCITO",
+          "date": "16/05/2027",
+          "time": "14:00",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "CSS VR",
+          "date": "",
+          "time": "",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "TEAM SPORT ISOLA",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "NEO RN VERONA",
+          "away": "PN TRIESTE",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Centro Federale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-613": {
+      "id": "ven-613",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Campionato",
+      "group": "Girone B",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=613",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "SL PREGANZIOL",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 50,
+          "goalsAgainst": 17,
+          "goalDifference": 33
+        },
+        {
+          "name": "RN TRENTO",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 29,
+          "goalsAgainst": 23,
+          "goalDifference": 6
+        },
+        {
+          "name": "CITTA' SPORT VICENZA",
+          "points": 3,
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 18,
+          "goalsAgainst": 5,
+          "goalDifference": 13
+        },
+        {
+          "name": "GABBIANO NUOTO",
+          "points": 3,
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 17,
+          "goalsAgainst": 8,
+          "goalDifference": 9
+        },
+        {
+          "name": "SPORTIVAMENTE BL",
+          "points": 0,
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 11,
+          "goalsAgainst": 12,
+          "goalDifference": -1
+        },
+        {
+          "name": "SIS NUOTO VERONA",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 22,
+          "goalsAgainst": 41,
+          "goalDifference": -19
+        },
+        {
+          "name": "COREVOLUTION",
+          "points": 0,
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 7,
+          "goalsAgainst": 26,
+          "goalDifference": -19
+        },
+        {
+          "name": "VIRGILIANA MN",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 13,
+          "goalsAgainst": 35,
+          "goalDifference": -22
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "GABBIANO NUOTO",
+          "date": "06/12/2026",
+          "time": "10:30",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 8,
+          "awayScore": 17,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "RN TRENTO",
+          "away": "SPORTIVAMENTE BL",
+          "date": "19/12/2026",
+          "time": "19:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": 12,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "SIS NUOTO VERONA",
+          "date": "19/12/2026",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": 24,
+          "awayScore": 10,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "COREVOLUTION",
+          "date": "",
+          "time": "",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "COREVOLUTION",
+          "away": "SL PREGANZIOL",
+          "date": "12/12/2026",
+          "time": "18:30",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": 7,
+          "awayScore": 26,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "13/12/2026",
+          "time": "10:15",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 5,
+          "awayScore": 18,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "RN TRENTO",
+          "date": "13/12/2026",
+          "time": "17:45",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": 12,
+          "awayScore": 17,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "GABBIANO NUOTO",
+          "date": "09/01/2027",
+          "time": "19:00",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "SL PREGANZIOL",
+          "date": "17/01/2027",
+          "time": "12:00",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "SIS NUOTO VERONA",
+          "date": "17/01/2027",
+          "time": "13:30",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "RN TRENTO",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "17/01/2027",
+          "time": "14:45",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "COREVOLUTION",
+          "date": "",
+          "time": "",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "RN TRENTO",
+          "date": "31/01/2027",
+          "time": "10:30",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "GABBIANO NUOTO",
+          "date": "31/01/2027",
+          "time": "11:45",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "31/01/2027",
+          "time": "14:00",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "COREVOLUTION",
+          "away": "SPORTIVAMENTE BL",
+          "date": "",
+          "time": "",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "GABBIANO NUOTO",
+          "date": "14/02/2027",
+          "time": "11:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "RN TRENTO",
+          "away": "COREVOLUTION",
+          "date": "14/02/2027",
+          "time": "13:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "SL PREGANZIOL",
+          "date": "14/02/2027",
+          "time": "13:30",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "VIRGILIANA MN",
+          "date": "14/02/2027",
+          "time": "14:00",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "VIRGILIANA MN",
+          "date": "21/02/2027",
+          "time": "14:00",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "RN TRENTO",
+          "date": "27/02/2027",
+          "time": "19:30",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "COREVOLUTION",
+          "away": "SIS NUOTO VERONA",
+          "date": "",
+          "time": "",
+          "venue": "SANT'URBANO - Piscina Intercomunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "",
+          "time": "",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "SIS NUOTO VERONA",
+          "date": "13/03/2027",
+          "time": "17:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "RN TRENTO",
+          "away": "SL PREGANZIOL",
+          "date": "14/03/2027",
+          "time": "13:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "VIRGILIANA MN",
+          "date": "14/03/2027",
+          "time": "13:30",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "COREVOLUTION",
+          "away": "GABBIANO NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "VIRGILIANA MN",
+          "date": "21/03/2027",
+          "time": "12:00",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "SL PREGANZIOL",
+          "date": "21/03/2027",
+          "time": "15:30",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "COREVOLUTION",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "",
+          "time": "",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "RN TRENTO",
+          "date": "",
+          "time": "",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "RN TRENTO",
+          "away": "SIS NUOTO VERONA",
+          "date": "03/04/2027",
+          "time": "20:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "SPORTIVAMENTE BL",
+          "date": "04/04/2027",
+          "time": "10:00",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "VIRGILIANA MN",
+          "date": "04/04/2027",
+          "time": "11:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "COREVOLUTION",
+          "date": "",
+          "time": "",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "RN TRENTO",
+          "date": "10/04/2027",
+          "time": "17:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "GABBIANO NUOTO",
+          "date": "11/04/2027",
+          "time": "14:00",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "COREVOLUTION",
+          "away": "VIRGILIANA MN",
+          "date": "",
+          "time": "",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "SPORTIVAMENTE BL",
+          "date": "",
+          "time": "",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "SL PREGANZIOL",
+          "date": "24/04/2027",
+          "time": "17:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "SIS NUOTO VERONA",
+          "date": "24/04/2027",
+          "time": "19:30",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "RN TRENTO",
+          "away": "VIRGILIANA MN",
+          "date": "25/04/2027",
+          "time": "13:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "COREVOLUTION",
+          "date": "",
+          "time": "",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "17/04/2027",
+          "time": "19:30",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "COREVOLUTION",
+          "away": "RN TRENTO",
+          "date": "",
+          "time": "",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "SPORTIVAMENTE BL",
+          "date": "",
+          "time": "",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "SIS NUOTO VERONA",
+          "date": "",
+          "time": "",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "RN TRENTO",
+          "away": "GABBIANO NUOTO",
+          "date": "09/05/2027",
+          "time": "13:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "COREVOLUTION",
+          "date": "09/05/2027",
+          "time": "14:00",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "SPORTIVAMENTE BL",
+          "date": "",
+          "time": "",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "SL PREGANZIOL",
+          "date": "",
+          "time": "",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "COREVOLUTION",
+          "date": "15/05/2027",
+          "time": "19:30",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "16/05/2027",
+          "time": "14:00",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "RN TRENTO",
+          "date": "16/05/2027",
+          "time": "14:00",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "SPORTIVAMENTE BL",
+          "date": "",
+          "time": "",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-615": {
+      "id": "ven-615",
+      "region": "Veneto",
+      "category": "c-m",
+      "title": "Serie C maschile",
+      "phase": "Campionato",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=615",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "COMO NUOTO",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "COREVOLUTION",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "ASD MESTRINA NUOTO",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "ASD BOLZANO NUOTO",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "PN COMO",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "RANGERS PN VICENZA",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "RN OROBICA",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "SC MILANO 2",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "SL PREGANZIOL",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        {
+          "name": "RN TRENTO",
+          "points": 0,
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "COMO NUOTO",
+          "date": "09/01/2027",
+          "time": "18:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "RN TRENTO",
+          "away": "SL PREGANZIOL",
+          "date": "09/01/2027",
+          "time": "18:15",
+          "venue": "ROVERETO - Centro Natatorio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "PN COMO",
+          "away": "RANGERS PN VICENZA",
+          "date": "09/01/2027",
+          "time": "18:30",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "RN OROBICA",
+          "away": "COREVOLUTION",
+          "date": "09/01/2027",
+          "time": "19:00",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1° Giornata",
+          "home": "SC MILANO 2",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "09/01/2027",
+          "time": "20:30",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "COMO NUOTO",
+          "away": "RN TRENTO",
+          "date": "16/01/2027",
+          "time": "18:30",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "SC MILANO 2",
+          "away": "PN COMO",
+          "date": "16/01/2027",
+          "time": "19:00",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "RN OROBICA",
+          "date": "16/01/2027",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "16/01/2027",
+          "time": "20:30",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "COREVOLUTION",
+          "date": "27/01/2027",
+          "time": "20:45",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "RN OROBICA",
+          "away": "COMO NUOTO",
+          "date": "23/01/2027",
+          "time": "17:30",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "RN TRENTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "23/01/2027",
+          "time": "18:15",
+          "venue": "ROVERETO - Centro Natatorio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "SC MILANO 2",
+          "date": "23/01/2027",
+          "time": "19:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "COREVOLUTION",
+          "date": "23/01/2027",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "PN COMO",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "COMO NUOTO",
+          "away": "SL PREGANZIOL",
+          "date": "30/01/2027",
+          "time": "18:30",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "COREVOLUTION",
+          "away": "PN COMO",
+          "date": "30/01/2027",
+          "time": "18:30",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "SC MILANO 2",
+          "away": "RN TRENTO",
+          "date": "30/01/2027",
+          "time": "19:00",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "RN OROBICA",
+          "date": "30/01/2027",
+          "time": "19:15",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "30/01/2027",
+          "time": "21:15",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "RN TRENTO",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "06/02/2027",
+          "time": "18:15",
+          "venue": "ROVERETO - Centro Natatorio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "PN COMO",
+          "date": "06/02/2027",
+          "time": "18:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "COMO NUOTO",
+          "away": "COREVOLUTION",
+          "date": "06/02/2027",
+          "time": "18:30",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "RN OROBICA",
+          "away": "SC MILANO 2",
+          "date": "06/02/2027",
+          "time": "19:00",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "RANGERS PN VICENZA",
+          "date": "06/02/2027",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "COMO NUOTO",
+          "date": "13/02/2027",
+          "time": "19:15",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "RN OROBICA",
+          "date": "13/02/2027",
+          "time": "20:15",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "COREVOLUTION",
+          "date": "13/02/2027",
+          "time": "20:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "SC MILANO 2",
+          "away": "SL PREGANZIOL",
+          "date": "13/02/2027",
+          "time": "20:30",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "PN COMO",
+          "away": "RN TRENTO",
+          "date": "",
+          "time": "",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "RN TRENTO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "20/02/2027",
+          "time": "18:15",
+          "venue": "ROVERETO - Centro Natatorio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "COMO NUOTO",
+          "away": "SC MILANO 2",
+          "date": "20/02/2027",
+          "time": "18:30",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "COREVOLUTION",
+          "date": "20/02/2027",
+          "time": "19:15",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "20/02/2027",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "RN OROBICA",
+          "away": "PN COMO",
+          "date": "20/02/2027",
+          "time": "20:45",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "RN TRENTO",
+          "away": "COREVOLUTION",
+          "date": "27/02/2027",
+          "time": "18:15",
+          "venue": "ROVERETO - Centro Natatorio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "COMO NUOTO",
+          "date": "27/02/2027",
+          "time": "20:15",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "SC MILANO 2",
+          "away": "RANGERS PN VICENZA",
+          "date": "27/02/2027",
+          "time": "20:30",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "RN OROBICA",
+          "date": "28/02/2027",
+          "time": "17:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8° Giornata",
+          "home": "PN COMO",
+          "away": "SL PREGANZIOL",
+          "date": "",
+          "time": "",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "COMO NUOTO",
+          "away": "PN COMO",
+          "date": "06/03/2027",
+          "time": "18:30",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "COREVOLUTION",
+          "away": "SC MILANO 2",
+          "date": "06/03/2027",
+          "time": "18:30",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "RN OROBICA",
+          "away": "RN TRENTO",
+          "date": "06/03/2027",
+          "time": "19:00",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "06/03/2027",
+          "time": "19:15",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "06/03/2027",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "COMO NUOTO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "13/03/2027",
+          "time": "18:30",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "COREVOLUTION",
+          "away": "RN OROBICA",
+          "date": "13/03/2027",
+          "time": "18:30",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "PN COMO",
+          "date": "13/03/2027",
+          "time": "19:15",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "RN TRENTO",
+          "date": "13/03/2027",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "SC MILANO 2",
+          "date": "13/03/2027",
+          "time": "20:15",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "20/03/2027",
+          "time": "18:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "RN TRENTO",
+          "away": "COMO NUOTO",
+          "date": "20/03/2027",
+          "time": "18:15",
+          "venue": "ROVERETO - Centro Natatorio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "COREVOLUTION",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "20/03/2027",
+          "time": "18:30",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "RN OROBICA",
+          "away": "SL PREGANZIOL",
+          "date": "20/03/2027",
+          "time": "19:00",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11° Giornata",
+          "home": "PN COMO",
+          "away": "SC MILANO 2",
+          "date": "",
+          "time": "",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "SC MILANO 2",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "03/04/2027",
+          "time": "17:30",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "COMO NUOTO",
+          "away": "RN OROBICA",
+          "date": "03/04/2027",
+          "time": "18:30",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "COREVOLUTION",
+          "away": "SL PREGANZIOL",
+          "date": "03/04/2027",
+          "time": "18:30",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "RN TRENTO",
+          "date": "03/04/2027",
+          "time": "19:15",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "PN COMO",
+          "date": "03/04/2027",
+          "time": "20:15",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "RN OROBICA",
+          "away": "RANGERS PN VICENZA",
+          "date": "10/04/2027",
+          "time": "17:30",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "10/04/2027",
+          "time": "18:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "COMO NUOTO",
+          "date": "10/04/2027",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "PN COMO",
+          "away": "COREVOLUTION",
+          "date": "",
+          "time": "",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "13° Giornata",
+          "home": "RN TRENTO",
+          "away": "SC MILANO 2",
+          "date": "",
+          "time": "",
+          "venue": "ROVERETO - Centro Natatorio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "COREVOLUTION",
+          "away": "COMO NUOTO",
+          "date": "17/04/2027",
+          "time": "18:30",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "SC MILANO 2",
+          "away": "RN OROBICA",
+          "date": "17/04/2027",
+          "time": "19:00",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "SL PREGANZIOL",
+          "date": "17/04/2027",
+          "time": "19:15",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "RN TRENTO",
+          "date": "17/04/2027",
+          "time": "20:15",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14° Giornata",
+          "home": "PN COMO",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "15° Giornata",
+          "home": "COREVOLUTION",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "24/04/2027",
+          "time": "18:30",
+          "venue": "SANT’URBANO - Piscina Intercomunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "15° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "SC MILANO 2",
+          "date": "24/04/2027",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "15° Giornata",
+          "home": "RN OROBICA",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "24/04/2027",
+          "time": "20:45",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "15° Giornata",
+          "home": "COMO NUOTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "",
+          "time": "",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "15° Giornata",
+          "home": "RN TRENTO",
+          "away": "PN COMO",
+          "date": "",
+          "time": "",
+          "venue": "ROVERETO - Centro Natatorio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "16° Giornata",
+          "home": "COREVOLUTION",
+          "away": "RANGERS PN VICENZA",
+          "date": "01/05/2027",
+          "time": "14:30",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "16° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "RN TRENTO",
+          "date": "01/05/2027",
+          "time": "18:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "16° Giornata",
+          "home": "SC MILANO 2",
+          "away": "COMO NUOTO",
+          "date": "01/05/2027",
+          "time": "19:00",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "16° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "SL PREGANZIOL",
+          "date": "",
+          "time": "",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "16° Giornata",
+          "home": "PN COMO",
+          "away": "RN OROBICA",
+          "date": "",
+          "time": "",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "17° Giornata",
+          "home": "COMO NUOTO",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "08/05/2027",
+          "time": "18:30",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "17° Giornata",
+          "home": "COREVOLUTION",
+          "away": "RN TRENTO",
+          "date": "08/05/2027",
+          "time": "18:30",
+          "venue": "SANT'URBANO - Piscina Intercomunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "17° Giornata",
+          "home": "RANGERS PN VICENZA",
+          "away": "SC MILANO 2",
+          "date": "08/05/2027",
+          "time": "19:15",
+          "venue": "VICENZA - Palazzetto del Nuoto",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "17° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "PN COMO",
+          "date": "08/05/2027",
+          "time": "19:15",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "17° Giornata",
+          "home": "RN OROBICA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "08/05/2027",
+          "time": "20:45",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "18° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "SL PREGANZIOL",
+          "date": "15/05/2027",
+          "time": "18:00",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "18° Giornata",
+          "home": "SC MILANO 2",
+          "away": "COREVOLUTION",
+          "date": "15/05/2027",
+          "time": "19:00",
+          "venue": "ROMANO DI LOMBARDIA - Piscina Comunale",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "18° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "RANGERS PN VICENZA",
+          "date": "15/05/2027",
+          "time": "20:15",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "18° Giornata",
+          "home": "PN COMO",
+          "away": "COMO NUOTO",
+          "date": "",
+          "time": "",
+          "venue": "CANTU' - Piscina Comunale Forus",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "18° Giornata",
+          "home": "RN TRENTO",
+          "away": "RN OROBICA",
+          "date": "",
+          "time": "",
+          "venue": "ROVERETO - Centro Natatorio",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        }
+      ],
+      "sharedRegions": [
+        "Trentino-Alto Adige",
+        "Lombardia"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire."
+    },
+    "ven-600": {
+      "id": "ven-600",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Precampionato",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=600",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "CSS VR",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 72,
+          "goalsAgainst": 4,
+          "goalDifference": 68
+        },
+        {
+          "name": "VIRGILIANA MN",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 28,
+          "goalsAgainst": 36,
+          "goalDifference": -8
+        },
+        {
+          "name": "COREVOLUTION",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 14,
+          "goalsAgainst": 74,
+          "goalDifference": -60
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "COREVOLUTION",
+          "away": "CSS VR",
+          "date": "08/11/2026",
+          "time": "14:30",
+          "venue": "SANT'URBANO - Piscina Intercomunle",
+          "homeScore": 2,
+          "awayScore": 48,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "VIRGILIANA MN",
+          "away": "COREVOLUTION",
+          "date": "15/11/2026",
+          "time": "10:30",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 26,
+          "awayScore": 12,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "CSS VR",
+          "away": "VIRGILIANA MN",
+          "date": "22/11/2026",
+          "time": "17:00",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": 24,
+          "awayScore": 2,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire. Fase preliminare conclusa, conservata per la stagione 2026/27."
+    },
+    "ven-601": {
+      "id": "ven-601",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Precampionato",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=601",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "ASD MESTRINA NUOTO",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 39,
+          "goalsAgainst": 13,
+          "goalDifference": 26
+        },
+        {
+          "name": "SPORTIVAMENTE BL",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 20,
+          "goalsAgainst": 22,
+          "goalDifference": -2
+        },
+        {
+          "name": "SL PREGANZIOL",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 10,
+          "goalsAgainst": 34,
+          "goalDifference": -24
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "SL PREGANZIOL",
+          "away": "SPORTIVAMENTE BL",
+          "date": "08/11/2026",
+          "time": "15:45",
+          "venue": "PREGANZIOL - Piscina Comunale",
+          "homeScore": 5,
+          "awayScore": 12,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "SPORTIVAMENTE BL",
+          "away": "ASD MESTRINA NUOTO",
+          "date": "15/11/2026",
+          "time": "13:30",
+          "venue": "BELLUNO - Piscina Comunale",
+          "homeScore": 8,
+          "awayScore": 17,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "ASD MESTRINA NUOTO",
+          "away": "SL PREGANZIOL",
+          "date": "22/11/2026",
+          "time": "14:00",
+          "venue": "MESTRE - Piscina del Centro",
+          "homeScore": 22,
+          "awayScore": 5,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire. Fase preliminare conclusa, conservata per la stagione 2026/27."
+    },
+    "ven-602": {
+      "id": "ven-602",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Precampionato",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=602",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "TEAM SPORT ISOLA",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 45,
+          "goalsAgainst": 13,
+          "goalDifference": 32
+        },
+        {
+          "name": "RN TRENTO",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 30,
+          "goalsAgainst": 32,
+          "goalDifference": -2
+        },
+        {
+          "name": "GABBIANO NUOTO",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 13,
+          "goalsAgainst": 43,
+          "goalDifference": -30
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "GABBIANO NUOTO",
+          "away": "TEAM SPORT ISOLA",
+          "date": "07/11/2026",
+          "time": "20:00",
+          "venue": "CAMPODARSEGO - Piscina CS Gabbiano",
+          "homeScore": 6,
+          "awayScore": 20,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "RN TRENTO",
+          "away": "GABBIANO NUOTO",
+          "date": "15/11/2026",
+          "time": "13:00",
+          "venue": "TRENTO - Piscina Ito del Favero Madonna Bianca",
+          "homeScore": 23,
+          "awayScore": 7,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "TEAM SPORT ISOLA",
+          "away": "RN TRENTO",
+          "date": "22/11/2026",
+          "time": "11:00",
+          "venue": "MANTOVA - Piscina E. Dugoni",
+          "homeScore": 25,
+          "awayScore": 7,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire. Fase preliminare conclusa, conservata per la stagione 2026/27."
+    },
+    "ven-603": {
+      "id": "ven-603",
+      "region": "Veneto",
+      "category": "u16-m",
+      "title": "Allievi maschile",
+      "phase": "Precampionato",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=603",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "ASD BOLZANO NUOTO",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 41,
+          "goalsAgainst": 26,
+          "goalDifference": 15
+        },
+        {
+          "name": "CITTA' SPORT VICENZA",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 25,
+          "goalsAgainst": 27,
+          "goalDifference": -2
+        },
+        {
+          "name": "SIS NUOTO VERONA",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 29,
+          "goalsAgainst": 42,
+          "goalDifference": -13
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "ASD BOLZANO NUOTO",
+          "away": "SIS NUOTO VERONA",
+          "date": "14/11/2026",
+          "time": "18:30",
+          "venue": "BOLZANO - Piscina A. Pircher",
+          "homeScore": 30,
+          "awayScore": 13,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "SIS NUOTO VERONA",
+          "away": "CITTA' SPORT VICENZA",
+          "date": "07/11/2026",
+          "time": "18:15",
+          "venue": "VERONA - Piscina le Grazie",
+          "homeScore": 16,
+          "awayScore": 12,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "CITTA' SPORT VICENZA",
+          "away": "ASD BOLZANO NUOTO",
+          "date": "22/11/2026",
+          "time": "11:00",
+          "venue": "VICENZA - Centro Sport Palladio",
+          "homeScore": 13,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "sharedRegions": [
+        "Friuli-Venezia Giulia",
+        "Trentino-Alto Adige"
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire. Fase preliminare conclusa, conservata per la stagione 2026/27."
+    },
+    "ven-604": {
+      "id": "ven-604",
+      "region": "Veneto",
+      "category": "u18-m",
+      "title": "Juniores A maschile",
+      "phase": "Preliminary round",
+      "group": "Girone 7",
+      "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=604",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:06:40Z",
+      "standings": [
+        {
+          "name": "PN TRIESTE",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 56,
+          "goalsAgainst": 7,
+          "goalDifference": 49
+        },
+        {
+          "name": "CSS VR",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 8,
+          "goalsAgainst": 30,
+          "goalDifference": -22
+        },
+        {
+          "name": "ONDA BLU SCSD",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 8,
+          "goalsAgainst": 35,
+          "goalDifference": -27
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1° Giornata",
+          "home": "PN TRIESTE",
+          "away": "ONDA BLU SCSD",
+          "date": "15/11/2026",
+          "time": "13:45",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": 30,
+          "awayScore": 4,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2° Giornata",
+          "home": "ONDA BLU SCSD",
+          "away": "CSS VR",
+          "date": "15/11/2026",
+          "time": "15:15",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": 4,
+          "awayScore": 5,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3° Giornata",
+          "home": "CSS VR",
+          "away": "PN TRIESTE",
+          "date": "15/11/2026",
+          "time": "16:45",
+          "venue": "VERONA - Piscina Monte Bianco",
+          "homeScore": 3,
+          "awayScore": 26,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "dataNotice": "Calendario e classifica del comitato FIN Veneto; i risultati possono essere in attesa di omologazione. La fonte distingue gli incontri ancora da definire. Fase preliminare conclusa, conservata per la stagione 2026/27."
+    }
+  },
+  "attempts": {
+    "ven-605": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-606": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-607": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-608": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-609": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-610": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-611": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-614": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-612": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-613": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-615": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-600": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-601": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-602": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-603": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    },
+    "ven-604": {
+      "ok": true,
+      "checkedAt": "2026-12-28T12:06:40Z"
+    }
+  }
+}
