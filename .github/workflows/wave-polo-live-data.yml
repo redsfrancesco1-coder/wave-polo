@@ -1,0 +1,62 @@
+name: WAVE POLO - dati automatici
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: wave-polo-live-data
+  cancel-in-progress: false
+jobs:
+  sincronizza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: wave-polo-live-data
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Copia iniziale dei dati verificati
+        run: |
+          mkdir -p public/data
+          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json; do
+            if [ ! -s "public/data/$f" ]; then
+              if curl --fail --silent --show-error --location --max-time 30 "https://wave-polo-anteprima-352.juicycabin.chatgpt.site/data/$f" -o "public/data/$f.tmp"; then
+                if node -e 'JSON.parse(require("fs").readFileSync(process.argv[1]))' "public/data/$f.tmp"; then mv "public/data/$f.tmp" "public/data/$f"; fi
+              fi
+              rm -f "public/data/$f.tmp"
+            fi
+          done
+      - name: A1 maschile
+        run: node scripts/update-fin.mjs
+        continue-on-error: true
+      - name: A1F A2 e B maschile
+        run: node scripts/update-national-fin.mjs
+        continue-on-error: true
+      - name: Lombardia
+        run: node scripts/update-regional-fin.mjs
+        continue-on-error: true
+      - name: Lazio
+        run: |
+          if node scripts/update-lazio-fin.mjs --needs-update; then
+            npm install --prefix "$RUNNER_TEMP/wave-lazio" --no-save --package-lock=false playwright@1.56.1
+            WAVE_PLAYWRIGHT_PATH="$RUNNER_TEMP/wave-lazio" node scripts/update-lazio-fin.mjs
+          fi
+        continue-on-error: true
+      - name: Salva i dati separatamente dal sito
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json; do
+            if [ -s "public/data/$f" ] && node -e 'JSON.parse(require("fs").readFileSync(process.argv[1]))' "public/data/$f"; then
+              git add "public/data/$f"
+            fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m 'FIN: aggiorna dati verificati 2026/27'
+            git push origin HEAD:wave-polo-live-data
+          fi
