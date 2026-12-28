@@ -23,7 +23,7 @@ jobs:
       - name: Copia iniziale dei dati verificati
         run: |
           mkdir -p public/data
-          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json; do
+          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json; do
             if [ ! -s "public/data/$f" ]; then
               if curl --fail --silent --show-error --location --max-time 30 "https://wave-polo-anteprima-352.juicycabin.chatgpt.site/data/$f" -o "public/data/$f.tmp"; then
                 if node -e 'JSON.parse(require("fs").readFileSync(process.argv[1]))' "public/data/$f.tmp"; then mv "public/data/$f.tmp" "public/data/$f"; fi
@@ -47,11 +47,66 @@ jobs:
             WAVE_PLAYWRIGHT_PATH="$RUNNER_TEMP/wave-lazio" node scripts/update-lazio-fin.mjs
           fi
         continue-on-error: true
+      - name: Veneto
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {load} from 'cheerio';
+          const path='public/data/fin-veneto.json';
+          const clean=s=>String(s??'').replace(/\s+/g,' ').trim();
+          const key=f=>[f.round,f.home,f.away].map(clean).join('|');
+          function check(x,msg){if(!x)throw new Error(msg)}
+          function date(s){const m=/^(\d{2})\/(\d{2})\/(202[67])$/.exec(s);if(!m)return '';let d=new Date(m[3]+'-'+m[2]+'-'+m[1]+'T00:00:00Z');return !isNaN(d)&&d.toISOString().slice(0,10)===m[3]+'-'+m[2]+'-'+m[1]&&d>=new Date('2026-08-01')&&d<=new Date('2027-08-31')?s:''}
+          function parse(old,cal,ranks,stamp){
+            const fixtures=[],standings=[];let round='';
+            check(cal[0].join('|')==='Giorno|Ora|Locali|Ospiti|Piscina|Ris.','intestazione calendario');
+            check(ranks[0].join('|')==='N°|Squadra|G|V|N|P|RF|RS|Pt','intestazione classifica');
+            for(const row of cal.slice(1)){
+              if(row.length===1){round=clean(row[0]);continue}
+              check(row.length===6&&round,'riga calendario');
+              const [d,t,h,a,v,s]=row.map(clean);check(h&&a&&h!==a,'squadre');
+              const score=/^(\d+)\s*[:\-]\s*(\d+)$/.exec(s);
+              check(!s||score||s==='-'||s==='—','risultato non riconosciuto');
+              fixtures.push({round,home:h,away:a,date:date(d),time:date(d)&&/^\d{1,2}[:.]\d{2}$/.test(t)?t.replace('.',':'):'',venue:v==='d.d'?'':v,homeScore:score?Number(score[1]):null,awayScore:score?Number(score[2]):null,status:score?'Risultato pubblicato':date(d)?'In programma':'Data da definire'});
+            }
+            for(const row of ranks.slice(1)){
+              check(row.length===9,'riga classifica');let [pos,name,...nums]=row.map(clean);
+              check(/^\d+$/.test(pos)&&name&&nums.every(x=>/^-?\d+$/.test(x)),'valori classifica');
+              let [played,won,drawn,lost,goalsFor,goalsAgainst,points]=nums.map(Number);
+              check([played,won,drawn,lost,goalsFor,goalsAgainst].every(x=>x>=0)&&played===won+drawn+lost,'statistiche classifica');
+              standings.push({name,played,won,drawn,lost,goalsFor,goalsAgainst,points,goalDifference:goalsFor-goalsAgainst});
+            }
+            const byKey=new Map(fixtures.map(f=>[key(f),f]));
+            check(fixtures.length>=old.fixtures.length&&standings.length>=old.standings.length&&fixtures.length>0&&byKey.size===fixtures.length,'calendario o classifica incompleti');
+            check(old.fixtures.every(f=>{let n=byKey.get(key(f)); return n&&(f.homeScore==null||n.homeScore!=null&&n.awayScore!=null)}),'partite o risultati mancanti');
+            check(old.standings.every(r=>standings.some(n=>clean(n.name)===clean(r.name)&&n.played>=r.played)),'classifica arretrata o incompleta');
+            return {...old,fixtures,standings,checkedAt:stamp};
+          }
+          async function tables(url,header){
+            const res=await fetch(url,{signal:AbortSignal.timeout(20000),headers:{'User-Agent':'WavePolo data synchronizer (official public fixtures and standings)'}});
+            check(res.ok,'HTTP '+res.status);const $=load(await res.text());check(/\b26\s+27\b|2026\s*[-/]\s*2027/.test($('h1').text()),'stagione non verificata');
+            const all=$('table').toArray().map(t=>$(t).find('tr').toArray().map(tr=>$(tr).children('th,td').toArray().map(td=>clean($(td).text()))).filter(row=>row.length));
+            const found=all.filter(t=>t[0].join('|')===header);check(found.length===1,'tabella non univoca');return found[0];
+          }
+          const data=JSON.parse(fs.readFileSync(path,'utf8'));check(data.season==='2026/27'&&data.catalog?.length&&data.groups,'archivio iniziale non valido');
+          const stamp=new Date().toISOString();let ok=0;
+          for(const meta of data.catalog){
+            try{const u=new URL(meta.sourceUrl);check(u.hostname==='www.finveneto.org'&&u.pathname==='/pallanuoto_schedacampionato.php'&&meta.id==='ven-'+u.searchParams.get('id_campionato'),'sorgente inattesa');
+            const rank=new URL(u);rank.pathname='/pallanuoto_schedacampionato_classifica.php';
+            const [cal,ranks]=await Promise.all([tables(u,'Giorno|Ora|Locali|Ospiti|Piscina|Ris.'),tables(rank,'N°|Squadra|G|V|N|P|RF|RS|Pt')]);
+            data.groups[meta.id]=parse(data.groups[meta.id],cal,ranks,stamp);data.attempts[meta.id]={ok:true,checkedAt:stamp};ok++;console.log(meta.id,'OK');
+            }catch(e){data.attempts[meta.id]={ok:false,checkedAt:stamp,error:e.message};console.warn(meta.id,e.message)}
+            await new Promise(r=>setTimeout(r,500));
+          }
+          check(ok>0,'Nessun girone verificato: conservato archivio precedente');
+          data.checkedAt=stamp;fs.writeFileSync(path+'.tmp',JSON.stringify(data,null,2));fs.renameSync(path+'.tmp',path);console.log('Veneto: '+ok+'/'+data.catalog.length+' verificati');
+          JS
+        continue-on-error: true
       - name: Salva i dati separatamente dal sito
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json; do
+          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json; do
             if [ -s "public/data/$f" ] && node -e 'JSON.parse(require("fs").readFileSync(process.argv[1]))' "public/data/$f"; then
               git add "public/data/$f"
             fi
