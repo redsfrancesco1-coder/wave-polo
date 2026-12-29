@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-29T13:59:09.393Z",
+  "checkedAt": "2026-12-29T14:06:14.881Z",
   "catalog": [
     {
       "id": "tos-ragazzi-181",
@@ -102,7 +102,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-cat-Ragazzi/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T13:59:09.393Z",
+      "checkedAt": "2026-12-29T14:06:14.881Z",
       "standings": [
         {
           "name": "Aquatempra",
@@ -596,7 +596,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-Femminili/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T13:59:09.393Z",
+      "checkedAt": "2026-12-29T14:06:14.881Z",
       "standings": [
         {
           "name": "RN Florentia",
@@ -788,7 +788,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-cat-Allievi/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T13:59:09.393Z",
+      "checkedAt": "2026-12-29T14:06:14.881Z",
       "standings": [
         {
           "name": "RN Florentia A",
@@ -1562,7 +1562,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-C-gir4/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T11:46:14.022Z",
+      "checkedAt": "2026-12-29T14:06:14.881Z",
       "standings": [
         {
           "name": "Livorno Aquatics",
@@ -1795,7 +1795,7 @@
           "venue": "Passetto, Ancona",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "3° Giornata",
@@ -1806,7 +1806,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "3° Giornata",
@@ -1817,7 +1817,7 @@
           "venue": "A. Facchini, Pesaro",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "3° Giornata",
@@ -1828,7 +1828,7 @@
           "venue": "PalAcqua, Pontedera (PI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "3° Giornata",
@@ -1839,7 +1839,7 @@
           "venue": "Fiammetta, Certaldo (FI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "4° Giornata",
@@ -1850,7 +1850,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "4° Giornata",
@@ -1861,7 +1861,7 @@
           "venue": "Olimpia, Colle V. d Elsa (SI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "4° Giornata",
@@ -1872,7 +1872,7 @@
           "venue": "P. Pellini, Perugia",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "4° Giornata",
@@ -1883,7 +1883,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "4° Giornata",
@@ -1894,7 +1894,7 @@
           "venue": "PalAcqua, Pontedera (PI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "5° Giornata",
@@ -1905,7 +1905,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "5° Giornata",
@@ -1916,7 +1916,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "5° Giornata",
@@ -1927,7 +1927,7 @@
           "venue": "Fiammetta, Certaldo (FI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "5° Giornata",
@@ -1938,7 +1938,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "5° Giornata",
@@ -1949,7 +1949,7 @@
           "venue": "A. Facchini, Pesaro",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "6° Giornata",
@@ -1960,7 +1960,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "6° Giornata",
@@ -1971,7 +1971,7 @@
           "venue": "Passetto, Ancona",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "6° Giornata",
@@ -1982,7 +1982,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "6° Giornata",
@@ -1993,7 +1993,7 @@
           "venue": "Olimpia, Colle V. d Elsa (SI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "6° Giornata",
@@ -2004,7 +2004,7 @@
           "venue": "A. Facchini, Pesaro",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "7° Giornata",
@@ -2015,7 +2015,7 @@
           "venue": "Passetto, Ancona",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "7° Giornata",
@@ -2026,7 +2026,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "7° Giornata",
@@ -2037,7 +2037,7 @@
           "venue": "Olimpia, Colle V. d Elsa (SI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "7° Giornata",
@@ -2048,7 +2048,7 @@
           "venue": "P. Pellini, Perugia",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "7° Giornata",
@@ -2059,7 +2059,7 @@
           "venue": "A. Facchini, Pesaro",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "8° Giornata",
@@ -2070,7 +2070,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "8° Giornata",
@@ -2081,7 +2081,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "8° Giornata",
@@ -2092,7 +2092,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "8° Giornata",
@@ -2103,7 +2103,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "8° Giornata",
@@ -2114,7 +2114,7 @@
           "venue": "PalAcqua, Pontedera (PI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "9° Giornata",
@@ -2125,7 +2125,7 @@
           "venue": "Passetto, Ancona",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "9° Giornata",
@@ -2136,7 +2136,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "9° Giornata",
@@ -2147,7 +2147,7 @@
           "venue": "Olimpia, Colle V. d Elsa (SI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "9° Giornata",
@@ -2158,7 +2158,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "9° Giornata",
@@ -2169,7 +2169,7 @@
           "venue": "P. Pellini, Perugia",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "10° Giornata",
@@ -2180,7 +2180,7 @@
           "venue": "P. Pellini, Perugia",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "10° Giornata",
@@ -2191,7 +2191,7 @@
           "venue": "Passetto, Ancona",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "10° Giornata",
@@ -2202,7 +2202,7 @@
           "venue": "Fiammetta, Certaldo (FI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "10° Giornata",
@@ -2213,7 +2213,7 @@
           "venue": "A. Facchini, Pesaro",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "10° Giornata",
@@ -2224,7 +2224,7 @@
           "venue": "PalAcqua, Pontedera (PI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "11° Giornata",
@@ -2235,7 +2235,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "11° Giornata",
@@ -2246,7 +2246,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "11° Giornata",
@@ -2257,7 +2257,7 @@
           "venue": "Olimpia, Colle V. d Elsa (SI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "11° Giornata",
@@ -2268,7 +2268,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "11° Giornata",
@@ -2279,7 +2279,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "12° Giornata",
@@ -2290,7 +2290,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "12° Giornata",
@@ -2301,7 +2301,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "12° Giornata",
@@ -2312,7 +2312,7 @@
           "venue": "Olimpia, Colle V. d Elsa (SI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "12° Giornata",
@@ -2323,7 +2323,7 @@
           "venue": "P. Pellini, Perugia",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "12° Giornata",
@@ -2334,7 +2334,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "13° Giornata",
@@ -2345,7 +2345,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "13° Giornata",
@@ -2356,7 +2356,7 @@
           "venue": "Passetto, Ancona",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "13° Giornata",
@@ -2367,7 +2367,7 @@
           "venue": "Fiammetta, Certaldo (FI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "13° Giornata",
@@ -2378,7 +2378,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "13° Giornata",
@@ -2389,7 +2389,7 @@
           "venue": "A. Facchini, Pesaro",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "14° Giornata",
@@ -2400,7 +2400,7 @@
           "venue": "Passetto, Ancona",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "14° Giornata",
@@ -2411,7 +2411,7 @@
           "venue": "Olimpia, Colle V. d Elsa (SI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "14° Giornata",
@@ -2422,7 +2422,7 @@
           "venue": "P. Pellini, Perugia",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "14° Giornata",
@@ -2433,7 +2433,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "14° Giornata",
@@ -2444,7 +2444,7 @@
           "venue": "PalAcqua, Pontedera (PI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "15° Giornata",
@@ -2455,7 +2455,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "15° Giornata",
@@ -2466,7 +2466,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "15° Giornata",
@@ -2477,7 +2477,7 @@
           "venue": "Fiammetta, Certaldo (FI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "15° Giornata",
@@ -2488,7 +2488,7 @@
           "venue": "P. Pellini, Perugia",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "15° Giornata",
@@ -2499,7 +2499,7 @@
           "venue": "PalAcqua, Pontedera (PI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "16° Giornata",
@@ -2510,7 +2510,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "16° Giornata",
@@ -2521,7 +2521,7 @@
           "venue": "Fiammetta, Certaldo (FI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "16° Giornata",
@@ -2532,7 +2532,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "16° Giornata",
@@ -2543,7 +2543,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "16° Giornata",
@@ -2554,7 +2554,7 @@
           "venue": "PalAcqua, Pontedera (PI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "17° Giornata",
@@ -2565,7 +2565,7 @@
           "venue": "Passetto, Ancona",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "17° Giornata",
@@ -2576,7 +2576,7 @@
           "venue": "Fiammetta, Certaldo (FI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "17° Giornata",
@@ -2587,7 +2587,7 @@
           "venue": "Olimpia, Colle V. d Elsa (SI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "17° Giornata",
@@ -2598,7 +2598,7 @@
           "venue": "P. Pellini, Perugia",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "17° Giornata",
@@ -2609,7 +2609,7 @@
           "venue": "A. Facchini, Pesaro",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "18° Giornata",
@@ -2620,7 +2620,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "18° Giornata",
@@ -2631,7 +2631,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "18° Giornata",
@@ -2642,7 +2642,7 @@
           "venue": "Fiammetta, Certaldo (FI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "18° Giornata",
@@ -2653,7 +2653,7 @@
           "venue": "A. Facchini, Pesaro",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         },
         {
           "round": "18° Giornata",
@@ -2664,7 +2664,7 @@
           "venue": "PalAcqua, Pontedera (PI)",
           "homeScore": null,
           "awayScore": null,
-          "status": "Da disputare / esito non pubblicato"
+          "status": "-"
         }
       ],
       "standingsWarning": false,
@@ -2685,15 +2685,15 @@
         "Umbria"
       ],
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:14:21.425995Z",
+      "checkedAt": "2026-12-29T14:06:14.881Z",
       "standings": [
         {
           "name": "Esseci Nuoto",
           "points": 3,
           "played": 1,
           "won": 1,
-          "lost": 0,
           "drawn": 0,
+          "lost": 0,
           "goalsFor": 21,
           "goalsAgainst": 3,
           "goalDifference": 18
@@ -2703,8 +2703,8 @@
           "points": 0,
           "played": 1,
           "won": 0,
-          "lost": 1,
           "drawn": 0,
+          "lost": 1,
           "goalsFor": 14,
           "goalsAgainst": 15,
           "goalDifference": -1
@@ -2714,8 +2714,8 @@
           "points": 0,
           "played": 1,
           "won": 0,
-          "lost": 1,
           "drawn": 0,
+          "lost": 1,
           "goalsFor": 9,
           "goalsAgainst": 19,
           "goalDifference": -10
@@ -2725,8 +2725,8 @@
           "points": 0,
           "played": 1,
           "won": 0,
-          "lost": 1,
           "drawn": 0,
+          "lost": 1,
           "goalsFor": 3,
           "goalsAgainst": 21,
           "goalDifference": -18
@@ -2736,8 +2736,8 @@
           "points": -2,
           "played": 1,
           "won": 1,
-          "lost": 0,
           "drawn": 0,
+          "lost": 0,
           "goalsFor": 19,
           "goalsAgainst": 9,
           "goalDifference": 10
@@ -2747,8 +2747,8 @@
           "points": -2,
           "played": 1,
           "won": 1,
-          "lost": 0,
           "drawn": 0,
+          "lost": 0,
           "goalsFor": 15,
           "goalsAgainst": 14,
           "goalDifference": 1
@@ -2764,7 +2764,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": 3,
           "awayScore": 21,
-          "status": "Risultato omologato"
+          "status": "Risultato pubblicato FIN"
         },
         {
           "round": "1° Giornata",
@@ -2775,7 +2775,7 @@
           "venue": "S. Camalich, Livorno",
           "homeScore": 19,
           "awayScore": 9,
-          "status": "Risultato omologato"
+          "status": "Risultato pubblicato FIN"
         },
         {
           "round": "1° Giornata",
@@ -2786,7 +2786,7 @@
           "venue": "P. Pellini, Perugia",
           "homeScore": 15,
           "awayScore": 14,
-          "status": "Risultato omologato"
+          "status": "Risultato pubblicato FIN"
         },
         {
           "round": "2° Giornata",
@@ -2797,7 +2797,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "In programma"
+          "status": "-"
         },
         {
           "round": "2° Giornata",
@@ -2808,7 +2808,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "In programma"
+          "status": "-"
         },
         {
           "round": "2° Giornata",
@@ -2819,7 +2819,7 @@
           "venue": "G. Nannini, Firenze",
           "homeScore": null,
           "awayScore": null,
-          "status": "In programma"
+          "status": "-"
         },
         {
           "round": "3° Giornata",
@@ -2830,7 +2830,7 @@
           "venue": "La Bastia, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "In programma"
+          "status": "-"
         },
         {
           "round": "3° Giornata",
@@ -2841,7 +2841,7 @@
           "venue": "Colzi Martini, Prato",
           "homeScore": null,
           "awayScore": null,
-          "status": "In programma"
+          "status": "-"
         },
         {
           "round": "3° Giornata",
@@ -2852,7 +2852,7 @@
           "venue": "La Bastia, Livorno",
           "homeScore": null,
           "awayScore": null,
-          "status": "In programma"
+          "status": "-"
         }
       ],
       "dataNotice": "Il portale FIN mostra soltanto le prime tre giornate (nove partite). I punti negativi sono riportati esattamente come pubblicati. I risultati della prima giornata sono anche omologati nel bollettino FIN Toscana n. 6 del 15 dicembre 2026. Gli orari anomali delle due gare del 24 gennaio sono lasciati da confermare."
@@ -3140,40 +3140,38 @@
   "attempts": {
     "tos-ragazzi-181": {
       "ok": true,
-      "checkedAt": "2026-12-29T13:59:09.393Z"
+      "checkedAt": "2026-12-29T14:06:14.881Z"
     },
     "tos-ragazzi-182": {
       "ok": false,
-      "checkedAt": "2026-12-29T13:59:09.393Z",
-      "error": "page.waitForFunction: Timeout 15000ms exceeded."
+      "checkedAt": "2026-12-29T14:06:14.881Z",
+      "error": "partite o risultati mancanti"
     },
     "tos-femminili-188": {
       "ok": true,
-      "checkedAt": "2026-12-29T13:59:09.393Z"
+      "checkedAt": "2026-12-29T14:06:14.881Z"
     },
     "tos-allievi-176": {
       "ok": true,
-      "checkedAt": "2026-12-29T13:59:09.393Z"
+      "checkedAt": "2026-12-29T14:06:14.881Z"
     },
     "tos-femminili-189": {
       "ok": false,
-      "checkedAt": "2026-12-29T13:59:09.393Z",
-      "error": "page.waitForFunction: Timeout 15000ms exceeded."
+      "checkedAt": "2026-12-29T14:06:14.881Z",
+      "error": "partite o risultati mancanti"
     },
     "tos-allievi-177": {
       "ok": false,
-      "checkedAt": "2026-12-29T13:59:09.393Z",
-      "error": "page.waitForFunction: Timeout 15000ms exceeded."
+      "checkedAt": "2026-12-29T14:06:14.881Z",
+      "error": "dati incompleti"
     },
     "tos-senior-4": {
-      "ok": false,
-      "checkedAt": "2026-12-29T13:59:09.393Z",
-      "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByText('Seleziona Campionato', { exact: true })\n"
+      "ok": true,
+      "checkedAt": "2026-12-29T14:06:14.881Z"
     },
     "tos-bf-3": {
-      "ok": false,
-      "checkedAt": "2026-12-29T13:59:09.393Z",
-      "error": "locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByText('Seleziona Campionato', { exact: true })\n"
+      "ok": true,
+      "checkedAt": "2026-12-29T14:06:14.881Z"
     },
     "tos-junb-boll": {
       "ok": true,

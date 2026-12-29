@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T14:00:38.051Z",
+  "checkedAt": "2026-12-29T14:06:36.832Z",
   "regions": {
     "Lazio": {
       "url": "https://www.finlazio.it/pallanuoto/",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 30,
       "hash": "8810d02ff51aad5b1011cc9bc559759bd0bc0a392f6b493a986950013b5b6e86",
@@ -12,7 +12,7 @@
     },
     "Lombardia": {
       "url": "https://portale.federnuoto.lombardia.it/PN/PN-ElencoCampionati.php?Stagione=2026-2027",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 0,
       "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -20,7 +20,7 @@
     },
     "Piemonte": {
       "url": "https://www.federnuoto.piemonte.it/finpiemonte/pallanuoto/visualizzazione_class_pn_2.asp?menu=agonismo&read=pallanuoto&stagione=2027",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 6,
       "hash": "9394635b8e00d638dde61533371d355ccc05ca9aa285c65afd5e73325a2f8126",
@@ -28,7 +28,7 @@
     },
     "Valle d’Aosta": {
       "url": "https://www.federnuoto.piemonte.it/finpiemonte/pallanuoto/visualizzazione_class_pn_2.asp?menu=agonismo&read=pallanuoto&stagione=2027",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 6,
       "hash": "9394635b8e00d638dde61533371d355ccc05ca9aa285c65afd5e73325a2f8126",
@@ -36,7 +36,7 @@
     },
     "Liguria": {
       "url": "https://www.federnuoto.liguria.it/pallanuoto/norme-e-documenti/",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 33,
       "hash": "551cf909e5aec842d31122ac647f9cf280f5837562249151455e909ff273db39",
@@ -44,7 +44,7 @@
     },
     "Sicilia": {
       "url": "https://www.finsicilia.it/pallanuoto/campionati",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 6,
       "hash": "d64295e00759eb4b4982d39eba9266c81e9a45bec6ae46a640c22a63fb213737",
@@ -52,7 +52,7 @@
     },
     "Toscana": {
       "url": "https://www.federnuoto.toscana.it/pallanuoto/index_pallanuoto.asp",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 0,
       "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -60,7 +60,7 @@
     },
     "Emilia-Romagna": {
       "url": "https://www.finemiliaromagna.it/PALLANUOTO/Calendario.aspx",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 4,
       "hash": "94fcb0257726c618b1405cef7525825cd99b5774837ce0a15b7e4a769c972f44",
@@ -68,13 +68,15 @@
     },
     "Marche": {
       "url": "https://finmarche.it/category/pallanuoto/risultati-pallanuoto/",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
-      "ok": false,
-      "error": "fetch failed"
+      "checkedAt": "2026-12-29T14:06:36.832Z",
+      "ok": true,
+      "links": 104,
+      "hash": "8636376cf9edf4e85cfcb23c62ef6c942d074ea96ab263ffed5a28ba3b65bd46",
+      "changedAt": "2026-12-29T14:06:36.832Z"
     },
     "Umbria": {
       "url": "https://www.finumbria.it/umbria/index.php",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 13,
       "hash": "e67b99aae362eacb4ea75913d61436b878347cd629f1b6c857ce48bc1e04dd75",
@@ -82,13 +84,13 @@
     },
     "Abruzzo": {
       "url": "https://www.finabruzzo.it/",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": false,
       "error": "HTTP 503"
     },
     "Basilicata": {
       "url": "https://www.finbasilicata.com/",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 26,
       "hash": "ec4704b5a3814d91a40d44ec2d7e54ab9e4ca49fa58479f5bf60a0a31f456af0",
@@ -96,7 +98,7 @@
     },
     "Calabria": {
       "url": "https://www.fincalabria.com/?view=featured",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 11,
       "hash": "aea55f8db00482ea4f2d30f1c6ad5d48af780af4586061bd9dfbcbb89fe94bd5",
@@ -104,7 +106,7 @@
     },
     "Veneto": {
       "url": "https://www.finveneto.org/pallanuoto_campionati.php",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 554,
       "hash": "2792beeeb7bf4256029b5613eae4cf4613bb3abd992084aa011ce7c1bcd67649",
@@ -112,7 +114,7 @@
     },
     "Puglia": {
       "url": "https://federnuotopuglia.it/fin-puglia/circolari/",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 3,
       "hash": "d556a60291b7d79ccfb4431463ad4fffe4caf83994ff9ad4570817767f8f657a",
@@ -120,7 +122,7 @@
     },
     "Sardegna": {
       "url": "https://www.nuotosardegna.it/",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 83,
       "hash": "d5950115429b14216e26c0d1e0f28417f9d832564ab0fa53a8392887d7ab0321",
@@ -128,7 +130,7 @@
     },
     "Campania": {
       "url": "https://www.fincampania.net/settore-pallanuoto.asp",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 16,
       "hash": "e5dff86f2313e3e10d1b621a27da67f0628279fe35b9a89b1db2e36deb4a5402",
@@ -136,7 +138,7 @@
     },
     "Molise": {
       "url": "https://www.finmolise.eu/organigramma-delegazione",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 2,
       "hash": "0ec27977262056d294c573dfe1101a31f821c734f7d4261a1cfb7407f356c822",
@@ -144,7 +146,7 @@
     },
     "Friuli-Venezia Giulia": {
       "url": "https://federnuotofriuliveneziagiulia.it/",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 8,
       "hash": "6702e1b5d7e051e7c79417ef3a93198727b22ec43832b8f23f619c636c83bb30",
@@ -152,7 +154,7 @@
     },
     "Trentino-Alto Adige": {
       "url": "https://fintrentino.it/pagina.asp?pid=647",
-      "checkedAt": "2026-12-29T14:00:38.051Z",
+      "checkedAt": "2026-12-29T14:06:36.832Z",
       "ok": true,
       "links": 1,
       "hash": "11e42017ff082800fe1ee4c90e307270abcf82754aa0e27f4a87cb6e2171ca5e",
