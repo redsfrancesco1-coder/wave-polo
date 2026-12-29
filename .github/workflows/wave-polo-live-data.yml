@@ -23,7 +23,7 @@ jobs:
       - name: Copia iniziale dei dati verificati
         run: |
           mkdir -p public/data
-          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json fin-sicilia.json fin-toscana.json fin-sardegna.json; do
+          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json fin-sicilia.json fin-toscana.json fin-sardegna.json fin-liguria.json; do
             if [ ! -s "public/data/$f" ]; then
               if curl --fail --silent --show-error --location --max-time 30 "https://wave-polo-anteprima-352.juicycabin.chatgpt.site/data/$f" -o "public/data/$f.tmp"; then
                 if node -e 'JSON.parse(require("fs").readFileSync(process.argv[1]))' "public/data/$f.tmp"; then mv "public/data/$f.tmp" "public/data/$f"; fi
@@ -153,6 +153,34 @@ jobs:
           finally{await browser.close()}
           JS
         continue-on-error: true
+      - name: Liguria - gironi GUG a titolo informativo
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'; import {loadBuffer} from 'cheerio';
+          const path='public/data/fin-liguria.json',d=JSON.parse(fs.readFileSync(path)),stamp=new Date().toISOString();
+          const clean=s=>String(s??'').replace(/\s+/g,' ').trim(),check=(x,m)=>{if(!x)throw Error(m)},slug=s=>clean(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'unico';
+          const categories={23:'c-m',20:'u18-m',14:'u18-f',11:'u16-m',21:'u16-m',17:'u16-m',27:'u16-f',19:'u14-m',22:'u12-x',25:'u16-f',24:'u16-f',10:'u18-m',15:'u12-x',9:'u18-m',8:'u16-f',6:'u16-m',12:'u14-m'};
+          const origin='https://www.gugliguria.it',months=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+          async function get(url){const res=await fetch(url,{signal:AbortSignal.timeout(18000)});check(res.ok,'HTTP '+res.status);return loadBuffer(Buffer.from(await res.arrayBuffer()));}
+          const home=await get(origin),links=new Map();for(const a of home('a[href*="view=campionato"]').toArray()){const url=new URL(home(a).attr('href'),origin),n=url.searchParams.get('id');if(url.origin===origin&&categories[n]&&!url.searchParams.has('tmpl'))links.set(n,url.toString());}
+          let ok=0,attempted=0; check(links.size>0,'Nessun campionato GUG rilevato');
+          for(const [n,url] of links){try{const first=await get(url),title=clean(first('h1').first().text());check(title&&title!=='Home','Titolo campionato');
+            const groupOptions=first('#fase_filtro option').toArray().map(e=>clean(first(e).attr('value'))).filter(Boolean);const options=groupOptions.length?groupOptions:[''];
+            for(const phase of options){const id='lig-gug-'+n+'-'+slug(phase);attempted++;try{
+              const sourceUrl=phase?origin+'/?'+new URLSearchParams({option:'com_waterpolo',view:'campionato',id:n,fase_filtro:phase}):url;
+              const $=phase?await get(sourceUrl):first;check(clean($('h1').first().text())===title,'Titolo non corrispondente');
+              if(phase)check(clean($('#fase_filtro option[selected]').attr('value'))===phase||clean($('h3').filter((_,e)=>clean($(e).text())==='Calendario Incontri: '+phase).text())==='Calendario Incontri: '+phase,'Girone non corrispondente');
+              const fixtures=[],standings=[];const table=$('table.wp-classifica');
+              if(table.length){check(table.length===1&&table.find('thead th').toArray().map(e=>clean($(e).text())).join('|')==='Pos|Squadra|Pti|G|GF|GS|Dr','Colonne classifica');for(const tr of table.find('tbody tr').toArray()){const a=$(tr).children('td').toArray().map(e=>clean($(e).text()));check(a.length===7&&a[1]&&a.slice(2).every(s=>/^[+-]?\d+$/.test(s)),'Riga classifica');const [points,played,goalsFor,goalsAgainst,goalDifference]=a.slice(2).map(Number);check(played>=0&&goalsFor>=0&&goalsAgainst>=0&&goalDifference===goalsFor-goalsAgainst,'Valori incoerenti');standings.push({name:a[1],points,played,goalsFor,goalsAgainst,goalDifference,won:null,drawn:null,lost:null});}}
+              for(const m of $('.calendario-container .match-item').toArray()){const round=clean($(m).closest('.card').find('.card-header').first().text()),children=$(m).children('div'),detail=clean(children.eq(0).text()),line=children.eq(1).children('div'),teams=line.eq(0).children('span').toArray().map(e=>clean($(e).text())),score=clean(line.eq(1).text());check(round&&teams.length===3&&teams[0]&&teams[2]&&teams[0]!==teams[2],'Partita incompleta');const dm=detail.match(/^(\d{1,2})\s+([a-z]+)\s+(20\d\d)\s*-\s*ore\s+(\d{1,2}:\d{2})\s*-\s*(.*)$/i);let date='',time='',venue='';if(dm){const mo=months.indexOf(dm[2].toLowerCase())+1;check(mo>0,'Mese sconosciuto');const dt=new Date(dm[3]+'-'+String(mo).padStart(2,'0')+'-'+dm[1].padStart(2,'0')+'T00:00:00Z');if(dt>=new Date('2026-08-01')&&dt<=new Date('2027-08-31')){date=dm[1]+' '+dm[2]+' '+dm[3];time=dm[4]==='00:00'?'':dm[4];}venue=dm[5].split(' - ')[0];}const sc=score.match(/^(\d+)\s*:\s*(\d+)$/);check(sc||/^[-–—]\s*:\s*[-–—]$/.test(score)||!score,'Risultato non riconosciuto '+score);fixtures.push({round,home:teams[0],away:teams[2],date,time,venue,homeScore:sc?Number(sc[1]):null,awayScore:sc?Number(sc[2]):null,status:sc?'Risultato pubblicato GUG':date?'In programma':'Data da definire'});}
+              check(fixtures.some(f=>f.date)&&fixtures.length>0&&new Set(standings.map(r=>r.name)).size===standings.length,'Stagione 2026/27 non confermata o calendario assente');
+              const key=f=>[f.round,f.home,f.away].map(clean).join('|'),map=new Map(fixtures.map(f=>[key(f),f])),old=d.groups[id];check(map.size===fixtures.length,'Incontri duplicati');if(old){check(fixtures.length>=old.fixtures.length&&standings.length>=old.standings.length&&old.fixtures.every(f=>{const v=map.get(key(f));return v&&(f.homeScore==null||v.homeScore!=null)}),'Dati precedenti non preservati');check(old.standings.every(r=>standings.some(v=>v.name===r.name&&v.played>=r.played)),'Classifica arretrata');}
+              const meta={id,region:'Liguria',category:categories[n],title,phase:'',group:phase,sourceUrl,informational:true,partialStandings:true};d.catalog=d.catalog.filter(x=>x.id!==id).concat(meta);d.groups[id]={...meta,season:'2026/27',checkedAt:stamp,standings,fixtures};d.attempts[id]={ok:true,checkedAt:stamp};ok++;console.log(id,'OK',fixtures.length,standings.length);
+            }catch(e){d.attempts[id]={ok:false,checkedAt:stamp,error:e.message};console.warn(id,e.message)}await new Promise(r=>setTimeout(r,350));}
+          }catch(e){console.warn('Campionato '+n,e.message)}}
+          check(ok>0,'Nessun nuovo girone ligure verificato');d.checkedAt=stamp;fs.writeFileSync(path+'.tmp',JSON.stringify(d,null,2));fs.renameSync(path+'.tmp',path);console.log('Liguria: '+ok+'/'+attempted+' gironi verificati, '+links.size+' campionati individuati');
+          JS
+        continue-on-error: true
       - name: Controllo disponibilita fonti regionali
         run: |
           node --input-type=module <<'JS'
@@ -167,7 +195,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json fin-sicilia.json fin-toscana.json fin-sardegna.json fin-sources-status.json; do
+          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json fin-sicilia.json fin-toscana.json fin-sardegna.json fin-liguria.json fin-sources-status.json; do
             if [ -s "public/data/$f" ] && node -e 'JSON.parse(require("fs").readFileSync(process.argv[1]))' "public/data/$f"; then
               git add "public/data/$f"
             fi
