@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-29T13:51:26.418Z",
+  "checkedAt": "2026-12-29T23:34:50.538Z",
   "catalog": [
     {
       "id": "laz-cadetti-141",
@@ -374,7 +374,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-cadetti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T13:50:39.719Z",
+      "checkedAt": "2026-12-29T23:34:14.502Z",
       "standings": [
         {
           "name": "Villa Aurelia SC",
@@ -621,7 +621,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-cadetti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:07.581Z",
+      "checkedAt": "2026-12-29T23:34:15.107Z",
       "standings": [
         {
           "name": "Fiorillo Academy",
@@ -945,7 +945,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T13:50:45.669Z",
+      "checkedAt": "2026-12-29T23:34:17.868Z",
       "standings": [
         {
           "name": "Team Centro Italia",
@@ -1500,7 +1500,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:11.228Z",
+      "checkedAt": "2026-12-29T23:34:18.471Z",
       "standings": [
         {
           "name": "Bellator Frusino",
@@ -1912,7 +1912,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:11.845Z",
+      "checkedAt": "2026-12-29T23:34:19.071Z",
       "standings": [
         {
           "name": "Cantera Roma Vis Nova",
@@ -2324,7 +2324,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:12.461Z",
+      "checkedAt": "2026-12-29T23:34:19.672Z",
       "standings": [
         {
           "name": "Alma Nuoto",
@@ -2736,7 +2736,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:13.077Z",
+      "checkedAt": "2026-12-29T23:34:20.271Z",
       "standings": [
         {
           "name": "Pol. Delta",
@@ -3148,7 +3148,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:13.695Z",
+      "checkedAt": "2026-12-29T23:34:20.872Z",
       "standings": [
         {
           "name": "SS Lazio Nuoto",
@@ -3868,7 +3868,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:14.308Z",
+      "checkedAt": "2026-12-29T23:34:21.470Z",
       "standings": [
         {
           "name": "SS Lazio Nuoto",
@@ -3950,7 +3950,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:14.925Z",
+      "checkedAt": "2026-12-29T23:34:22.070Z",
       "standings": [
         {
           "name": "Roma Vis Nova PN",
@@ -4032,7 +4032,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:15.542Z",
+      "checkedAt": "2026-12-29T23:34:22.670Z",
       "standings": [
         {
           "name": "Olympic Roma",
@@ -4114,7 +4114,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:16.158Z",
+      "checkedAt": "2026-12-29T23:34:23.270Z",
       "standings": [
         {
           "name": "Pescara N e PN",
@@ -4196,7 +4196,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T13:50:56.250Z",
+      "checkedAt": "2026-12-29T23:34:26.118Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -4751,7 +4751,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:19.759Z",
+      "checkedAt": "2026-12-29T23:34:26.721Z",
       "standings": [
         {
           "name": "Lib. Roma Eur PN",
@@ -5009,7 +5009,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:20.376Z",
+      "checkedAt": "2026-12-29T23:34:27.321Z",
       "standings": [
         {
           "name": "SS Lazio Nuoto",
@@ -5256,7 +5256,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:20.992Z",
+      "checkedAt": "2026-12-29T23:34:27.920Z",
       "standings": [
         {
           "name": "Olympic Roma A",
@@ -5503,7 +5503,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:21.608Z",
+      "checkedAt": "2026-12-29T23:34:28.520Z",
       "standings": [
         {
           "name": "Alma Nuoto",
@@ -5750,7 +5750,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:22.225Z",
+      "checkedAt": "2026-12-29T23:34:29.121Z",
       "standings": [
         {
           "name": "Roman S. City",
@@ -5997,7 +5997,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:22.843Z",
+      "checkedAt": "2026-12-29T23:34:29.720Z",
       "standings": [
         {
           "name": "SS Lazio Nuoto",
@@ -6244,7 +6244,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:23.458Z",
+      "checkedAt": "2026-12-29T23:34:30.320Z",
       "standings": [
         {
           "name": "NC Viterbo",
@@ -6491,7 +6491,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:24.075Z",
+      "checkedAt": "2026-12-29T23:34:30.919Z",
       "standings": [
         {
           "name": "WS Napoli Lions",
@@ -6617,7 +6617,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:24.690Z",
+      "checkedAt": "2026-12-29T23:34:31.520Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -6699,7 +6699,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:25.307Z",
+      "checkedAt": "2026-12-29T23:34:32.118Z",
       "standings": [
         {
           "name": "Castelli Romani",
@@ -6781,7 +6781,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T13:51:07.682Z",
+      "checkedAt": "2026-12-29T23:34:36.100Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -7072,7 +7072,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:28.825Z",
+      "checkedAt": "2026-12-29T23:34:36.703Z",
       "standings": [
         {
           "name": "Alma Nuoto",
@@ -7198,7 +7198,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:29.441Z",
+      "checkedAt": "2026-12-29T23:34:37.304Z",
       "standings": [
         {
           "name": "Olympic Roma A",
@@ -7324,7 +7324,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:30.057Z",
+      "checkedAt": "2026-12-29T23:34:37.902Z",
       "standings": [
         {
           "name": "SS Lazio N Cupole",
@@ -7450,7 +7450,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:30.675Z",
+      "checkedAt": "2026-12-29T23:34:38.502Z",
       "standings": [
         {
           "name": "Roma Vis Nova PN",
@@ -7576,7 +7576,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:31.291Z",
+      "checkedAt": "2026-12-29T23:34:39.102Z",
       "standings": [
         {
           "name": "Villa York SC A",
@@ -7702,7 +7702,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:31.908Z",
+      "checkedAt": "2026-12-29T23:34:39.702Z",
       "standings": [
         {
           "name": "Lib. Roma Eur PN",
@@ -7883,7 +7883,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T11:16:09.400Z",
+      "checkedAt": "2026-12-29T23:34:40.303Z",
       "standings": [
         {
           "name": "Zero9 Team A",
@@ -8009,7 +8009,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:33.139Z",
+      "checkedAt": "2026-12-29T23:34:40.903Z",
       "standings": [
         {
           "name": "Roma Nuoto A",
@@ -8135,7 +8135,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:33.741Z",
+      "checkedAt": "2026-12-29T23:34:41.502Z",
       "standings": [
         {
           "name": "Pol. XXV Ponti",
@@ -8261,7 +8261,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:34.357Z",
+      "checkedAt": "2026-12-29T23:34:42.103Z",
       "standings": [
         {
           "name": "Bellator Frusino",
@@ -8387,7 +8387,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-esordienti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T13:51:18.548Z",
+      "checkedAt": "2026-12-29T23:34:44.916Z",
       "standings": [
         {
           "name": "Olympic Roma",
@@ -8711,7 +8711,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-esordienti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:37.860Z",
+      "checkedAt": "2026-12-29T23:34:45.521Z",
       "standings": [
         {
           "name": "Zero9 Team",
@@ -9035,7 +9035,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-esordienti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:38.475Z",
+      "checkedAt": "2026-12-29T23:34:46.121Z",
       "standings": [
         {
           "name": "SS Lazio N. Cupole",
@@ -9282,7 +9282,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-esordienti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:39.090Z",
+      "checkedAt": "2026-12-29T23:34:46.720Z",
       "standings": [
         {
           "name": "Aquademia A",
@@ -9606,7 +9606,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/reg-li-senior/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T13:51:25.448Z",
+      "checkedAt": "2026-12-29T23:34:49.566Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -10018,7 +10018,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/reg-li-senior/",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:03:42.663Z",
+      "checkedAt": "2026-12-29T23:34:50.174Z",
       "standings": [
         {
           "name": "Virtus Flaminio",
@@ -11131,121 +11131,121 @@
       "ok": true
     },
     "laz-cadetti-142": {
-      "ok": false
+      "ok": true
     },
     "laz-juniores-102": {
       "ok": true
     },
     "laz-juniores-143": {
-      "ok": false
+      "ok": true
     },
     "laz-juniores-144": {
-      "ok": false
+      "ok": true
     },
     "laz-juniores-145": {
-      "ok": false
+      "ok": true
     },
     "laz-juniores-146": {
-      "ok": false
+      "ok": true
     },
     "laz-juniores-21": {
-      "ok": false
+      "ok": true
     },
     "laz-juniores-64": {
-      "ok": false
+      "ok": true
     },
     "laz-juniores-65": {
-      "ok": false
+      "ok": true
     },
     "laz-juniores-66": {
-      "ok": false
+      "ok": true
     },
     "laz-juniores-67": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-103": {
       "ok": true
     },
     "laz-allievi-105": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-106": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-107": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-108": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-134": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-135": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-136": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-634": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-635": {
-      "ok": false
+      "ok": true
     },
     "laz-allievi-637": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-104": {
       "ok": true
     },
     "laz-ragazzi-112": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-113": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-114": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-115": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-116": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-117": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-118": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-119": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-120": {
-      "ok": false
+      "ok": true
     },
     "laz-ragazzi-121": {
-      "ok": false
+      "ok": true
     },
     "laz-esordienti-126": {
       "ok": true
     },
     "laz-esordienti-127": {
-      "ok": false
+      "ok": true
     },
     "laz-esordienti-128": {
-      "ok": false
+      "ok": true
     },
     "laz-esordienti-129": {
-      "ok": false
+      "ok": true
     },
     "laz-senior-34": {
       "ok": true
     },
     "laz-senior-27": {
-      "ok": false
+      "ok": true
     }
   },
   "sections": {
