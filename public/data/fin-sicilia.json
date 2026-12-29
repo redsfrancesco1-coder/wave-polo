@@ -1,0 +1,1625 @@
+{
+  "schema": 1,
+  "season": "2026/27",
+  "checkedAt": "2026-12-29T13:59:00.540Z",
+  "catalog": [
+    {
+      "id": "sic-757",
+      "region": "Sicilia",
+      "category": "u16-m",
+      "title": "Allievi Maschile — Allievi Gruppo A",
+      "phase": "Fase Regionale",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/757"
+    },
+    {
+      "id": "sic-765",
+      "region": "Sicilia",
+      "category": "u12-x",
+      "title": "Esordienti Maschile — Esordienti - I Fase Regionale",
+      "phase": "I FASE REGIONALE",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/765"
+    },
+    {
+      "id": "sic-766",
+      "region": "Sicilia",
+      "category": "u12-x",
+      "title": "Esordienti Maschile — Esordienti - I Fase Regionale",
+      "phase": "I FASE REGIONALE",
+      "group": "Girone B",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/766"
+    },
+    {
+      "id": "sic-755",
+      "region": "Sicilia",
+      "category": "u18-m",
+      "title": "Juniores A Maschile — Juniores A Maschile - Preliminary Round",
+      "phase": "GIRONE 14",
+      "group": "",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/755"
+    },
+    {
+      "id": "sic-756",
+      "region": "Sicilia",
+      "category": "u18-m",
+      "title": "Juniores A Maschile — Juniores A Maschile - Preliminary Round",
+      "phase": "GIRONE 15",
+      "group": "",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/756"
+    },
+    {
+      "id": "sic-758",
+      "region": "Sicilia",
+      "category": "u14-m",
+      "title": "Ragazzi Maschile — Preliminary Round",
+      "phase": "PRELIMINARY ROUND",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/758"
+    },
+    {
+      "id": "sic-759",
+      "region": "Sicilia",
+      "category": "u14-m",
+      "title": "Ragazzi Maschile — Preliminary Round",
+      "phase": "PRELIMINARY ROUND",
+      "group": "Girone B",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/759"
+    },
+    {
+      "id": "sic-760",
+      "region": "Sicilia",
+      "category": "u14-m",
+      "title": "Ragazzi Maschile — Preliminary Round",
+      "phase": "PRELIMINARY ROUND",
+      "group": "Girone C",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/760"
+    },
+    {
+      "id": "sic-768",
+      "region": "Sicilia",
+      "category": "u18-m",
+      "title": "Juniores B Maschile — Regionale",
+      "phase": "FASE REGIONALE",
+      "group": "Girone Unico",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/768"
+    }
+  ],
+  "groups": {
+    "sic-757": {
+      "id": "sic-757",
+      "region": "Sicilia",
+      "category": "u16-m",
+      "title": "Allievi Maschile — Allievi Gruppo A",
+      "phase": "Fase Regionale",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/757",
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T13:59:00.540Z",
+      "standings": [
+        {
+          "name": "TELIMAR",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 43,
+          "goalsAgainst": 7,
+          "goalDifference": 36
+        },
+        {
+          "name": "NUOTO CATANIA",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 44,
+          "goalsAgainst": 18,
+          "goalDifference": 26
+        },
+        {
+          "name": "C.C. ORTIGIA 1928",
+          "points": 3,
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 17,
+          "goalsAgainst": 4,
+          "goalDifference": 13
+        },
+        {
+          "name": "UNIME SSD",
+          "points": 3,
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 18,
+          "goalsAgainst": 9,
+          "goalDifference": 9
+        },
+        {
+          "name": "POL MURI ANTICHI",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 15,
+          "goalsAgainst": 34,
+          "goalDifference": -19
+        },
+        {
+          "name": "ORTIGIA ACADEMY",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 13,
+          "goalsAgainst": 41,
+          "goalDifference": -28
+        },
+        {
+          "name": "L'EKIPE ORIZZONTE",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 10,
+          "goalsAgainst": 47,
+          "goalDifference": -37
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "NUOTO CATANIA",
+          "away": "POL MURI ANTICHI",
+          "date": "22/11/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 17,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "ORTIGIA ACADEMY",
+          "away": "UNIME SSD",
+          "date": "22/11/2026",
+          "time": "",
+          "venue": "CITTADELLA DELLO SPORT · Siracusa",
+          "homeScore": 9,
+          "awayScore": 18,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE",
+          "away": "TELIMAR",
+          "date": "22/11/2026",
+          "time": "",
+          "venue": "CITTADELLA DELLO SPORT · Siracusa",
+          "homeScore": 3,
+          "awayScore": 20,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "ORTIGIA ACADEMY",
+          "away": "TELIMAR",
+          "date": "12/12/2026",
+          "time": "",
+          "venue": "CITTADELLA DELLO SPORT · Siracusa",
+          "homeScore": 4,
+          "awayScore": 23,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "POL MURI ANTICHI",
+          "away": "C.C. ORTIGIA 1928",
+          "date": "13/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 4,
+          "awayScore": 17,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "NUOTO CATANIA",
+          "away": "L'EKIPE ORIZZONTE",
+          "date": "13/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 27,
+          "awayScore": 7,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "NUOTO CATANIA",
+          "away": "TELIMAR",
+          "date": "13/01/2027",
+          "time": "16:00",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 16,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "UNIME SSD",
+          "away": "C.C. ORTIGIA 1928",
+          "date": "13/01/2027",
+          "time": "18:00",
+          "venue": "CITTADELLA SPORTIVA UNIVERSITARIA · Messina",
+          "homeScore": 18,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "ORTIGIA ACADEMY",
+          "away": "L'EKIPE ORIZZONTE",
+          "date": "27/01/2027",
+          "time": "19:45",
+          "venue": "CITTADELLA DELLO SPORT · Siracusa",
+          "homeScore": 19,
+          "awayScore": 45,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "standingsWarning": false,
+      "dataNotice": "Calendario parziale: gli incontri sono quelli attualmente visibili sul portale FIN Sicilia. Punti e ordine come pubblicati dal portale FIN Sicilia."
+    },
+    "sic-765": {
+      "id": "sic-765",
+      "region": "Sicilia",
+      "category": "u12-x",
+      "title": "Esordienti Maschile — Esordienti - I Fase Regionale",
+      "phase": "I FASE REGIONALE",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/765",
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T13:59:00.540Z",
+      "standings": [
+        {
+          "name": "L'EKIPE ORIZZONTE",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 32,
+          "goalsAgainst": 2,
+          "goalDifference": 30
+        },
+        {
+          "name": "ITALICA SPORT",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 20,
+          "goalsAgainst": 5,
+          "goalDifference": 15
+        },
+        {
+          "name": "BRIZZ SSD",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 18,
+          "goalsAgainst": 3,
+          "goalDifference": 15
+        },
+        {
+          "name": "OSSIDIANA",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 15,
+          "goalsAgainst": 4,
+          "goalDifference": 11
+        },
+        {
+          "name": "L'EKIPE ORIZZONTE ESORD/F",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 18,
+          "goalsAgainst": 4,
+          "goalDifference": 14
+        },
+        {
+          "name": "NUOTO CATANIA",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 10,
+          "goalsAgainst": 8,
+          "goalDifference": 2
+        },
+        {
+          "name": "C.C. ORTIGIA 1928",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 14,
+          "goalsAgainst": 17,
+          "goalDifference": -3
+        },
+        {
+          "name": "SPORT VILLAGE",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 5,
+          "goalsAgainst": 17,
+          "goalDifference": -12
+        },
+        {
+          "name": "POL AUGUSTA",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 0,
+          "goalsAgainst": 16,
+          "goalDifference": -16
+        },
+        {
+          "name": "UNIME SSD",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 4,
+          "goalsAgainst": 28,
+          "goalDifference": -24
+        },
+        {
+          "name": "POL MURI ANTICHI",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 0,
+          "goalsAgainst": 32,
+          "goalDifference": -32
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE",
+          "away": "POL MURI ANTICHI",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 17,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "UNIME SSD",
+          "away": "ITALICA SPORT",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 2,
+          "awayScore": 16,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "SPORT VILLAGE",
+          "away": "OSSIDIANA",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 4,
+          "awayScore": 7,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "BRIZZ SSD",
+          "away": "NUOTO CATANIA",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 8,
+          "awayScore": 2,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE ESORD/F",
+          "away": "POL MURI ANTICHI",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 15,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "SPORT VILLAGE",
+          "away": "BRIZZ SSD",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 1,
+          "awayScore": 10,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "POL AUGUSTA",
+          "away": "OSSIDIANA",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 0,
+          "awayScore": 8,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "C.C. ORTIGIA 1928",
+          "away": "UNIME SSD",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 12,
+          "awayScore": 2,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "NUOTO CATANIA",
+          "away": "POL AUGUSTA",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 8,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE ESORD/F",
+          "away": "ITALICA SPORT",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 3,
+          "awayScore": 4,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE",
+          "away": "C.C. ORTIGIA 1928",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 15,
+          "awayScore": 2,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "standingsWarning": false,
+      "dataNotice": "Calendario parziale: gli incontri sono quelli attualmente visibili sul portale FIN Sicilia. Punti e ordine come pubblicati dal portale FIN Sicilia."
+    },
+    "sic-766": {
+      "id": "sic-766",
+      "region": "Sicilia",
+      "category": "u12-x",
+      "title": "Esordienti Maschile — Esordienti - I Fase Regionale",
+      "phase": "I FASE REGIONALE",
+      "group": "Girone B",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/766",
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T13:59:00.540Z",
+      "standings": [
+        {
+          "name": "CUS PALERMO",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 33,
+          "goalsAgainst": 9,
+          "goalDifference": 24
+        },
+        {
+          "name": "TELIMAR",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 22,
+          "goalsAgainst": 14,
+          "goalDifference": 8
+        },
+        {
+          "name": "AQUARIUS TP",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 17,
+          "goalsAgainst": 17,
+          "goalDifference": 0
+        },
+        {
+          "name": "AQUARIUS TP Esord/F",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 6,
+          "goalsAgainst": 38,
+          "goalDifference": -32
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "AQUARIUS TP Esord/F",
+          "away": "CUS PALERMO",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE TRAPANI · Trapani",
+          "homeScore": 4,
+          "awayScore": 22,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "AQUARIUS TP",
+          "away": "TELIMAR",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE TRAPANI · Trapani",
+          "homeScore": 12,
+          "awayScore": 6,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "AQUARIUS TP",
+          "away": "CUS PALERMO",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE TRAPANI · Trapani",
+          "homeScore": 5,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "AQUARIUS TP Esord/F",
+          "away": "TELIMAR",
+          "date": "06/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE TRAPANI · Trapani",
+          "homeScore": 2,
+          "awayScore": 16,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "standingsWarning": false,
+      "dataNotice": "Calendario parziale: gli incontri sono quelli attualmente visibili sul portale FIN Sicilia. Punti e ordine come pubblicati dal portale FIN Sicilia."
+    },
+    "sic-755": {
+      "id": "sic-755",
+      "region": "Sicilia",
+      "category": "u18-m",
+      "title": "Juniores A Maschile — Juniores A Maschile - Preliminary Round",
+      "phase": "GIRONE 14",
+      "group": "",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/755",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:01:26.678Z",
+      "standings": [
+        {
+          "name": "NUOTO CATANIA",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 30,
+          "goalsAgainst": 24,
+          "goalDifference": 6
+        },
+        {
+          "name": "POL WATERPOLO PALERMO",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 33,
+          "goalsAgainst": 28,
+          "goalDifference": 5
+        },
+        {
+          "name": "ORTIGIA ACADEMY",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 24,
+          "goalsAgainst": 35,
+          "goalDifference": -11
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "POL WATERPOLO PALERMO",
+          "away": "NUOTO CATANIA",
+          "date": "08/11/2026",
+          "time": "",
+          "venue": "COMPLESSO UNIVERSITARIO SPORTIVO (PARCO D'ORLEANS) · Palermo",
+          "homeScore": 13,
+          "awayScore": 15,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "NUOTO CATANIA",
+          "away": "ORTIGIA ACADEMY",
+          "date": "11/11/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 15,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "ORTIGIA ACADEMY",
+          "away": "POL WATERPOLO PALERMO",
+          "date": "15/11/2026",
+          "time": "",
+          "venue": "CITTADELLA DELLO SPORT · Siracusa",
+          "homeScore": 13,
+          "awayScore": 20,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "standingsWarning": false,
+      "dataNotice": "Punti e ordine come pubblicati dal portale FIN Sicilia."
+    },
+    "sic-756": {
+      "id": "sic-756",
+      "region": "Sicilia",
+      "category": "u18-m",
+      "title": "Juniores A Maschile — Juniores A Maschile - Preliminary Round",
+      "phase": "GIRONE 15",
+      "group": "",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/756",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:01:26.678Z",
+      "standings": [
+        {
+          "name": "C.C. ORTIGIA 1928",
+          "points": 9,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 83,
+          "goalsAgainst": 21,
+          "goalDifference": 62
+        },
+        {
+          "name": "POL MURI ANTICHI",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 23,
+          "goalsAgainst": 38,
+          "goalDifference": -15
+        },
+        {
+          "name": "TELIMAR",
+          "points": 1,
+          "played": 2,
+          "won": 0,
+          "drawn": 1,
+          "lost": 1,
+          "goalsFor": 22,
+          "goalsAgainst": 42,
+          "goalDifference": -20
+        },
+        {
+          "name": "COPRAL WATERPOLO",
+          "points": 1,
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "goalsFor": 31,
+          "goalsAgainst": 58,
+          "goalDifference": -27
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "C.C. ORTIGIA 1928",
+          "away": "POL MURI ANTICHI",
+          "date": "08/11/2026",
+          "time": "",
+          "venue": "CITTADELLA DELLO SPORT · Siracusa",
+          "homeScore": 24,
+          "awayScore": 8,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "TELIMAR",
+          "away": "COPRAL WATERPOLO",
+          "date": "08/11/2026",
+          "time": "",
+          "venue": "COMPLESSO UNIVERSITARIO SPORTIVO (PARCO D'ORLEANS) · Palermo",
+          "homeScore": 13,
+          "awayScore": 13,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "COPRAL WATERPOLO",
+          "away": "C.C. ORTIGIA 1928",
+          "date": "11/11/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 4,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "POL MURI ANTICHI",
+          "away": "TELIMAR",
+          "date": "15/11/2026",
+          "time": "16:00",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Risultato non pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "C.C. ORTIGIA 1928",
+          "away": "TELIMAR",
+          "date": "15/11/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 29,
+          "awayScore": 9,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "POL MURI ANTICHI",
+          "away": "COPRAL WATERPOLO",
+          "date": "15/11/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 15,
+          "awayScore": 14,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "standingsWarning": false,
+      "dataNotice": "Punti e ordine come pubblicati dal portale FIN Sicilia."
+    },
+    "sic-758": {
+      "id": "sic-758",
+      "region": "Sicilia",
+      "category": "u14-m",
+      "title": "Ragazzi Maschile — Preliminary Round",
+      "phase": "PRELIMINARY ROUND",
+      "group": "Girone A",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/758",
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T13:59:00.540Z",
+      "standings": [
+        {
+          "name": "L'EKIPE ORIZZONTE",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 59,
+          "goalsAgainst": 6,
+          "goalDifference": 53
+        },
+        {
+          "name": "L'EKIPE ORIZZONTE Rag/F",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 36,
+          "goalsAgainst": 14,
+          "goalDifference": 22
+        },
+        {
+          "name": "POL MESSINA 1946",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 19,
+          "goalsAgainst": 24,
+          "goalDifference": -5
+        },
+        {
+          "name": "ITALICA SPORT",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 24,
+          "goalsAgainst": 35,
+          "goalDifference": -11
+        },
+        {
+          "name": "POL MURI ANTICHI",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 10,
+          "goalsAgainst": 38,
+          "goalDifference": -28
+        },
+        {
+          "name": "BRIZZ SSD",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 8,
+          "goalsAgainst": 39,
+          "goalDifference": -31
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE",
+          "away": "BRIZZ SSD",
+          "date": "29/11/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 30,
+          "awayScore": 1,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE Rag/F",
+          "away": "POL MESSINA 1946",
+          "date": "29/11/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 17,
+          "awayScore": 10,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "POL MURI ANTICHI",
+          "away": "ITALICA SPORT",
+          "date": "09/12/2026",
+          "time": "",
+          "venue": "PISCINA MURI ANTICHI · Tremestieri Etneo",
+          "homeScore": 6,
+          "awayScore": 19,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "BRIZZ SSD",
+          "away": "POL MESSINA 1946",
+          "date": "20/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 7,
+          "awayScore": 9,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE Rag/F",
+          "away": "POL MURI ANTICHI",
+          "date": "20/12/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 19,
+          "awayScore": 4,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE",
+          "away": "ITALICA SPORT",
+          "date": "20/12/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 29,
+          "awayScore": 5,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "POL MURI ANTICHI",
+          "away": "BRIZZ SSD",
+          "date": "17/01/2027",
+          "time": "09:30",
+          "venue": "PISCINA MURI ANTICHI · Tremestieri Etneo",
+          "homeScore": 9,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "POL MESSINA 1946",
+          "away": "L'EKIPE ORIZZONTE",
+          "date": "17/01/2027",
+          "time": "11:00",
+          "venue": "COMPLESSO SPORTIVO CAPPUCCINI · Messina",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "ITALICA SPORT",
+          "away": "L'EKIPE ORIZZONTE Rag/F",
+          "date": "17/01/2027",
+          "time": "12:00",
+          "venue": "COMPLESSO SPORTIVO CAPPUCCINI · Messina",
+          "homeScore": 12,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4^GIORNATA ANDATA",
+          "home": "L'EKIPE ORIZZONTE",
+          "away": "L'EKIPE ORIZZONTE Rag/F",
+          "date": "24/01/2027",
+          "time": "11:00",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4^GIORNATA ANDATA",
+          "home": "ITALICA SPORT",
+          "away": "BRIZZ SSD",
+          "date": "24/01/2027",
+          "time": "11:00",
+          "venue": "COMPLESSO SPORTIVO CAPPUCCINI · Messina",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4^GIORNATA ANDATA",
+          "home": "POL MESSINA 1946",
+          "away": "POL MURI ANTICHI",
+          "date": "24/01/2027",
+          "time": "12:00",
+          "venue": "COMPLESSO SPORTIVO CAPPUCCINI · Messina",
+          "homeScore": 12,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "5^GIORNATA ANDATA",
+          "home": "POL MURI ANTICHI",
+          "away": "L'EKIPE ORIZZONTE",
+          "date": "07/02/2027",
+          "time": "09:30",
+          "venue": "PISCINA MURI ANTICHI · Tremestieri Etneo",
+          "homeScore": 9,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "5^GIORNATA ANDATA",
+          "home": "BRIZZ SSD",
+          "away": "L'EKIPE ORIZZONTE Rag/F",
+          "date": "07/02/2027",
+          "time": "11:00",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "5^GIORNATA ANDATA",
+          "home": "POL MESSINA 1946",
+          "away": "ITALICA SPORT",
+          "date": "07/02/2027",
+          "time": "11:00",
+          "venue": "COMPLESSO SPORTIVO CAPPUCCINI · Messina",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "standingsWarning": false,
+      "dataNotice": "Punti e ordine come pubblicati dal portale FIN Sicilia."
+    },
+    "sic-759": {
+      "id": "sic-759",
+      "region": "Sicilia",
+      "category": "u14-m",
+      "title": "Ragazzi Maschile — Preliminary Round",
+      "phase": "PRELIMINARY ROUND",
+      "group": "Girone B",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/759",
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T13:59:00.540Z",
+      "standings": [
+        {
+          "name": "OSSIDIANA",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 30,
+          "goalsAgainst": 8,
+          "goalDifference": 22
+        },
+        {
+          "name": "UNIME SSD",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 35,
+          "goalsAgainst": 20,
+          "goalDifference": 15
+        },
+        {
+          "name": "NUOTO CATANIA",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 18,
+          "goalsAgainst": 22,
+          "goalDifference": -4
+        },
+        {
+          "name": "SPORT VILLAGE",
+          "points": 0,
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 4,
+          "goalsAgainst": 18,
+          "goalDifference": -14
+        },
+        {
+          "name": "C.C. ORTIGIA 1928",
+          "points": 0,
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 6,
+          "goalsAgainst": 25,
+          "goalDifference": -19
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "NUOTO CATANIA",
+          "away": "UNIME SSD",
+          "date": "29/11/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 14,
+          "awayScore": 10,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "OSSIDIANA",
+          "away": "SPORT VILLAGE",
+          "date": "29/11/2026",
+          "time": "",
+          "venue": "CITTADELLA SPORTIVA UNIVERSITARIA · Messina",
+          "homeScore": 18,
+          "awayScore": 4,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "C.C. ORTIGIA 1928",
+          "away": "UNIME SSD",
+          "date": "20/12/2026",
+          "time": "",
+          "venue": "EKIPE · SAN GIOVANNI LA PUNTA",
+          "homeScore": 6,
+          "awayScore": 25,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "NUOTO CATANIA",
+          "away": "OSSIDIANA",
+          "date": "20/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": 4,
+          "awayScore": 12,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "SPORT VILLAGE",
+          "away": "NUOTO CATANIA",
+          "date": "17/01/2027",
+          "time": "11:00",
+          "venue": "ALTAIR VILLAGE SSD A R.L. · Acireale",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "OSSIDIANA",
+          "away": "C.C. ORTIGIA 1928",
+          "date": "17/01/2027",
+          "time": "14:00",
+          "venue": "CITTADELLA SPORTIVA UNIVERSITARIA · Messina",
+          "homeScore": 14,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4^GIORNATA ANDATA",
+          "home": "UNIME SSD",
+          "away": "OSSIDIANA",
+          "date": "24/01/2027",
+          "time": "11:00",
+          "venue": "CITTADELLA SPORTIVA UNIVERSITARIA · Messina",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4^GIORNATA ANDATA",
+          "home": "SPORT VILLAGE",
+          "away": "C.C. ORTIGIA 1928",
+          "date": "24/01/2027",
+          "time": "12:30",
+          "venue": "ALTAIR VILLAGE SSD A R.L. · Acireale",
+          "homeScore": 12,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "5^GIORNATA ANDATA",
+          "home": "UNIME SSD",
+          "away": "SPORT VILLAGE",
+          "date": "07/02/2027",
+          "time": "11:00",
+          "venue": "CITTADELLA SPORTIVA UNIVERSITARIA · Messina",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "5^GIORNATA ANDATA",
+          "home": "C.C. ORTIGIA 1928",
+          "away": "NUOTO CATANIA",
+          "date": "07/02/2027",
+          "time": "12:00",
+          "venue": "CITTADELLA DELLO SPORT · Siracusa",
+          "homeScore": 12,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "standingsWarning": false,
+      "dataNotice": "Punti e ordine come pubblicati dal portale FIN Sicilia."
+    },
+    "sic-760": {
+      "id": "sic-760",
+      "region": "Sicilia",
+      "category": "u14-m",
+      "title": "Ragazzi Maschile — Preliminary Round",
+      "phase": "PRELIMINARY ROUND",
+      "group": "Girone C",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/760",
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T13:59:00.540Z",
+      "standings": [
+        {
+          "name": "AQUARIUS TP",
+          "points": 6,
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 31,
+          "goalsAgainst": 20,
+          "goalDifference": 11
+        },
+        {
+          "name": "CUS PALERMO",
+          "points": 3,
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 43,
+          "goalsAgainst": 1,
+          "goalDifference": 42
+        },
+        {
+          "name": "TELIMAR",
+          "points": 3,
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 48,
+          "goalsAgainst": 16,
+          "goalDifference": 32
+        },
+        {
+          "name": "R.N. TERRASINI",
+          "points": 0,
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 10,
+          "goalsAgainst": 20,
+          "goalDifference": -10
+        },
+        {
+          "name": "AQUARIUS TP Rag/F",
+          "points": 0,
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "goalsFor": 6,
+          "goalsAgainst": 81,
+          "goalDifference": -75
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "CUS PALERMO",
+          "away": "AQUARIUS TP Rag/F",
+          "date": "29/11/2026",
+          "time": "",
+          "venue": "COMPLESSO UNIVERSITARIO SPORTIVO (PARCO D'ORLEANS) · Palermo",
+          "homeScore": 43,
+          "awayScore": 1,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "TELIMAR",
+          "away": "AQUARIUS TP",
+          "date": "29/11/2026",
+          "time": "",
+          "venue": "COMPLESSO UNIVERSITARIO SPORTIVO (PARCO D'ORLEANS) · Palermo",
+          "homeScore": 10,
+          "awayScore": 11,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "AQUARIUS TP Rag/F",
+          "away": "TELIMAR",
+          "date": "20/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE TRAPANI · Trapani",
+          "homeScore": 5,
+          "awayScore": 38,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "R.N. TERRASINI",
+          "away": "AQUARIUS TP",
+          "date": "20/12/2026",
+          "time": "",
+          "venue": "PISCINA COMUNALE TERRASINI - PIETRO GILBERTI · Terrasini",
+          "homeScore": 10,
+          "awayScore": 20,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "AQUARIUS TP",
+          "away": "AQUARIUS TP Rag/F",
+          "date": "17/01/2027",
+          "time": "11:00",
+          "venue": "PISCINA COMUNALE TRAPANI · Trapani",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "R.N. TERRASINI",
+          "away": "CUS PALERMO",
+          "date": "17/01/2027",
+          "time": "11:00",
+          "venue": "PISCINA COMUNALE TERRASINI - PIETRO GILBERTI · Terrasini",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4^GIORNATA ANDATA",
+          "home": "TELIMAR",
+          "away": "R.N. TERRASINI",
+          "date": "24/01/2027",
+          "time": "10:30",
+          "venue": "PISCINA COMUNALE PALERMO · Palermo",
+          "homeScore": 10,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "4^GIORNATA ANDATA",
+          "home": "CUS PALERMO",
+          "away": "AQUARIUS TP",
+          "date": "24/01/2027",
+          "time": "11:30",
+          "venue": "PISCINA COMUNALE PALERMO · Palermo",
+          "homeScore": 11,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "5^GIORNATA ANDATA",
+          "home": "AQUARIUS TP Rag/F",
+          "away": "R.N. TERRASINI",
+          "date": "07/02/2027",
+          "time": "11:00",
+          "venue": "PISCINA COMUNALE TRAPANI · Trapani",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        },
+        {
+          "round": "5^GIORNATA ANDATA",
+          "home": "TELIMAR",
+          "away": "CUS PALERMO",
+          "date": "07/02/2027",
+          "time": "11:00",
+          "venue": "PISCINA COMUNALE PALERMO · Palermo",
+          "homeScore": 11,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
+        }
+      ],
+      "standingsWarning": false,
+      "dataNotice": "Punti e ordine come pubblicati dal portale FIN Sicilia."
+    },
+    "sic-768": {
+      "id": "sic-768",
+      "region": "Sicilia",
+      "category": "u18-m",
+      "title": "Juniores B Maschile — Regionale",
+      "phase": "FASE REGIONALE",
+      "group": "Girone Unico",
+      "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/768",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T12:01:26.678Z",
+      "standings": [],
+      "fixtures": [
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "CUS PALERMO",
+          "away": "AQUARIUS TP",
+          "date": "17/01/2027",
+          "time": "10:45",
+          "venue": "PISCINA COMUNALE PALERMO · Palermo",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "ORTIGIA ACADEMY",
+          "away": "COPRAL WATERPOLO",
+          "date": "17/01/2027",
+          "time": "11:30",
+          "venue": "CITTADELLA DELLO SPORT · Siracusa",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1^ GIORNATA ANDATA",
+          "home": "TELIMAR",
+          "away": "UNIME SSD",
+          "date": "17/01/2027",
+          "time": "12:00",
+          "venue": "PISCINA COMUNALE PALERMO · Palermo",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "UNIME SSD",
+          "away": "CUS PALERMO",
+          "date": "24/01/2027",
+          "time": "12:00",
+          "venue": "CITTADELLA SPORTIVA UNIVERSITARIA · Messina",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "AQUARIUS TP",
+          "away": "ORTIGIA ACADEMY",
+          "date": "24/01/2027",
+          "time": "14:30",
+          "venue": "PISCINA COMUNALE TRAPANI · Trapani",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2^ GIORNATA ANDATA",
+          "home": "COPRAL WATERPOLO",
+          "away": "TELIMAR",
+          "date": "24/01/2027",
+          "time": "16:30",
+          "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "TELIMAR",
+          "away": "AQUARIUS TP",
+          "date": "07/02/2027",
+          "time": "12:00",
+          "venue": "PISCINA COMUNALE TRAPANI · Trapani",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "UNIME SSD",
+          "away": "COPRAL WATERPOLO",
+          "date": "07/02/2027",
+          "time": "12:00",
+          "venue": "CITTADELLA SPORTIVA UNIVERSITARIA · Messina",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3^ GIORNATA ANDATA",
+          "home": "ORTIGIA ACADEMY",
+          "away": "CUS PALERMO",
+          "date": "07/02/2027",
+          "time": "14:30",
+          "venue": "CITTADELLA DELLO SPORT · Siracusa",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ],
+      "standingsWarning": false,
+      "dataNotice": "Calendario parziale: gli incontri sono quelli attualmente visibili sul portale FIN Sicilia. Punti e ordine come pubblicati dal portale FIN Sicilia."
+    }
+  },
+  "attempts": {
+    "sic-757": {
+      "ok": true,
+      "checkedAt": "2026-12-29T13:59:00.540Z"
+    },
+    "sic-765": {
+      "ok": true,
+      "checkedAt": "2026-12-29T13:59:00.540Z"
+    },
+    "sic-766": {
+      "ok": true,
+      "checkedAt": "2026-12-29T13:59:00.540Z"
+    },
+    "sic-755": {
+      "ok": false,
+      "checkedAt": "2026-12-29T13:59:00.540Z",
+      "error": "intestazione classifica"
+    },
+    "sic-756": {
+      "ok": false,
+      "checkedAt": "2026-12-29T13:59:00.540Z",
+      "error": "intestazione classifica"
+    },
+    "sic-758": {
+      "ok": true,
+      "checkedAt": "2026-12-29T13:59:00.540Z"
+    },
+    "sic-759": {
+      "ok": true,
+      "checkedAt": "2026-12-29T13:59:00.540Z"
+    },
+    "sic-760": {
+      "ok": true,
+      "checkedAt": "2026-12-29T13:59:00.540Z"
+    },
+    "sic-768": {
+      "ok": false,
+      "checkedAt": "2026-12-29T13:59:00.540Z",
+      "error": "intestazione classifica"
+    }
+  }
+}
