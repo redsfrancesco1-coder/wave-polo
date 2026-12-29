@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-29T23:35:03.819Z",
+  "checkedAt": "2026-12-29T23:37:49.700Z",
   "catalog": [
     {
       "id": "sic-757",
@@ -95,7 +95,7 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/757",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T23:35:03.819Z",
+      "checkedAt": "2026-12-29T23:37:49.700Z",
       "standings": [
         {
           "name": "TELIMAR",
@@ -288,7 +288,7 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/765",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T23:35:03.819Z",
+      "checkedAt": "2026-12-29T23:37:49.700Z",
       "standings": [
         {
           "name": "L'EKIPE ORIZZONTE",
@@ -547,7 +547,7 @@
       "group": "Girone B",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/766",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T23:35:03.819Z",
+      "checkedAt": "2026-12-29T23:37:49.700Z",
       "standings": [
         {
           "name": "CUS PALERMO",
@@ -652,7 +652,7 @@
       "group": "",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/755",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T23:35:03.819Z",
+      "checkedAt": "2026-12-29T23:37:49.700Z",
       "standings": [
         {
           "name": "NUOTO CATANIA",
@@ -735,7 +735,7 @@
       "group": "",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/756",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T23:35:03.819Z",
+      "checkedAt": "2026-12-29T23:37:49.700Z",
       "standings": [
         {
           "name": "C.C. ORTIGIA 1928",
@@ -862,7 +862,7 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/758",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T23:35:03.819Z",
+      "checkedAt": "2026-12-29T23:37:49.700Z",
       "standings": [
         {
           "name": "L'EKIPE ORIZZONTE",
@@ -1110,7 +1110,7 @@
       "group": "Girone B",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/759",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T23:35:03.819Z",
+      "checkedAt": "2026-12-29T23:37:49.700Z",
       "standings": [
         {
           "name": "OSSIDIANA",
@@ -1292,7 +1292,7 @@
       "group": "Girone C",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/760",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T23:35:03.819Z",
+      "checkedAt": "2026-12-29T23:37:49.700Z",
       "standings": [
         {
           "name": "AQUARIUS TP",
@@ -1474,7 +1474,7 @@
       "group": "Girone Unico",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/768",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:01:26.678Z",
+      "checkedAt": "2026-12-29T23:37:49.700Z",
       "standings": [],
       "fixtures": [
         {
@@ -1484,9 +1484,9 @@
           "date": "17/01/2027",
           "time": "10:45",
           "venue": "PISCINA COMUNALE PALERMO · Palermo",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "In programma"
+          "homeScore": 10,
+          "awayScore": 45,
+          "status": "Risultato pubblicato"
         },
         {
           "round": "1^ GIORNATA ANDATA",
@@ -1495,9 +1495,9 @@
           "date": "17/01/2027",
           "time": "11:30",
           "venue": "CITTADELLA DELLO SPORT · Siracusa",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "In programma"
+          "homeScore": 11,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
         },
         {
           "round": "1^ GIORNATA ANDATA",
@@ -1506,9 +1506,9 @@
           "date": "17/01/2027",
           "time": "12:00",
           "venue": "PISCINA COMUNALE PALERMO · Palermo",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "In programma"
+          "homeScore": 12,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
         },
         {
           "round": "2^ GIORNATA ANDATA",
@@ -1517,9 +1517,9 @@
           "date": "24/01/2027",
           "time": "12:00",
           "venue": "CITTADELLA SPORTIVA UNIVERSITARIA · Messina",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "In programma"
+          "homeScore": 12,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
         },
         {
           "round": "2^ GIORNATA ANDATA",
@@ -1528,9 +1528,9 @@
           "date": "24/01/2027",
           "time": "14:30",
           "venue": "PISCINA COMUNALE TRAPANI · Trapani",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "In programma"
+          "homeScore": 14,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
         },
         {
           "round": "2^ GIORNATA ANDATA",
@@ -1539,9 +1539,9 @@
           "date": "24/01/2027",
           "time": "16:30",
           "venue": "PISCINA COMUNALE F.SCUDERI · Catania",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "In programma"
+          "homeScore": 16,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
         },
         {
           "round": "3^ GIORNATA ANDATA",
@@ -1550,9 +1550,9 @@
           "date": "07/02/2027",
           "time": "12:00",
           "venue": "PISCINA COMUNALE TRAPANI · Trapani",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "In programma"
+          "homeScore": 12,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
         },
         {
           "round": "3^ GIORNATA ANDATA",
@@ -1561,9 +1561,9 @@
           "date": "07/02/2027",
           "time": "12:00",
           "venue": "CITTADELLA SPORTIVA UNIVERSITARIA · Messina",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "In programma"
+          "homeScore": 12,
+          "awayScore": 0,
+          "status": "Risultato pubblicato"
         },
         {
           "round": "3^ GIORNATA ANDATA",
@@ -1572,9 +1572,9 @@
           "date": "07/02/2027",
           "time": "14:30",
           "venue": "CITTADELLA DELLO SPORT · Siracusa",
-          "homeScore": null,
-          "awayScore": null,
-          "status": "In programma"
+          "homeScore": 14,
+          "awayScore": 30,
+          "status": "Risultato pubblicato"
         }
       ],
       "standingsWarning": false,
@@ -1584,40 +1584,39 @@
   "attempts": {
     "sic-757": {
       "ok": true,
-      "checkedAt": "2026-12-29T23:35:03.819Z"
+      "checkedAt": "2026-12-29T23:37:49.700Z"
     },
     "sic-765": {
       "ok": true,
-      "checkedAt": "2026-12-29T23:35:03.819Z"
+      "checkedAt": "2026-12-29T23:37:49.700Z"
     },
     "sic-766": {
       "ok": true,
-      "checkedAt": "2026-12-29T23:35:03.819Z"
+      "checkedAt": "2026-12-29T23:37:49.700Z"
     },
     "sic-755": {
       "ok": true,
-      "checkedAt": "2026-12-29T23:35:03.819Z"
+      "checkedAt": "2026-12-29T23:37:49.700Z"
     },
     "sic-756": {
       "ok": true,
-      "checkedAt": "2026-12-29T23:35:03.819Z"
+      "checkedAt": "2026-12-29T23:37:49.700Z"
     },
     "sic-758": {
       "ok": true,
-      "checkedAt": "2026-12-29T23:35:03.819Z"
+      "checkedAt": "2026-12-29T23:37:49.700Z"
     },
     "sic-759": {
       "ok": true,
-      "checkedAt": "2026-12-29T23:35:03.819Z"
+      "checkedAt": "2026-12-29T23:37:49.700Z"
     },
     "sic-760": {
       "ok": true,
-      "checkedAt": "2026-12-29T23:35:03.819Z"
+      "checkedAt": "2026-12-29T23:37:49.700Z"
     },
     "sic-768": {
-      "ok": false,
-      "checkedAt": "2026-12-29T23:35:03.819Z",
-      "error": "classifica completa non pubblicata"
+      "ok": true,
+      "checkedAt": "2026-12-29T23:37:49.700Z"
     }
   }
 }
