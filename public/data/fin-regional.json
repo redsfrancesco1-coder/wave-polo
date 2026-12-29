@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-29T07:02:54.041Z",
+  "checkedAt": "2026-12-29T13:50:32.403Z",
   "catalog": [
     {
       "id": "lom-272",
@@ -302,7 +302,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=272",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:27.648Z",
+      "checkedAt": "2026-12-29T13:50:04.726Z",
       "standings": [
         {
           "name": "SPORT ACTIVE",
@@ -713,7 +713,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=266",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:28.447Z",
+      "checkedAt": "2026-12-29T13:50:05.593Z",
       "standings": [
         {
           "name": "AN BRESCIA TEAM",
@@ -893,7 +893,7 @@
       "group": "Eccellenza",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=274",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:29.369Z",
+      "checkedAt": "2026-12-29T13:50:06.607Z",
       "standings": [
         {
           "name": "SG ARESE",
@@ -1612,7 +1612,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=275",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:30.267Z",
+      "checkedAt": "2026-12-29T13:50:07.519Z",
       "standings": [
         {
           "name": "PIACENZA PALLANUOTO 2018",
@@ -2023,7 +2023,7 @@
       "group": "Girone 2",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=276",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:31.180Z",
+      "checkedAt": "2026-12-29T13:50:08.402Z",
       "standings": [
         {
           "name": "PALLANUOTO BERGAMO",
@@ -2434,7 +2434,7 @@
       "group": "Girone 3",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=277",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:32.167Z",
+      "checkedAt": "2026-12-29T13:50:09.301Z",
       "standings": [
         {
           "name": "MIWA",
@@ -2845,7 +2845,7 @@
       "group": "Girone 4",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=278",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:33.028Z",
+      "checkedAt": "2026-12-29T13:50:10.169Z",
       "standings": [
         {
           "name": "CANOTTIERI BISSOLATI",
@@ -3135,7 +3135,7 @@
       "group": "Coppa Lombardia",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=260",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:33.806Z",
+      "checkedAt": "2026-12-29T13:50:10.993Z",
       "standings": [
         {
           "name": "AN BRESCIA TEAM",
@@ -3326,7 +3326,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=261",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:34.677Z",
+      "checkedAt": "2026-12-29T13:50:11.859Z",
       "standings": [
         {
           "name": "BUSTO PALLANUOTO",
@@ -3572,7 +3572,7 @@
       "group": "Girone 2",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=262",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:35.696Z",
+      "checkedAt": "2026-12-29T13:50:12.737Z",
       "standings": [
         {
           "name": "AN BRESCIA TEAM 2",
@@ -3818,7 +3818,7 @@
       "group": "Girone 3",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=263",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:36.595Z",
+      "checkedAt": "2026-12-29T13:50:13.617Z",
       "standings": [
         {
           "name": "SPORT PLUS LECCO",
@@ -4064,7 +4064,7 @@
       "group": "Girone 4",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=264",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:37.395Z",
+      "checkedAt": "2026-12-29T13:50:14.523Z",
       "standings": [
         {
           "name": "ONDA BLU",
@@ -4310,7 +4310,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=250",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:38.198Z",
+      "checkedAt": "2026-12-29T13:50:15.377Z",
       "standings": [
         {
           "name": "ONDA BLU",
@@ -4501,7 +4501,7 @@
       "group": "Girone 2",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=251",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:38.962Z",
+      "checkedAt": "2026-12-29T13:50:16.212Z",
       "standings": [
         {
           "name": "AN BRESCIA TEAM",
@@ -4692,7 +4692,7 @@
       "group": "Girone 3",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=252",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:39.712Z",
+      "checkedAt": "2026-12-29T13:50:17.021Z",
       "standings": [
         {
           "name": "N.C. MONZA",
@@ -4883,7 +4883,7 @@
       "group": "Girone 4",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=253",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:40.441Z",
+      "checkedAt": "2026-12-29T13:50:17.858Z",
       "standings": [
         {
           "name": "CANOTTIERI MILANO",
@@ -5074,7 +5074,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=271",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:41.327Z",
+      "checkedAt": "2026-12-29T13:50:18.852Z",
       "standings": [
         {
           "name": "COMO NUOTO RECOARO",
@@ -5793,7 +5793,7 @@
       "group": "Girone 5",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=248",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:42.118Z",
+      "checkedAt": "2026-12-29T13:50:19.701Z",
       "standings": [
         {
           "name": "BRESCIA WATERPOLO",
@@ -5918,7 +5918,7 @@
       "group": "Girone 6",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=247",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:42.879Z",
+      "checkedAt": "2026-12-29T13:50:20.483Z",
       "standings": [
         {
           "name": "C.S. PLEBISCITO PD",
@@ -5999,7 +5999,7 @@
       "group": "Coppa Lombardia",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=267",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:43.632Z",
+      "checkedAt": "2026-12-29T13:50:21.352Z",
       "standings": [
         {
           "name": "PALLANUOTO COMO",
@@ -6124,7 +6124,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=268",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:44.367Z",
+      "checkedAt": "2026-12-29T13:50:22.172Z",
       "standings": [
         {
           "name": "BUSTO PALLANUOTO",
@@ -6205,7 +6205,7 @@
       "group": "Girone 2",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=269",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:45.180Z",
+      "checkedAt": "2026-12-29T13:50:23.007Z",
       "standings": [
         {
           "name": "PALLANUOTO BERGAMO",
@@ -6330,7 +6330,7 @@
       "group": "Girone 3",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=270",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:45.974Z",
+      "checkedAt": "2026-12-29T13:50:23.832Z",
       "standings": [
         {
           "name": "VON",
@@ -6455,7 +6455,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=280",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:46.860Z",
+      "checkedAt": "2026-12-29T13:50:24.868Z",
       "standings": [
         {
           "name": "VIRIBUS UNITIS",
@@ -7361,7 +7361,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=254",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:47.662Z",
+      "checkedAt": "2026-12-29T13:50:25.696Z",
       "standings": [
         {
           "name": "AN BRESCIA TEAM",
@@ -7486,7 +7486,7 @@
       "group": "Girone 2",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=255",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:48.502Z",
+      "checkedAt": "2026-12-29T13:50:26.534Z",
       "standings": [
         {
           "name": "SG ARESE",
@@ -7611,7 +7611,7 @@
       "group": "Girone 3",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=256",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:49.265Z",
+      "checkedAt": "2026-12-29T13:50:27.348Z",
       "standings": [
         {
           "name": "ONDA BLU",
@@ -7736,7 +7736,7 @@
       "group": "Girone 4",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=257",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:50.056Z",
+      "checkedAt": "2026-12-29T13:50:28.266Z",
       "standings": [
         {
           "name": "N.C. MONZA",
@@ -7861,7 +7861,7 @@
       "group": "Girone 5",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=258",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:50.806Z",
+      "checkedAt": "2026-12-29T13:50:29.062Z",
       "standings": [
         {
           "name": "SPORTING LODI",
@@ -7942,7 +7942,7 @@
       "group": "Girone 6",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=259",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:51.517Z",
+      "checkedAt": "2026-12-29T13:50:29.841Z",
       "standings": [
         {
           "name": "CANOTTIERI MILANO",
@@ -8023,7 +8023,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=279",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:52.355Z",
+      "checkedAt": "2026-12-29T13:50:30.836Z",
       "standings": [
         {
           "name": "AN BRESCIA TEAM",
@@ -8434,7 +8434,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://portale.federnuoto.lombardia.it/PN/PN-Incontri.php?CMPid=273",
       "season": "2026/27",
-      "checkedAt": "2026-12-29T07:02:53.507Z",
+      "checkedAt": "2026-12-29T13:50:31.869Z",
       "standings": [
         {
           "name": "WATERPOLO NOVARA",

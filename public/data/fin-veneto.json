@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-28T12:06:40Z",
+  "checkedAt": "2026-12-29T13:51:26.574Z",
   "catalog": [
     {
       "id": "ven-605",
@@ -218,105 +218,105 @@
       "group": "Girone unico",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=605",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "US TRIESTINA NUOTO",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 38,
           "goalsAgainst": 12,
+          "points": 6,
           "goalDifference": 26
         },
         {
           "name": "CS PLEBISCITO",
-          "points": 6,
           "played": 3,
           "won": 2,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 41,
           "goalsAgainst": 21,
+          "points": 6,
           "goalDifference": 20
         },
         {
           "name": "NEO RN VERONA",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 29,
           "goalsAgainst": 13,
+          "points": 6,
           "goalDifference": 16
         },
         {
           "name": "ASD BOLZANO NUOTO",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 16,
           "goalsAgainst": 6,
+          "points": 6,
           "goalDifference": 10
         },
         {
           "name": "RANGERS PN VICENZA",
-          "points": 6,
           "played": 3,
           "won": 2,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 53,
           "goalsAgainst": 23,
+          "points": 6,
           "goalDifference": 30
         },
         {
           "name": "RN TRENTO",
-          "points": 1,
           "played": 3,
           "won": 0,
           "drawn": 1,
           "lost": 2,
           "goalsFor": 28,
           "goalsAgainst": 43,
+          "points": 1,
           "goalDifference": -15
         },
         {
           "name": "SL PREGANZIOL",
-          "points": 1,
           "played": 3,
           "won": 0,
           "drawn": 1,
           "lost": 2,
           "goalsFor": 31,
           "goalsAgainst": 58,
+          "points": 1,
           "goalDifference": -27
         },
         {
           "name": "TEAM SPORT ISOLA",
-          "points": 0,
           "played": 1,
           "won": 0,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 4,
           "goalsAgainst": 27,
+          "points": 0,
           "goalDifference": -23
         },
         {
           "name": "VIRGILIANA MN",
-          "points": 0,
           "played": 3,
           "won": 0,
           "drawn": 0,
           "lost": 3,
           "goalsFor": 6,
           "goalsAgainst": 43,
+          "points": 0,
           "goalDifference": -37
         }
       ],
@@ -733,50 +733,50 @@
       "group": "Girone 1",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=606",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "NEO RN VERONA",
-          "points": 9,
           "played": 3,
           "won": 3,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 77,
           "goalsAgainst": 15,
+          "points": 9,
           "goalDifference": 62
         },
         {
           "name": "ASD BOLZANO NUOTO",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 41,
           "goalsAgainst": 21,
+          "points": 3,
           "goalDifference": 20
         },
         {
           "name": "SIS NUOTO VERONA M/F",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 24,
           "goalsAgainst": 40,
+          "points": 3,
           "goalDifference": -16
         },
         {
           "name": "RN TRENTO",
-          "points": 0,
           "played": 3,
           "won": 0,
           "drawn": 0,
           "lost": 3,
           "goalsFor": 17,
           "goalsAgainst": 83,
+          "points": 0,
           "goalDifference": -66
         }
       ],
@@ -863,50 +863,50 @@
       "group": "Girone 2",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=607",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "SL PREGANZIOL",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 39,
           "goalsAgainst": 20,
+          "points": 6,
           "goalDifference": 19
         },
         {
           "name": "US TRIESTINA NUOTO",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 24,
           "goalsAgainst": 15,
+          "points": 6,
           "goalDifference": 9
         },
         {
           "name": "CS PLEBISCITO M/F",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 18,
           "goalsAgainst": 27,
+          "points": 0,
           "goalDifference": -9
         },
         {
           "name": "GABBIANO NUOTO",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 17,
           "goalsAgainst": 36,
+          "points": 0,
           "goalDifference": -19
         }
       ],
@@ -993,50 +993,50 @@
       "group": "Girone 3",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=608",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "ASD MESTRINA NUOTO",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 52,
           "goalsAgainst": 11,
+          "points": 6,
           "goalDifference": 41
         },
         {
           "name": "CS PLEBISCITO",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 57,
           "goalsAgainst": 19,
+          "points": 3,
           "goalDifference": 38
         },
         {
           "name": "TRIESTINA FEMMINILE",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 26,
           "goalsAgainst": 41,
+          "points": 3,
           "goalDifference": -15
         },
         {
           "name": "GRIFONI ASD",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 8,
           "goalsAgainst": 72,
+          "points": 0,
           "goalDifference": -64
         }
       ],
@@ -1123,50 +1123,50 @@
       "group": "Girone 4",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=609",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "TEAM SPORT ISOLA",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 23,
           "goalsAgainst": 17,
+          "points": 6,
           "goalDifference": 6
         },
         {
           "name": "RANGERS PN VICENZA",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 40,
           "goalsAgainst": 12,
+          "points": 3,
           "goalDifference": 28
         },
         {
           "name": "CSS VR",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 35,
           "goalsAgainst": 15,
+          "points": 3,
           "goalDifference": 20
         },
         {
           "name": "VIRGILIANA MN",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 4,
           "goalsAgainst": 58,
+          "points": 0,
           "goalDifference": -54
         }
       ],
@@ -1253,72 +1253,72 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=610",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "RANGERS PN VICENZA",
-          "points": 9,
           "played": 3,
           "won": 3,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 70,
           "goalsAgainst": 25,
+          "points": 9,
           "goalDifference": 45
         },
         {
           "name": "RN TRENTO",
-          "points": 9,
           "played": 3,
           "won": 3,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 40,
           "goalsAgainst": 32,
+          "points": 9,
           "goalDifference": 8
         },
         {
           "name": "ASD BOLZANO NUOTO",
-          "points": 6,
           "played": 3,
           "won": 2,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 39,
           "goalsAgainst": 26,
+          "points": 6,
           "goalDifference": 13
         },
         {
           "name": "TEAM SPORT ISOLA",
-          "points": 3,
           "played": 3,
           "won": 1,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 27,
           "goalsAgainst": 41,
+          "points": 3,
           "goalDifference": -14
         },
         {
           "name": "ASD MESTRINA NUOTO",
-          "points": 0,
           "played": 3,
           "won": 0,
           "drawn": 0,
           "lost": 3,
           "goalsFor": 26,
           "goalsAgainst": 43,
+          "points": 0,
           "goalDifference": -17
         },
         {
           "name": "NEO RN VERONA",
-          "points": 0,
           "played": 3,
           "won": 0,
           "drawn": 0,
           "lost": 3,
           "goalsFor": 25,
           "goalsAgainst": 60,
+          "points": 0,
           "goalDifference": -35
         }
       ],
@@ -1669,72 +1669,72 @@
       "group": "Girone B",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=611",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "SPORTIVAMENTE BL",
-          "points": 9,
           "played": 3,
           "won": 3,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 69,
           "goalsAgainst": 25,
+          "points": 9,
           "goalDifference": 44
         },
         {
           "name": "CITTA' SPORT VICENZA",
-          "points": 6,
           "played": 3,
           "won": 2,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 31,
           "goalsAgainst": 19,
+          "points": 6,
           "goalDifference": 12
         },
         {
           "name": "SL PREGANZIOL",
-          "points": 6,
           "played": 3,
           "won": 2,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 29,
           "goalsAgainst": 27,
+          "points": 6,
           "goalDifference": 2
         },
         {
           "name": "SIS NUOTO VERONA",
-          "points": 3,
           "played": 3,
           "won": 1,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 23,
           "goalsAgainst": 42,
+          "points": 3,
           "goalDifference": -19
         },
         {
           "name": "GABBIANO NUOTO",
-          "points": 1,
           "played": 3,
           "won": 0,
           "drawn": 1,
           "lost": 2,
           "goalsFor": 22,
           "goalsAgainst": 29,
+          "points": 1,
           "goalDifference": -7
         },
         {
           "name": "SSD 2001 SRL",
-          "points": 1,
           "played": 3,
           "won": 0,
           "drawn": 1,
           "lost": 2,
           "goalsFor": 28,
           "goalsAgainst": 60,
+          "points": 1,
           "goalDifference": -32
         }
       ],
@@ -2085,39 +2085,39 @@
       "group": "Girone 2",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=614",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "CS PLEBISCITO",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "RN BOLOGNA",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "WP MILANO METANOPOLI",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         }
       ],
@@ -2204,94 +2204,94 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=612",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "NEO RN VERONA",
-          "points": 3,
           "played": 1,
           "won": 1,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 25,
           "goalsAgainst": 10,
+          "points": 3,
           "goalDifference": 15
         },
         {
           "name": "RANGERS PN VICENZA",
-          "points": 3,
           "played": 1,
           "won": 1,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 17,
           "goalsAgainst": 5,
+          "points": 3,
           "goalDifference": 12
         },
         {
           "name": "CS PLEBISCITO",
-          "points": 3,
           "played": 1,
           "won": 1,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 18,
           "goalsAgainst": 11,
+          "points": 3,
           "goalDifference": 7
         },
         {
           "name": "ASD MESTRINA NUOTO",
-          "points": 3,
           "played": 1,
           "won": 1,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 7,
           "goalsAgainst": 6,
+          "points": 3,
           "goalDifference": 1
         },
         {
           "name": "TEAM SPORT ISOLA",
-          "points": 1,
           "played": 2,
           "won": 0,
           "drawn": 1,
           "lost": 1,
           "goalsFor": 12,
           "goalsAgainst": 24,
+          "points": 1,
           "goalDifference": -12
         },
         {
           "name": "ASD BOLZANO NUOTO",
-          "points": 1,
           "played": 2,
           "won": 0,
           "drawn": 1,
           "lost": 1,
           "goalsFor": 17,
           "goalsAgainst": 32,
+          "points": 1,
           "goalDifference": -15
         },
         {
           "name": "PN TRIESTE",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "CSS VR",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 17,
           "goalsAgainst": 25,
+          "points": 0,
           "goalDifference": -8
         }
       ],
@@ -2928,94 +2928,94 @@
       "group": "Girone B",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=613",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "SL PREGANZIOL",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 50,
           "goalsAgainst": 17,
+          "points": 6,
           "goalDifference": 33
         },
         {
           "name": "RN TRENTO",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 29,
           "goalsAgainst": 23,
+          "points": 6,
           "goalDifference": 6
         },
         {
           "name": "CITTA' SPORT VICENZA",
-          "points": 3,
           "played": 1,
           "won": 1,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 18,
           "goalsAgainst": 5,
+          "points": 3,
           "goalDifference": 13
         },
         {
           "name": "GABBIANO NUOTO",
-          "points": 3,
           "played": 1,
           "won": 1,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 17,
           "goalsAgainst": 8,
+          "points": 3,
           "goalDifference": 9
         },
         {
           "name": "SPORTIVAMENTE BL",
-          "points": 0,
           "played": 1,
           "won": 0,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 11,
           "goalsAgainst": 12,
+          "points": 0,
           "goalDifference": -1
         },
         {
           "name": "SIS NUOTO VERONA",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 22,
           "goalsAgainst": 41,
+          "points": 0,
           "goalDifference": -19
         },
         {
           "name": "COREVOLUTION",
-          "points": 0,
           "played": 1,
           "won": 0,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 7,
           "goalsAgainst": 26,
+          "points": 0,
           "goalDifference": -19
         },
         {
           "name": "VIRGILIANA MN",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 13,
           "goalsAgainst": 35,
+          "points": 0,
           "goalDifference": -22
         }
       ],
@@ -3652,116 +3652,116 @@
       "group": "Girone 2",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=615",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "COMO NUOTO",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "COREVOLUTION",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "ASD MESTRINA NUOTO",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "ASD BOLZANO NUOTO",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "PN COMO",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "RANGERS PN VICENZA",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "RN OROBICA",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "SC MILANO 2",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "SL PREGANZIOL",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         },
         {
           "name": "RN TRENTO",
-          "points": 0,
           "played": 0,
           "won": 0,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 0,
           "goalsAgainst": 0,
+          "points": 0,
           "goalDifference": 0
         }
       ],
@@ -4772,39 +4772,39 @@
       "group": "Girone 1",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=600",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "CSS VR",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 72,
           "goalsAgainst": 4,
+          "points": 6,
           "goalDifference": 68
         },
         {
           "name": "VIRGILIANA MN",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 28,
           "goalsAgainst": 36,
+          "points": 3,
           "goalDifference": -8
         },
         {
           "name": "COREVOLUTION",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 14,
           "goalsAgainst": 74,
+          "points": 0,
           "goalDifference": -60
         }
       ],
@@ -4858,39 +4858,39 @@
       "group": "Girone 2",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=601",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "ASD MESTRINA NUOTO",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 39,
           "goalsAgainst": 13,
+          "points": 6,
           "goalDifference": 26
         },
         {
           "name": "SPORTIVAMENTE BL",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 20,
           "goalsAgainst": 22,
+          "points": 3,
           "goalDifference": -2
         },
         {
           "name": "SL PREGANZIOL",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 10,
           "goalsAgainst": 34,
+          "points": 0,
           "goalDifference": -24
         }
       ],
@@ -4944,39 +4944,39 @@
       "group": "Girone 3",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=602",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "TEAM SPORT ISOLA",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 45,
           "goalsAgainst": 13,
+          "points": 6,
           "goalDifference": 32
         },
         {
           "name": "RN TRENTO",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 30,
           "goalsAgainst": 32,
+          "points": 3,
           "goalDifference": -2
         },
         {
           "name": "GABBIANO NUOTO",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 13,
           "goalsAgainst": 43,
+          "points": 0,
           "goalDifference": -30
         }
       ],
@@ -5030,39 +5030,39 @@
       "group": "Girone 4",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=603",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "ASD BOLZANO NUOTO",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 41,
           "goalsAgainst": 26,
+          "points": 3,
           "goalDifference": 15
         },
         {
           "name": "CITTA' SPORT VICENZA",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 25,
           "goalsAgainst": 27,
+          "points": 3,
           "goalDifference": -2
         },
         {
           "name": "SIS NUOTO VERONA",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 29,
           "goalsAgainst": 42,
+          "points": 3,
           "goalDifference": -13
         }
       ],
@@ -5116,39 +5116,39 @@
       "group": "Girone 7",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=604",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T12:06:40Z",
+      "checkedAt": "2026-12-29T13:51:26.574Z",
       "standings": [
         {
           "name": "PN TRIESTE",
-          "points": 6,
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "goalsFor": 56,
           "goalsAgainst": 7,
+          "points": 6,
           "goalDifference": 49
         },
         {
           "name": "CSS VR",
-          "points": 3,
           "played": 2,
           "won": 1,
           "drawn": 0,
           "lost": 1,
           "goalsFor": 8,
           "goalsAgainst": 30,
+          "points": 3,
           "goalDifference": -22
         },
         {
           "name": "ONDA BLU SCSD",
-          "points": 0,
           "played": 2,
           "won": 0,
           "drawn": 0,
           "lost": 2,
           "goalsFor": 8,
           "goalsAgainst": 35,
+          "points": 0,
           "goalDifference": -27
         }
       ],
@@ -5193,67 +5193,67 @@
   "attempts": {
     "ven-605": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-606": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-607": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-608": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-609": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-610": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-611": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-614": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-612": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-613": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-615": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-600": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-601": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-602": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-603": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     },
     "ven-604": {
       "ok": true,
-      "checkedAt": "2026-12-28T12:06:40Z"
+      "checkedAt": "2026-12-29T13:51:26.574Z"
     }
   }
 }
