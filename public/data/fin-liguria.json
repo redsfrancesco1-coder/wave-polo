@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-29T14:12:04.675Z",
+  "checkedAt": "2026-12-29T14:17:12.360Z",
   "catalog": [
     {
       "id": "lig-juniores-18",
@@ -16,6 +16,39 @@
       "sharedRegions": [
         "Piemonte"
       ]
+    },
+    {
+      "id": "lig-gug-23-unico",
+      "region": "Liguria",
+      "category": "c-m",
+      "title": "C Maschile - Gir 1",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/c-maschile-g-1?view=campionato&id=23",
+      "informational": true,
+      "partialStandings": false
+    },
+    {
+      "id": "lig-gug-20-unico",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Maschile B",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/jun-b-reg?view=campionato&id=20",
+      "informational": true,
+      "partialStandings": false
+    },
+    {
+      "id": "lig-gug-14-unico",
+      "region": "Liguria",
+      "category": "u18-f",
+      "title": "Juniores Femminile",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/jun-femm?view=campionato&id=14",
+      "informational": true,
+      "partialStandings": false
     },
     {
       "id": "lig-gug-11-girone-bro",
@@ -60,6 +93,39 @@
       "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+OOO",
       "informational": true,
       "partialStandings": true
+    },
+    {
+      "id": "lig-gug-21-unico",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 3aF Gir Oro",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/all-maschile-3-oro?view=campionato&id=21",
+      "informational": true,
+      "partialStandings": false
+    },
+    {
+      "id": "lig-gug-17-unico",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 3aF Gir Argento",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/all-maschile-3-arg?view=campionato&id=17",
+      "informational": true,
+      "partialStandings": false
+    },
+    {
+      "id": "lig-gug-27-unico",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Femminile Estivo",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/all-fem-est?view=campionato&id=27",
+      "informational": true,
+      "partialStandings": false
     },
     {
       "id": "lig-gug-19-girone-bro",
@@ -302,6 +368,17 @@
       "sourceUrl": "https://www.gugliguria.it/jun-maschile-spar?view=campionato&id=9",
       "informational": true,
       "partialStandings": true
+    },
+    {
+      "id": "lig-gug-8-unico",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Invernale",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/allieve-femminili-inv?view=campionato&id=8",
+      "informational": true,
+      "partialStandings": false
     },
     {
       "id": "lig-gug-6-girone-1",
@@ -1195,7 +1272,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Sori B",
@@ -1751,7 +1828,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sc Quinto A",
@@ -1878,7 +1955,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Sori A",
@@ -2005,7 +2082,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Savona",
@@ -2132,7 +2209,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Sori B",
@@ -2743,7 +2820,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Pro Recco Waterpolo",
@@ -2870,7 +2947,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sc Quinto A",
@@ -2997,7 +3074,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Camogli A",
@@ -3124,7 +3201,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Sori A",
@@ -3251,7 +3328,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sori Pool Beach",
@@ -3433,7 +3510,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Sori A",
@@ -3538,7 +3615,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sc Quinto A",
@@ -3665,7 +3742,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rapallo Nuoto",
@@ -3792,7 +3869,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sori Pool Beach",
@@ -3919,7 +3996,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "An Brescia",
@@ -4046,7 +4123,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rapallo Pn",
@@ -4173,7 +4250,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sc Quinto",
@@ -4256,7 +4333,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Sori",
@@ -4339,7 +4416,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Pro Recco Waterpolo",
@@ -4422,7 +4499,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Arenzano",
@@ -4505,7 +4582,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Sori A",
@@ -4588,7 +4665,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sc Quinto A",
@@ -4715,7 +4792,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sportiva Sturla",
@@ -4842,7 +4919,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Arenzano",
@@ -4925,7 +5002,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Us. L. Locatelli",
@@ -5008,7 +5085,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [],
       "fixtures": [
         {
@@ -5046,7 +5123,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sc Quinto",
@@ -5129,7 +5206,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Camogli",
@@ -5212,7 +5289,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Chiavari Nuoto",
@@ -5295,7 +5372,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Sori",
@@ -5378,7 +5455,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Pro Recco Waterpolo",
@@ -5461,7 +5538,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Lavagna 90",
@@ -5588,7 +5665,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Pro Recco Waterpolo",
@@ -5671,7 +5748,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Bogliasco 1951 F",
@@ -5754,7 +5831,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sori Pool Beach F",
@@ -5837,7 +5914,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Sori A",
@@ -5920,7 +5997,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Lavagna 90",
@@ -6003,7 +6080,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Sc Quinto B",
@@ -6086,7 +6163,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Rn Arenzano",
@@ -6169,7 +6246,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
       "standings": [
         {
           "name": "Doria N. Loano",
@@ -6240,6 +6317,3436 @@
           "status": "Risultato pubblicato GUG"
         }
       ]
+    },
+    "lig-gug-23-unico": {
+      "id": "lig-gug-23-unico",
+      "region": "Liguria",
+      "category": "c-m",
+      "title": "C Maschile - Gir 1",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/c-maschile-g-1?view=campionato&id=23",
+      "informational": true,
+      "partialStandings": false,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
+      "standings": [
+        {
+          "name": "WP Novara",
+          "points": 3,
+          "played": 1,
+          "goalsFor": 18,
+          "goalsAgainst": 10,
+          "goalDifference": 8,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "CN Sestri",
+          "points": 3,
+          "played": 1,
+          "goalsFor": 14,
+          "goalsAgainst": 7,
+          "goalDifference": 7,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "SG Andrea Doria",
+          "points": 3,
+          "played": 1,
+          "goalsFor": 13,
+          "goalsAgainst": 6,
+          "goalDifference": 7,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Aquatica Sport",
+          "points": 3,
+          "played": 1,
+          "goalsFor": 12,
+          "goalsAgainst": 11,
+          "goalDifference": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "I Magnifici",
+          "points": 0,
+          "played": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "San Giuseppe",
+          "points": 0,
+          "played": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Bocconi Sport Team",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 11,
+          "goalsAgainst": 12,
+          "goalDifference": -1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "WP Buccinasco",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 7,
+          "goalsAgainst": 14,
+          "goalDifference": -7,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "Varese Olona N.",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 6,
+          "goalsAgainst": 13,
+          "goalDifference": -7,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "Busto PN",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 10,
+          "goalsAgainst": 18,
+          "goalDifference": -8,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "Varese Olona N.",
+          "date": "19 dicembre 2026",
+          "time": "15:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 13,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "CN Sestri",
+          "away": "WP Buccinasco",
+          "date": "19 dicembre 2026",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 14,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "Aquatica Sport",
+          "away": "Bocconi Sport Team",
+          "date": "19 dicembre 2026",
+          "time": "16:00",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": 12,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "Busto PN",
+          "away": "WP Novara",
+          "date": "19 dicembre 2026",
+          "time": "18:30",
+          "venue": "Comunale, Dalmine (BG)",
+          "homeScore": 10,
+          "awayScore": 18,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "I Magnifici",
+          "away": "San Giuseppe",
+          "date": "19 gennaio 2027",
+          "time": "21:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "CN Sestri",
+          "away": "Bocconi Sport Team",
+          "date": "9 gennaio 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "Busto PN",
+          "date": "9 gennaio 2027",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "WP Novara",
+          "away": "Aquatica Sport",
+          "date": "9 gennaio 2027",
+          "time": "18:00",
+          "venue": "CS Terdoppio, Novara",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "San Giuseppe",
+          "away": "WP Buccinasco",
+          "date": "9 gennaio 2027",
+          "time": "18:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "Varese Olona N.",
+          "away": "I Magnifici",
+          "date": "9 gennaio 2027",
+          "time": "20:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "San Giuseppe",
+          "away": "Bocconi Sport Team",
+          "date": "16 gennaio 2027",
+          "time": "14:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "CN Sestri",
+          "away": "WP Novara",
+          "date": "16 gennaio 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "Busto PN",
+          "away": "Aquatica Sport",
+          "date": "16 gennaio 2027",
+          "time": "18:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "I Magnifici",
+          "away": "SG Andrea Doria",
+          "date": "16 gennaio 2027",
+          "time": "19:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "WP Buccinasco",
+          "away": "Varese Olona N.",
+          "date": "16 gennaio 2027",
+          "time": "21:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "WP Novara",
+          "away": "San Giuseppe",
+          "date": "23 gennaio 2027",
+          "time": "",
+          "venue": "CS Terdoppio, Novara",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "WP Buccinasco",
+          "date": "23 gennaio 2027",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "Aquatica Sport",
+          "away": "CN Sestri",
+          "date": "23 gennaio 2027",
+          "time": "16:00",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "Varese Olona N.",
+          "away": "Bocconi Sport Team",
+          "date": "23 gennaio 2027",
+          "time": "18:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "I Magnifici",
+          "away": "Busto PN",
+          "date": "23 gennaio 2027",
+          "time": "19:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "WP Novara",
+          "away": "Varese Olona N.",
+          "date": "30 gennaio 2027",
+          "time": "",
+          "venue": "CS Terdoppio, Novara",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Aquatica Sport",
+          "away": "San Giuseppe",
+          "date": "30 gennaio 2027",
+          "time": "18:15",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Busto PN",
+          "away": "CN Sestri",
+          "date": "30 gennaio 2027",
+          "time": "18:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "WP Buccinasco",
+          "away": "I Magnifici",
+          "date": "30 gennaio 2027",
+          "time": "19:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Bocconi Sport Team",
+          "away": "SG Andrea Doria",
+          "date": "30 gennaio 2027",
+          "time": "20:45",
+          "venue": "Aquamore Bocconi SC, Milano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "I Magnifici",
+          "away": "Bocconi Sport Team",
+          "date": "6 febbraio 2027",
+          "time": "",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "CN Sestri",
+          "away": "San Giuseppe",
+          "date": "6 febbraio 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "WP Novara",
+          "away": "SG Andrea Doria",
+          "date": "6 febbraio 2027",
+          "time": "18:00",
+          "venue": "CS Terdoppio, Novara",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "Aquatica Sport",
+          "away": "Varese Olona N.",
+          "date": "6 febbraio 2027",
+          "time": "18:15",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "WP Buccinasco",
+          "away": "Busto PN",
+          "date": "6 febbraio 2027",
+          "time": "21:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "WP Novara",
+          "away": "I Magnifici",
+          "date": "13 febbraio 2027",
+          "time": "",
+          "venue": "CS Terdoppio, Novara",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "Busto PN",
+          "away": "San Giuseppe",
+          "date": "13 febbraio 2027",
+          "time": "",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "CN Sestri",
+          "away": "Varese Olona N.",
+          "date": "13 febbraio 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "Aquatica Sport",
+          "away": "SG Andrea Doria",
+          "date": "13 febbraio 2027",
+          "time": "16:00",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "Bocconi Sport Team",
+          "away": "WP Buccinasco",
+          "date": "13 febbraio 2027",
+          "time": "20:45",
+          "venue": "Aquamore Bocconi SC, Milano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "CN Sestri",
+          "away": "SG Andrea Doria",
+          "date": "20 febbraio 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "Aquatica Sport",
+          "away": "I Magnifici",
+          "date": "20 febbraio 2027",
+          "time": "16:00",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "WP Novara",
+          "away": "WP Buccinasco",
+          "date": "20 febbraio 2027",
+          "time": "18:00",
+          "venue": "CS Terdoppio, Novara",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "Varese Olona N.",
+          "away": "San Giuseppe",
+          "date": "20 febbraio 2027",
+          "time": "19:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "Bocconi Sport Team",
+          "away": "Busto PN",
+          "date": "20 febbraio 2027",
+          "time": "20:45",
+          "venue": "Aquamore Bocconi SC, Milano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "WP Novara",
+          "away": "Bocconi Sport Team",
+          "date": "27 febbraio 2027",
+          "time": "",
+          "venue": "CS Terdoppio, Novara",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "Busto PN",
+          "away": "Varese Olona N.",
+          "date": "27 febbraio 2027",
+          "time": "",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "I Magnifici",
+          "away": "CN Sestri",
+          "date": "",
+          "time": "",
+          "venue": "",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "San Giuseppe",
+          "date": "27 febbraio 2027",
+          "time": "17:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "WP Buccinasco",
+          "away": "Aquatica Sport",
+          "date": "27 febbraio 2027",
+          "time": "19:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "WP Novara",
+          "away": "Busto PN",
+          "date": "6 marzo 2027",
+          "time": "",
+          "venue": "CS Terdoppio, Novara",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "San Giuseppe",
+          "away": "I Magnifici",
+          "date": "6 marzo 2027",
+          "time": "18:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "Varese Olona N.",
+          "away": "SG Andrea Doria",
+          "date": "6 marzo 2027",
+          "time": "19:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "Bocconi Sport Team",
+          "away": "Aquatica Sport",
+          "date": "6 marzo 2027",
+          "time": "20:45",
+          "venue": "Aquamore Bocconi SC, Milano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "WP Buccinasco",
+          "away": "CN Sestri",
+          "date": "6 marzo 2027",
+          "time": "21:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "I Magnifici",
+          "away": "Varese Olona N.",
+          "date": "13 marzo 2027",
+          "time": "",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "Busto PN",
+          "away": "SG Andrea Doria",
+          "date": "13 marzo 2027",
+          "time": "",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "Aquatica Sport",
+          "away": "WP Novara",
+          "date": "13 marzo 2027",
+          "time": "16:00",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "WP Buccinasco",
+          "away": "San Giuseppe",
+          "date": "13 marzo 2027",
+          "time": "18:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "Bocconi Sport Team",
+          "away": "CN Sestri",
+          "date": "13 marzo 2027",
+          "time": "20:45",
+          "venue": "Aquamore Bocconi SC, Milano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12a Giornata",
+          "home": "WP Novara",
+          "away": "CN Sestri",
+          "date": "20 marzo 2027",
+          "time": "",
+          "venue": "CS Terdoppio, Novara",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "I Magnifici",
+          "date": "20 marzo 2027",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12a Giornata",
+          "home": "Aquatica Sport",
+          "away": "Busto PN",
+          "date": "20 marzo 2027",
+          "time": "18:15",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12a Giornata",
+          "home": "Bocconi Sport Team",
+          "away": "San Giuseppe",
+          "date": "20 marzo 2027",
+          "time": "20:45",
+          "venue": "Aquamore Bocconi SC, Milano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12a Giornata",
+          "home": "Varese Olona N.",
+          "away": "WP Buccinasco",
+          "date": "20 marzo 2027",
+          "time": "20:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13a Giornata",
+          "home": "Busto PN",
+          "away": "I Magnifici",
+          "date": "3 aprile 2027",
+          "time": "",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13a Giornata",
+          "home": "CN Sestri",
+          "away": "Aquatica Sport",
+          "date": "3 aprile 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13a Giornata",
+          "home": "San Giuseppe",
+          "away": "WP Novara",
+          "date": "3 aprile 2027",
+          "time": "16:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13a Giornata",
+          "home": "Bocconi Sport Team",
+          "away": "Varese Olona N.",
+          "date": "3 aprile 2027",
+          "time": "20:45",
+          "venue": "Aquamore Bocconi SC, Milano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13a Giornata",
+          "home": "WP Buccinasco",
+          "away": "SG Andrea Doria",
+          "date": "3 aprile 2027",
+          "time": "21:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14a Giornata",
+          "home": "San Giuseppe",
+          "away": "Aquatica Sport",
+          "date": "10 aprile 2027",
+          "time": "13:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14a Giornata",
+          "home": "CN Sestri",
+          "away": "Busto PN",
+          "date": "10 aprile 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "Bocconi Sport Team",
+          "date": "10 aprile 2027",
+          "time": "17:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14a Giornata",
+          "home": "Varese Olona N.",
+          "away": "WP Novara",
+          "date": "10 aprile 2027",
+          "time": "19:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14a Giornata",
+          "home": "I Magnifici",
+          "away": "WP Buccinasco",
+          "date": "10 aprile 2027",
+          "time": "20:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "15a Giornata",
+          "home": "Busto PN",
+          "away": "WP Buccinasco",
+          "date": "17 aprile 2027",
+          "time": "",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "15a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "WP Novara",
+          "date": "17 aprile 2027",
+          "time": "18:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "15a Giornata",
+          "home": "San Giuseppe",
+          "away": "CN Sestri",
+          "date": "17 aprile 2027",
+          "time": "19:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "15a Giornata",
+          "home": "Bocconi Sport Team",
+          "away": "I Magnifici",
+          "date": "17 aprile 2027",
+          "time": "20:45",
+          "venue": "Aquamore Bocconi SC, Milano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "15a Giornata",
+          "home": "Varese Olona N.",
+          "away": "Aquatica Sport",
+          "date": "17 aprile 2027",
+          "time": "21:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "16a Giornata",
+          "home": "San Giuseppe",
+          "away": "Busto PN",
+          "date": "24 aprile 2027",
+          "time": "12:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "16a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "Aquatica Sport",
+          "date": "24 aprile 2027",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "16a Giornata",
+          "home": "Varese Olona N.",
+          "away": "CN Sestri",
+          "date": "24 aprile 2027",
+          "time": "18:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "16a Giornata",
+          "home": "WP Buccinasco",
+          "away": "Bocconi Sport Team",
+          "date": "24 aprile 2027",
+          "time": "19:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "16a Giornata",
+          "home": "I Magnifici",
+          "away": "WP Novara",
+          "date": "24 aprile 2027",
+          "time": "21:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "17a Giornata",
+          "home": "I Magnifici",
+          "away": "Aquatica Sport",
+          "date": "8 maggio 2027",
+          "time": "",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "17a Giornata",
+          "home": "Busto PN",
+          "away": "Bocconi Sport Team",
+          "date": "8 maggio 2027",
+          "time": "",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "17a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "CN Sestri",
+          "date": "8 maggio 2027",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "17a Giornata",
+          "home": "San Giuseppe",
+          "away": "Varese Olona N.",
+          "date": "8 maggio 2027",
+          "time": "13:30",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "17a Giornata",
+          "home": "WP Buccinasco",
+          "away": "WP Novara",
+          "date": "8 maggio 2027",
+          "time": "18:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "18a Giornata",
+          "home": "CN Sestri",
+          "away": "I Magnifici",
+          "date": "15 maggio 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "18a Giornata",
+          "home": "Aquatica Sport",
+          "away": "WP Buccinasco",
+          "date": "15 maggio 2027",
+          "time": "16:00",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "18a Giornata",
+          "home": "San Giuseppe",
+          "away": "SG Andrea Doria",
+          "date": "15 maggio 2027",
+          "time": "19:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "18a Giornata",
+          "home": "Bocconi Sport Team",
+          "away": "WP Novara",
+          "date": "15 maggio 2027",
+          "time": "20:45",
+          "venue": "Aquamore Bocconi SC, Milano",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "18a Giornata",
+          "home": "Varese Olona N.",
+          "away": "Busto PN",
+          "date": "15 maggio 2027",
+          "time": "20:00",
+          "venue": "Jolly Sport, Arese (MI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-20-unico": {
+      "id": "lig-gug-20-unico",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Maschile B",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/jun-b-reg?view=campionato&id=20",
+      "informational": true,
+      "partialStandings": false,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
+      "standings": [
+        {
+          "name": "Chiavari Nuoto",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 49,
+          "goalsAgainst": 33,
+          "goalDifference": 16,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "GS Aragno",
+          "points": 7,
+          "played": 3,
+          "goalsFor": 35,
+          "goalsAgainst": 27,
+          "goalDifference": 8,
+          "won": 2,
+          "drawn": 1,
+          "lost": 0
+        },
+        {
+          "name": "SG Andrea Doria",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 39,
+          "goalsAgainst": 20,
+          "goalDifference": 19,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Rapallo Nuoto",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 39,
+          "goalsAgainst": 35,
+          "goalDifference": 4,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "RN Camogli",
+          "points": 4,
+          "played": 3,
+          "goalsFor": 37,
+          "goalsAgainst": 33,
+          "goalDifference": 4,
+          "won": 1,
+          "drawn": 1,
+          "lost": 1
+        },
+        {
+          "name": "San Giorgio WP",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 53,
+          "goalsAgainst": 32,
+          "goalDifference": 21,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2
+        },
+        {
+          "name": "US. L. Locatelli",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 34,
+          "goalsAgainst": 38,
+          "goalDifference": -4,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2
+        },
+        {
+          "name": "Venere Azzurra",
+          "points": 1,
+          "played": 2,
+          "goalsFor": 31,
+          "goalsAgainst": 35,
+          "goalDifference": -4,
+          "won": 0,
+          "drawn": 1,
+          "lost": 1
+        },
+        {
+          "name": "RN Imperia",
+          "points": 1,
+          "played": 3,
+          "goalsFor": 42,
+          "goalsAgainst": 58,
+          "goalDifference": -16,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2
+        },
+        {
+          "name": "Doria N. Loano",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 13,
+          "goalsAgainst": 54,
+          "goalDifference": -41,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1a Giornata",
+          "home": "Venere Azzurra",
+          "away": "RN Imperia",
+          "date": "29 novembre 2026",
+          "time": "13:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 21,
+          "awayScore": 21,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "RN Camogli",
+          "date": "29 novembre 2026",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 15,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "Rapallo Nuoto",
+          "away": "GS Aragno",
+          "date": "29 novembre 2026",
+          "time": "18:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 8,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "San Giorgio WP",
+          "away": "Doria N. Loano",
+          "date": "29 novembre 2026",
+          "time": "18:30",
+          "venue": "Crocera Stadium, Genova",
+          "homeScore": 26,
+          "awayScore": 2,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "SG Andrea Doria",
+          "date": "29 novembre 2026",
+          "time": "19:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": 12,
+          "awayScore": 18,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "RN Imperia",
+          "away": "Rapallo Nuoto",
+          "date": "6 dicembre 2026",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": 11,
+          "awayScore": 17,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "GS Aragno",
+          "away": "RN Camogli",
+          "date": "6 dicembre 2026",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 8,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "San Giorgio WP",
+          "date": "6 dicembre 2026",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 17,
+          "awayScore": 16,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "Doria N. Loano",
+          "away": "US. L. Locatelli",
+          "date": "6 dicembre 2026",
+          "time": "17:45",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 3,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "Lerici Sport",
+          "date": "6 dicembre 2026",
+          "time": "17:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 21,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "RN Camogli",
+          "away": "RN Imperia",
+          "date": "20 dicembre 2026",
+          "time": "09:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 20,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "Chiavari Nuoto",
+          "date": "20 dicembre 2026",
+          "time": "15:15",
+          "venue": "Sciorba, Genova",
+          "homeScore": 8,
+          "awayScore": 17,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "Lerici Sport",
+          "away": "Doria N. Loano",
+          "date": "20 dicembre 2026",
+          "time": "17:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": 14,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "San Giorgio WP",
+          "away": "GS Aragno",
+          "date": "20 dicembre 2026",
+          "time": "18:30",
+          "venue": "Crocera Stadium, Genova",
+          "homeScore": 11,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "Rapallo Nuoto",
+          "away": "Venere Azzurra",
+          "date": "20 dicembre 2026",
+          "time": "18:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 14,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "GS Aragno",
+          "away": "US. L. Locatelli",
+          "date": "9 gennaio 2027",
+          "time": "18:15",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "RN Imperia",
+          "away": "San Giorgio WP",
+          "date": "10 gennaio 2027",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "Lerici Sport",
+          "date": "10 gennaio 2027",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "Doria N. Loano",
+          "away": "SG Andrea Doria",
+          "date": "10 gennaio 2027",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "Venere Azzurra",
+          "away": "RN Camogli",
+          "date": "10 gennaio 2027",
+          "time": "17:15",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "RN Imperia",
+          "date": "17 gennaio 2027",
+          "time": "11:11",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "Chiavari Nuoto",
+          "date": "17 gennaio 2027",
+          "time": "12:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Rapallo Nuoto",
+          "away": "RN Camogli",
+          "date": "17 gennaio 2027",
+          "time": "17:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Lerici Sport",
+          "away": "GS Aragno",
+          "date": "17 gennaio 2027",
+          "time": "17:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "San Giorgio WP",
+          "away": "Venere Azzurra",
+          "date": "17 gennaio 2027",
+          "time": "18:30",
+          "venue": "Crocera Stadium, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "RN Imperia",
+          "away": "Lerici Sport",
+          "date": "24 gennaio 2027",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "Venere Azzurra",
+          "away": "US. L. Locatelli",
+          "date": "24 gennaio 2027",
+          "time": "11:30",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "GS Aragno",
+          "away": "SG Andrea Doria",
+          "date": "24 gennaio 2027",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "Doria N. Loano",
+          "date": "24 gennaio 2027",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "Rapallo Nuoto",
+          "away": "San Giorgio WP",
+          "date": "24 gennaio 2027",
+          "time": "17:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "RN Imperia",
+          "date": "7 febbraio 2027",
+          "time": "12:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "Doria N. Loano",
+          "away": "GS Aragno",
+          "date": "7 febbraio 2027",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "Lerici Sport",
+          "away": "Venere Azzurra",
+          "date": "7 febbraio 2027",
+          "time": "17:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "San Giorgio WP",
+          "away": "RN Camogli",
+          "date": "7 febbraio 2027",
+          "time": "18:30",
+          "venue": "Crocera Stadium, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "Rapallo Nuoto",
+          "date": "8 febbraio 2027",
+          "time": "21:21",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "RN Imperia",
+          "away": "Doria N. Loano",
+          "date": "21 febbraio 2027",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "RN Camogli",
+          "away": "US. L. Locatelli",
+          "date": "21 febbraio 2027",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "Venere Azzurra",
+          "away": "SG Andrea Doria",
+          "date": "21 febbraio 2027",
+          "time": "11:30",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "GS Aragno",
+          "away": "Chiavari Nuoto",
+          "date": "21 febbraio 2027",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "Rapallo Nuoto",
+          "away": "Lerici Sport",
+          "date": "21 febbraio 2027",
+          "time": "17:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "San Giorgio WP",
+          "date": "7 marzo 2027",
+          "time": "11:11",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "Venere Azzurra",
+          "away": "Doria N. Loano",
+          "date": "7 marzo 2027",
+          "time": "11:30",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "Rapallo Nuoto",
+          "date": "7 marzo 2027",
+          "time": "12:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "RN Imperia",
+          "date": "7 marzo 2027",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "Lerici Sport",
+          "away": "RN Camogli",
+          "date": "7 marzo 2027",
+          "time": "17:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "RN Camogli",
+          "away": "SG Andrea Doria",
+          "date": "21 marzo 2027",
+          "time": "09:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "RN Imperia",
+          "away": "GS Aragno",
+          "date": "21 marzo 2027",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "Venere Azzurra",
+          "away": "Chiavari Nuoto",
+          "date": "21 marzo 2027",
+          "time": "11:30",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "Rapallo Nuoto",
+          "away": "Doria N. Loano",
+          "date": "21 marzo 2027",
+          "time": "17:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "San Giorgio WP",
+          "away": "Lerici Sport",
+          "date": "21 marzo 2027",
+          "time": "18:30",
+          "venue": "Crocera Stadium, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "GS Aragno",
+          "away": "Venere Azzurra",
+          "date": "4 aprile 2027",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "Rapallo Nuoto",
+          "date": "4 aprile 2027",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "Doria N. Loano",
+          "away": "RN Camogli",
+          "date": "4 aprile 2027",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "Lerici Sport",
+          "away": "US. L. Locatelli",
+          "date": "4 aprile 2027",
+          "time": "17:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "San Giorgio WP",
+          "date": "4 aprile 2027",
+          "time": "20:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-14-unico": {
+      "id": "lig-gug-14-unico",
+      "region": "Liguria",
+      "category": "u18-f",
+      "title": "Juniores Femminile",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/jun-femm?view=campionato&id=14",
+      "informational": true,
+      "partialStandings": false,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
+      "standings": [
+        {
+          "name": "Bogliasco 1951",
+          "points": 7,
+          "played": 3,
+          "goalsFor": 55,
+          "goalsAgainst": 33,
+          "goalDifference": 22,
+          "won": 2,
+          "drawn": 1,
+          "lost": 0
+        },
+        {
+          "name": "Rapallo PN",
+          "points": 7,
+          "played": 3,
+          "goalsFor": 53,
+          "goalsAgainst": 42,
+          "goalDifference": 11,
+          "won": 2,
+          "drawn": 1,
+          "lost": 0
+        },
+        {
+          "name": "RN Camogli",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 21,
+          "goalsAgainst": 26,
+          "goalDifference": -5,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "US. L. Locatelli",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 33,
+          "goalsAgainst": 51,
+          "goalDifference": -18,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2
+        },
+        {
+          "name": "Sori Pool Beach",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 10,
+          "goalsAgainst": 14,
+          "goalDifference": -4,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "Aquatica Torino",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 17,
+          "goalsAgainst": 23,
+          "goalDifference": -6,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1a Giornata",
+          "home": "Bogliasco 1951",
+          "away": "US. L. Locatelli",
+          "date": "28 novembre 2026",
+          "time": "15:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 24,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "Rapallo PN",
+          "away": "RN Camogli",
+          "date": "12 dicembre 2026",
+          "time": "15:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 16,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "RN Camogli",
+          "away": "Aquatica Torino",
+          "date": "29 novembre 2026",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 13,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "Rapallo PN",
+          "date": "2 dicembre 2026",
+          "time": "21:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": 17,
+          "awayScore": 20,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "Aquatica Torino",
+          "away": "US. L. Locatelli",
+          "date": "22 novembre 2026",
+          "time": "10:30",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": 7,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "Bogliasco 1951",
+          "away": "Sori Pool Beach",
+          "date": "9 dicembre 2026",
+          "time": "21:45",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 14,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "Rapallo PN",
+          "date": "20 gennaio 2027",
+          "time": "14:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "RN Camogli",
+          "date": "20 gennaio 2027",
+          "time": "21:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Rapallo PN",
+          "away": "Bogliasco 1951",
+          "date": "13 dicembre 2026",
+          "time": "16:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 17,
+          "awayScore": 17,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Aquatica Torino",
+          "away": "Sori Pool Beach",
+          "date": "31 gennaio 2027",
+          "time": "11:00",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "Aquatica Torino",
+          "away": "Bogliasco 1951",
+          "date": "14 febbraio 2027",
+          "time": "10:30",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "RN Camogli",
+          "date": "20 febbraio 2027",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "Rapallo PN",
+          "away": "Aquatica Torino",
+          "date": "30 gennaio 2027",
+          "time": "15:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "Sori Pool Beach",
+          "date": "1 marzo 2027",
+          "time": "21:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "RN Camogli",
+          "away": "Bogliasco 1951",
+          "date": "2 marzo 2027",
+          "time": "21:15",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "Bogliasco 1951",
+          "date": "8 marzo 2027",
+          "time": "",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "RN Camogli",
+          "away": "Rapallo PN",
+          "date": "8 marzo 2027",
+          "time": "",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "Aquatica Torino",
+          "away": "RN Camogli",
+          "date": "15 marzo 2027",
+          "time": "",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "Rapallo PN",
+          "away": "US. L. Locatelli",
+          "date": "15 marzo 2027",
+          "time": "",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "Bogliasco 1951",
+          "date": "30 marzo 2027",
+          "time": "",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "Aquatica Torino",
+          "date": "30 marzo 2027",
+          "time": "",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "Rapallo PN",
+          "away": "Sori Pool Beach",
+          "date": "12 aprile 2027",
+          "time": "",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "11a Giornata",
+          "home": "RN Camogli",
+          "away": "US. L. Locatelli",
+          "date": "12 aprile 2027",
+          "time": "",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12a Giornata",
+          "home": "Bogliasco 1951",
+          "away": "Rapallo PN",
+          "date": "19 aprile 2027",
+          "time": "",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "12a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "Aquatica Torino",
+          "date": "19 aprile 2027",
+          "time": "",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13a Giornata",
+          "home": "RN Camogli",
+          "away": "Sori Pool Beach",
+          "date": "3 maggio 2027",
+          "time": "",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "13a Giornata",
+          "home": "Aquatica Torino",
+          "away": "Bogliasco 1951",
+          "date": "3 maggio 2027",
+          "time": "",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14a Giornata",
+          "home": "Rapallo PN",
+          "away": "Aquatica Torino",
+          "date": "17 maggio 2027",
+          "time": "",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14a Giornata",
+          "home": "Bogliasco 1951",
+          "away": "RN Camogli",
+          "date": "17 maggio 2027",
+          "time": "",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "14a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "US. L. Locatelli",
+          "date": "17 maggio 2027",
+          "time": "",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-21-unico": {
+      "id": "lig-gug-21-unico",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 3aF Gir Oro",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/all-maschile-3-oro?view=campionato&id=21",
+      "informational": true,
+      "partialStandings": false,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
+      "standings": [
+        {
+          "name": "RN Sori A",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 68,
+          "goalsAgainst": 8,
+          "goalDifference": 60,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Pro Recco Waterpolo",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 33,
+          "goalsAgainst": 17,
+          "goalDifference": 16,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "SC Quinto A",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 29,
+          "goalsAgainst": 20,
+          "goalDifference": 9,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "RN Imperia",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 21,
+          "goalsAgainst": 51,
+          "goalDifference": -30,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "RN Savona",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 23,
+          "goalsAgainst": 38,
+          "goalDifference": -15,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2
+        },
+        {
+          "name": "Chiavari Nuoto",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 12,
+          "goalsAgainst": 52,
+          "goalDifference": -40,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1a Giornata",
+          "home": "RN Sori A",
+          "away": "Chiavari Nuoto",
+          "date": "8 dicembre 2026",
+          "time": "11:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 30,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "SC Quinto A",
+          "away": "Pro Recco Waterpolo",
+          "date": "8 dicembre 2026",
+          "time": "14:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 7,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "RN Savona",
+          "away": "RN Imperia",
+          "date": "8 dicembre 2026",
+          "time": "15:30",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 13,
+          "awayScore": 16,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "RN Imperia",
+          "away": "RN Sori A",
+          "date": "13 dicembre 2026",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": 5,
+          "awayScore": 38,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "SC Quinto A",
+          "date": "13 dicembre 2026",
+          "time": "18:00",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 9,
+          "awayScore": 22,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "RN Savona",
+          "away": "Pro Recco Waterpolo",
+          "date": "15 dicembre 2026",
+          "time": "19:15",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 10,
+          "awayScore": 22,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "Chiavari Nuoto",
+          "date": "9 gennaio 2027",
+          "time": "09:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "RN Sori A",
+          "away": "RN Savona",
+          "date": "9 gennaio 2027",
+          "time": "11:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "SC Quinto A",
+          "away": "RN Imperia",
+          "date": "9 gennaio 2027",
+          "time": "18:15",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "RN Imperia",
+          "away": "Chiavari Nuoto",
+          "date": "31 gennaio 2027",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "RN Sori A",
+          "date": "31 gennaio 2027",
+          "time": "11:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "RN Savona",
+          "away": "SC Quinto A",
+          "date": "31 gennaio 2027",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "SC Quinto A",
+          "away": "RN Sori A",
+          "date": "14 febbraio 2027",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "RN Imperia",
+          "date": "14 febbraio 2027",
+          "time": "14:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "RN Savona",
+          "date": "14 febbraio 2027",
+          "time": "19:00",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "RN Imperia",
+          "away": "RN Savona",
+          "date": "28 febbraio 2027",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "SC Quinto A",
+          "date": "28 febbraio 2027",
+          "time": "11:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "RN Sori A",
+          "date": "28 febbraio 2027",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "RN Sori A",
+          "away": "RN Imperia",
+          "date": "14 marzo 2027",
+          "time": "11:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "RN Savona",
+          "date": "14 marzo 2027",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "SC Quinto A",
+          "away": "Chiavari Nuoto",
+          "date": "14 marzo 2027",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "RN Imperia",
+          "away": "SC Quinto A",
+          "date": "16 maggio 2027",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "RN Savona",
+          "away": "RN Sori A",
+          "date": "16 maggio 2027",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "Pro Recco Waterpolo",
+          "date": "16 maggio 2027",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "SC Quinto A",
+          "away": "RN Savona",
+          "date": "25 aprile 2027",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "RN Sori A",
+          "away": "Pro Recco Waterpolo",
+          "date": "25 aprile 2027",
+          "time": "18:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "Chiavari Nuoto",
+          "away": "RN Imperia",
+          "date": "25 aprile 2027",
+          "time": "19:00",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "RN Imperia",
+          "away": "Pro Recco Waterpolo",
+          "date": "2 maggio 2027",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "RN Sori A",
+          "away": "SC Quinto A",
+          "date": "2 maggio 2027",
+          "time": "12:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "RN Savona",
+          "away": "Chiavari Nuoto",
+          "date": "2 maggio 2027",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-17-unico": {
+      "id": "lig-gug-17-unico",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 3aF Gir Argento",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/all-maschile-3-arg?view=campionato&id=17",
+      "informational": true,
+      "partialStandings": false,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
+      "standings": [
+        {
+          "name": "RN Camogli",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 32,
+          "goalsAgainst": 13,
+          "goalDifference": 19,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Lavagna 90",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 31,
+          "goalsAgainst": 24,
+          "goalDifference": 7,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "SC Quinto B",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 26,
+          "goalsAgainst": 25,
+          "goalDifference": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "RN Arenzano",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 29,
+          "goalsAgainst": 23,
+          "goalDifference": 6,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "SG Andrea Doria",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 19,
+          "goalsAgainst": 27,
+          "goalDifference": -8,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2
+        },
+        {
+          "name": "Bogliasco 1951",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 15,
+          "goalsAgainst": 40,
+          "goalDifference": -25,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1a Giornata",
+          "home": "SC Quinto B",
+          "away": "Lavagna 90",
+          "date": "8 dicembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 13,
+          "awayScore": 17,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "RN Camogli",
+          "date": "8 dicembre 2026",
+          "time": "17:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 8,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "Bogliasco 1951",
+          "away": "RN Arenzano",
+          "date": "9 dicembre 2026",
+          "time": "18:45",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 10,
+          "awayScore": 21,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "RN Camogli",
+          "away": "Bogliasco 1951",
+          "date": "13 dicembre 2026",
+          "time": "09:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 19,
+          "awayScore": 5,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "SC Quinto B",
+          "away": "RN Arenzano",
+          "date": "13 dicembre 2026",
+          "time": "13:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 13,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "Lavagna 90",
+          "away": "SG Andrea Doria",
+          "date": "13 dicembre 2026",
+          "time": "15:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 14,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "SC Quinto B",
+          "date": "9 gennaio 2027",
+          "time": "16:45",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "RN Arenzano",
+          "away": "RN Camogli",
+          "date": "13 gennaio 2027",
+          "time": "18:45",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "Bogliasco 1951",
+          "away": "Lavagna 90",
+          "date": "27 gennaio 2027",
+          "time": "15:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "RN Arenzano",
+          "away": "SG Andrea Doria",
+          "date": "31 gennaio 2027",
+          "time": "09:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "SC Quinto B",
+          "away": "Bogliasco 1951",
+          "date": "31 gennaio 2027",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "Lavagna 90",
+          "away": "RN Camogli",
+          "date": "31 gennaio 2027",
+          "time": "15:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "RN Camogli",
+          "away": "SC Quinto B",
+          "date": "14 febbraio 2027",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Bogliasco 1951",
+          "away": "SG Andrea Doria",
+          "date": "14 febbraio 2027",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Lavagna 90",
+          "away": "RN Arenzano",
+          "date": "14 febbraio 2027",
+          "time": "15:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "RN Arenzano",
+          "away": "Bogliasco 1951",
+          "date": "28 febbraio 2027",
+          "time": "09:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "RN Camogli",
+          "away": "SG Andrea Doria",
+          "date": "28 febbraio 2027",
+          "time": "09:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "6a Giornata",
+          "home": "Lavagna 90",
+          "away": "SC Quinto B",
+          "date": "28 febbraio 2027",
+          "time": "15:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "RN Arenzano",
+          "away": "Team Ospite",
+          "date": "14 marzo 2027",
+          "time": "09:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "Lavagna 90",
+          "date": "14 marzo 2027",
+          "time": "11:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "7a Giornata",
+          "home": "Bogliasco 1951",
+          "away": "RN Camogli",
+          "date": "14 marzo 2027",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "Lavagna 90",
+          "away": "Bogliasco 1951",
+          "date": "14 aprile 2027",
+          "time": "15:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "SC Quinto B",
+          "away": "SG Andrea Doria",
+          "date": "16 maggio 2027",
+          "time": "09:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "8a Giornata",
+          "home": "RN Camogli",
+          "away": "RN Arenzano",
+          "date": "16 maggio 2027",
+          "time": "11:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "Bogliasco 1951",
+          "away": "SC Quinto B",
+          "date": "24 aprile 2027",
+          "time": "15:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "RN Camogli",
+          "away": "Lavagna 90",
+          "date": "25 aprile 2027",
+          "time": "11:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "9a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "RN Arenzano",
+          "date": "25 aprile 2027",
+          "time": "12:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "RN Arenzano",
+          "away": "Lavagna 90",
+          "date": "2 maggio 2027",
+          "time": "09:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "SG Andrea Doria",
+          "away": "Bogliasco 1951",
+          "date": "2 maggio 2027",
+          "time": "09:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "10a Giornata",
+          "home": "SC Quinto B",
+          "away": "RN Camogli",
+          "date": "2 maggio 2027",
+          "time": "11:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-27-unico": {
+      "id": "lig-gug-27-unico",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Femminile Estivo",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/all-fem-est?view=campionato&id=27",
+      "informational": true,
+      "partialStandings": false,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
+      "standings": [
+        {
+          "name": "Aquatica Torino",
+          "points": 0,
+          "played": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Bogliasco 1951",
+          "points": 0,
+          "played": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Rapallo PN",
+          "points": 0,
+          "played": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "RN Camogli",
+          "points": 0,
+          "played": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Sori Pool Beach",
+          "points": 0,
+          "played": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Sori Pool Beach 2",
+          "points": 0,
+          "played": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "US. L. Locatelli",
+          "points": 0,
+          "played": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1a Giornata",
+          "home": "RN Camogli",
+          "away": "US. L. Locatelli",
+          "date": "16 gennaio 2027",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "Rapallo PN",
+          "away": "Sori Pool Beach 2",
+          "date": "17 gennaio 2027",
+          "time": "14:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "Aquatica Torino",
+          "away": "Sori Pool Beach",
+          "date": "31 gennaio 2027",
+          "time": "13:30",
+          "venue": "G. Ferraris, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "Sori Pool Beach 2",
+          "away": "Bogliasco 1951",
+          "date": "23 gennaio 2027",
+          "time": "11:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "RN Camogli",
+          "date": "25 gennaio 2027",
+          "time": "14:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "Rapallo PN",
+          "date": "25 gennaio 2027",
+          "time": "21:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-8-unico": {
+      "id": "lig-gug-8-unico",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Invernale",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/allieve-femminili-inv?view=campionato&id=8",
+      "informational": true,
+      "partialStandings": false,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:17:12.360Z",
+      "standings": [
+        {
+          "name": "Sori Pool Beach",
+          "points": 12,
+          "played": 4,
+          "goalsFor": 69,
+          "goalsAgainst": 34,
+          "goalDifference": 35,
+          "won": 4,
+          "drawn": 0,
+          "lost": 0
+        },
+        {
+          "name": "Bogliasco 1951",
+          "points": 9,
+          "played": 4,
+          "goalsFor": 63,
+          "goalsAgainst": 42,
+          "goalDifference": 21,
+          "won": 3,
+          "drawn": 0,
+          "lost": 1
+        },
+        {
+          "name": "Rapallo PN",
+          "points": 6,
+          "played": 4,
+          "goalsFor": 61,
+          "goalsAgainst": 46,
+          "goalDifference": 15,
+          "won": 2,
+          "drawn": 0,
+          "lost": 2
+        },
+        {
+          "name": "US. L. Locatelli",
+          "points": 3,
+          "played": 4,
+          "goalsFor": 39,
+          "goalsAgainst": 58,
+          "goalDifference": -19,
+          "won": 1,
+          "drawn": 0,
+          "lost": 3
+        },
+        {
+          "name": "RN Camogli",
+          "points": 0,
+          "played": 4,
+          "goalsFor": 25,
+          "goalsAgainst": 77,
+          "goalDifference": -52,
+          "won": 0,
+          "drawn": 0,
+          "lost": 4
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "Rapallo PN",
+          "date": "23 ottobre 2026",
+          "time": "14:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 17,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1a Giornata",
+          "home": "RN Camogli",
+          "away": "Bogliasco 1951",
+          "date": "24 ottobre 2026",
+          "time": "18:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 5,
+          "awayScore": 21,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "RN Camogli",
+          "date": "28 ottobre 2026",
+          "time": "21:15",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 18,
+          "awayScore": 4,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2a Giornata",
+          "home": "Rapallo PN",
+          "away": "US. L. Locatelli",
+          "date": "8 novembre 2026",
+          "time": "17:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 14,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "Bogliasco 1951",
+          "date": "4 novembre 2026",
+          "time": "14:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 16,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "RN Camogli",
+          "date": "4 novembre 2026",
+          "time": "21:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": 17,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "Rapallo PN",
+          "away": "RN Camogli",
+          "date": "1 novembre 2026",
+          "time": "13:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 21,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "4a Giornata",
+          "home": "US. L. Locatelli",
+          "away": "Bogliasco 1951",
+          "date": "11 novembre 2026",
+          "time": "21:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": 7,
+          "awayScore": 16,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Sori Pool Beach",
+          "away": "US. L. Locatelli",
+          "date": "15 novembre 2026",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 18,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "5a Giornata",
+          "home": "Rapallo PN",
+          "away": "Bogliasco 1951",
+          "date": "15 novembre 2026",
+          "time": "17:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 14,
+          "awayScore": 15,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
     }
   },
   "attempts": {
@@ -6247,204 +9754,197 @@
       "ok": true
     },
     "lig-gug-23-unico": {
-      "ok": false,
-      "checkedAt": "2026-12-29T14:12:04.675Z",
-      "error": "Colonne classifica"
+      "ok": true,
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-20-unico": {
-      "ok": false,
-      "checkedAt": "2026-12-29T14:12:04.675Z",
-      "error": "Colonne classifica"
+      "ok": true,
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-14-unico": {
-      "ok": false,
-      "checkedAt": "2026-12-29T14:12:04.675Z",
-      "error": "Colonne classifica"
+      "ok": true,
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-11-girone-bro": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-11-girone-o": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-11-girone-oo": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-11-girone-ooo": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-21-unico": {
-      "ok": false,
-      "checkedAt": "2026-12-29T14:12:04.675Z",
-      "error": "Colonne classifica"
+      "ok": true,
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-17-unico": {
-      "ok": false,
-      "checkedAt": "2026-12-29T14:12:04.675Z",
-      "error": "Colonne classifica"
+      "ok": true,
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-27-unico": {
-      "ok": false,
-      "checkedAt": "2026-12-29T14:12:04.675Z",
-      "error": "Colonne classifica"
+      "ok": true,
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-19-girone-bro": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-19-girone-o": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-19-girone-oo": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-19-girone-ooo": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-19-girone-oooo": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-22-girone-bro": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-22-girone-o": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-22-girone-oo": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-22-girone-ooo": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-25-unico": {
       "ok": false,
-      "checkedAt": "2026-12-29T14:12:04.675Z",
-      "error": "Colonne classifica"
+      "checkedAt": "2026-12-29T14:17:12.360Z",
+      "error": "Colonne classifica pos|squadra|pti|g|dr"
     },
     "lig-gug-24-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-24-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-24-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-10-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-10-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-10-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-10-girone-4": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-15-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-15-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-15-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-15-girone-4": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-15-girone-5": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-9-unico": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-8-unico": {
-      "ok": false,
-      "checkedAt": "2026-12-29T14:12:04.675Z",
-      "error": "Colonne classifica"
+      "ok": true,
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-6-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-6-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-6-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-6-girone-4": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-6-girone-5": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-6-girone-6": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-12-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-12-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-12-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-12-girone-4": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-12-girone-5": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-12-girone-6": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-12-girone-7": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     },
     "lig-gug-12-girone-8": {
       "ok": true,
-      "checkedAt": "2026-12-29T14:12:04.675Z"
+      "checkedAt": "2026-12-29T14:17:12.360Z"
     }
   }
 }
