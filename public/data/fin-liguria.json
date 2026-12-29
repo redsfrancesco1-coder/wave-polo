@@ -1,0 +1,6450 @@
+{
+  "schema": 1,
+  "season": "2026/27",
+  "checkedAt": "2026-12-29T14:12:04.675Z",
+  "catalog": [
+    {
+      "id": "lig-juniores-18",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Maschile A · girone 1 interregionale",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/jun-a-naz?id=18&view=campionato",
+      "informational": true,
+      "officialStandingsUrl": "https://www.federnuoto.it/home/federazione/giustizia/giustizia-2026/11930-giudice-sportivo-nazionale-provvedimenti-junior-maschile-notiziario-n-3-del-23-12-2026/file.html",
+      "sharedRegions": [
+        "Piemonte"
+      ]
+    },
+    {
+      "id": "lig-gug-11-girone-bro",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 2a fase",
+      "phase": "",
+      "group": "Girone BRO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+BRO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-11-girone-o",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 2a fase",
+      "phase": "",
+      "group": "Girone O",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+O",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-11-girone-oo",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 2a fase",
+      "phase": "",
+      "group": "Girone OO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+OO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-11-girone-ooo",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 2a fase",
+      "phase": "",
+      "group": "Girone OOO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+OOO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-19-girone-bro",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone BRO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+BRO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-19-girone-o",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone O",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+O",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-19-girone-oo",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone OO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+OO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-19-girone-ooo",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone OOO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+OOO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-19-girone-oooo",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone OOOO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+OOOO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-22-girone-bro",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 2a fase",
+      "phase": "",
+      "group": "Girone BRO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=22&fase_filtro=Girone+BRO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-22-girone-o",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 2a fase",
+      "phase": "",
+      "group": "Girone O",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=22&fase_filtro=Girone+O",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-22-girone-oo",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 2a fase",
+      "phase": "",
+      "group": "Girone OO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=22&fase_filtro=Girone+OO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-22-girone-ooo",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 2a fase",
+      "phase": "",
+      "group": "Girone OOO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=22&fase_filtro=Girone+OOO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-24-girone-1",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Invernale - Semifinali",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=24&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-24-girone-2",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Invernale - Semifinali",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=24&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-24-girone-3",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Invernale - Semifinali",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=24&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-10-girone-1",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Preliminary Round",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=10&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-10-girone-2",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Preliminary Round",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=10&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-10-girone-3",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Preliminary Round",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=10&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-10-girone-4",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Preliminary Round",
+      "phase": "",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=10&fase_filtro=Girone+4",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-15-girone-1",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-15-girone-2",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-15-girone-3",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-15-girone-4",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+4",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-15-girone-5",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 5",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+5",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-9-unico",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores A Spareggio",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/jun-maschile-spar?view=campionato&id=9",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-6-girone-1",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-6-girone-2",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-6-girone-3",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-6-girone-4",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+4",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-6-girone-5",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 5",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+5",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-6-girone-6",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 6",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+6",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-12-girone-1",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-12-girone-2",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-12-girone-3",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-12-girone-4",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+4",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-12-girone-5",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 5",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+5",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-12-girone-6",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 6",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+6",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-12-girone-7",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 7",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+7",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-12-girone-8",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 8",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+8",
+      "informational": true,
+      "partialStandings": true
+    }
+  ],
+  "groups": {
+    "lig-juniores-18": {
+      "id": "lig-juniores-18",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Maschile A · girone 1 interregionale",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/jun-a-naz?id=18&view=campionato",
+      "season": "2026/27",
+      "checkedAt": "2026-12-28T11:47:33.351Z",
+      "standings": [
+        {
+          "name": "RN Sori",
+          "points": 9,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 58,
+          "goalsAgainst": 39,
+          "goalDifference": 19
+        },
+        {
+          "name": "Pro Recco Waterpolo",
+          "points": 9,
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "goalsFor": 44,
+          "goalsAgainst": 25,
+          "goalDifference": 19
+        },
+        {
+          "name": "SC Quinto",
+          "points": 6,
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 45,
+          "goalsAgainst": 35,
+          "goalDifference": 10
+        },
+        {
+          "name": "RN Arenzano",
+          "points": 6,
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "goalsFor": 50,
+          "goalsAgainst": 31,
+          "goalDifference": 19
+        },
+        {
+          "name": "RN Savona",
+          "points": 4,
+          "played": 3,
+          "won": 1,
+          "drawn": 1,
+          "lost": 1,
+          "goalsFor": 45,
+          "goalsAgainst": 50,
+          "goalDifference": -5
+        },
+        {
+          "name": "Torino 81",
+          "points": 1,
+          "played": 3,
+          "won": 0,
+          "drawn": 1,
+          "lost": 2,
+          "goalsFor": 31,
+          "goalsAgainst": 48,
+          "goalDifference": -17
+        },
+        {
+          "name": "Lavagna 90",
+          "points": 0,
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 41,
+          "goalsAgainst": 57,
+          "goalDifference": -16
+        },
+        {
+          "name": "Bogliasco 1951",
+          "points": 0,
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "goalsFor": 30,
+          "goalsAgainst": 59,
+          "goalDifference": -29
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "1ª Giornata",
+          "home": "RN Sori",
+          "away": "RN Savona",
+          "date": "29 novembre 2026",
+          "time": "09:00",
+          "venue": "Comunale, Sori (GE) - Gardella N",
+          "homeScore": 20,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1ª Giornata",
+          "home": "SC Quinto",
+          "away": "Lavagna 90",
+          "date": "29 novembre 2026",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE) - De Pasquale",
+          "homeScore": 18,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1ª Giornata",
+          "home": "Torino 81",
+          "away": "Pro Recco Waterpolo",
+          "date": "29 novembre 2026",
+          "time": "14:00",
+          "venue": "Comunale, Leinì (TO)",
+          "homeScore": 7,
+          "awayScore": 17,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "1ª Giornata",
+          "home": "RN Arenzano",
+          "away": "Bogliasco 1951",
+          "date": "29 novembre 2026",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova - Rondoni A",
+          "homeScore": 23,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2ª Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "RN Arenzano",
+          "date": "6 dicembre 2026",
+          "time": "09:00",
+          "venue": "Comunale, Sori (GE) - Pinato S",
+          "homeScore": 15,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2ª Giornata",
+          "home": "RN Savona",
+          "away": "Torino 81",
+          "date": "6 dicembre 2026",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona - Rondoni A",
+          "homeScore": 16,
+          "awayScore": 16,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2ª Giornata",
+          "home": "Bogliasco 1951",
+          "away": "SC Quinto",
+          "date": "6 dicembre 2026",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova - Ferrari A",
+          "homeScore": 11,
+          "awayScore": 21,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "2ª Giornata",
+          "home": "Lavagna 90",
+          "away": "RN Sori",
+          "date": "6 dicembre 2026",
+          "time": "17:30",
+          "venue": "Comunale, Lavagna (GE) - Brasiliano F",
+          "homeScore": 15,
+          "awayScore": 23,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3ª Giornata",
+          "home": "RN Sori",
+          "away": "Bogliasco 1951",
+          "date": "20 dicembre 2026",
+          "time": "12:00",
+          "venue": "Comunale, Sori (GE) - Ferrari A",
+          "homeScore": 15,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3ª Giornata",
+          "home": "SC Quinto",
+          "away": "Pro Recco Waterpolo",
+          "date": "20 dicembre 2026",
+          "time": "13:30",
+          "venue": "Comunale, Sori (GE) - De Pasquale F",
+          "homeScore": 6,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3ª Giornata",
+          "home": "Lavagna 90",
+          "away": "RN Savona",
+          "date": "20 dicembre 2026",
+          "time": "14:00",
+          "venue": "Comunale, Lavagna (GE) - Vezil M",
+          "homeScore": 14,
+          "awayScore": 16,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "3ª Giornata",
+          "home": "RN Arenzano",
+          "away": "Torino 81",
+          "date": "20 dicembre 2026",
+          "time": "20:30",
+          "venue": "Comunale Voltri, Genova - Rondoni A",
+          "homeScore": 15,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "4ª Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "RN Sori",
+          "date": "10 gennaio 2027",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "4ª Giornata",
+          "home": "Torino 81",
+          "away": "SC Quinto",
+          "date": "10 gennaio 2027",
+          "time": "14:00",
+          "venue": "Comunale, Leinì (TO)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "4ª Giornata",
+          "home": "RN Savona",
+          "away": "RN Arenzano",
+          "date": "10 gennaio 2027",
+          "time": "19:15",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "4ª Giornata",
+          "home": "Bogliasco 1951",
+          "away": "Lavagna 90",
+          "date": "13 gennaio 2027",
+          "time": "15:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "5ª Giornata",
+          "home": "SC Quinto",
+          "away": "RN Arenzano",
+          "date": "17 gennaio 2027",
+          "time": "09:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "5ª Giornata",
+          "home": "RN Sori",
+          "away": "Torino 81",
+          "date": "17 gennaio 2027",
+          "time": "10:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "5ª Giornata",
+          "home": "Bogliasco 1951",
+          "away": "RN Savona",
+          "date": "17 gennaio 2027",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "5ª Giornata",
+          "home": "Lavagna 90",
+          "away": "Pro Recco Waterpolo",
+          "date": "17 gennaio 2027",
+          "time": "14:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "6ª Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "Bogliasco 1951",
+          "date": "24 gennaio 2027",
+          "time": "09:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "6ª Giornata",
+          "home": "SC Quinto",
+          "away": "RN Savona",
+          "date": "24 gennaio 2027",
+          "time": "10:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "6ª Giornata",
+          "home": "Lavagna 90",
+          "away": "Torino 81",
+          "date": "24 gennaio 2027",
+          "time": "14:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "6ª Giornata",
+          "home": "RN Arenzano",
+          "away": "RN Sori",
+          "date": "24 gennaio 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "7ª Giornata",
+          "home": "RN Sori",
+          "away": "SC Quinto",
+          "date": "Data da confermare",
+          "time": "",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Anno incoerente nella fonte GUG (7 febbraio 2026); data e orario da confermare"
+        },
+        {
+          "round": "7ª Giornata",
+          "home": "Bogliasco 1951",
+          "away": "Torino 81",
+          "date": "Data da confermare",
+          "time": "",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Anno incoerente nella fonte GUG (7 febbraio 2026); data e orario da confermare"
+        },
+        {
+          "round": "7ª Giornata",
+          "home": "Lavagna 90",
+          "away": "RN Arenzano",
+          "date": "Data da confermare",
+          "time": "",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Anno incoerente nella fonte GUG (7 febbraio 2026); data e orario da confermare"
+        },
+        {
+          "round": "7ª Giornata",
+          "home": "RN Savona",
+          "away": "Pro Recco Waterpolo",
+          "date": "Data da confermare",
+          "time": "",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Anno incoerente nella fonte GUG (7 febbraio 2026); data e orario da confermare"
+        },
+        {
+          "round": "8ª Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "Torino 81",
+          "date": "21 febbraio 2027",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "8ª Giornata",
+          "home": "RN Savona",
+          "away": "RN Sori",
+          "date": "21 febbraio 2027",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "8ª Giornata",
+          "home": "Lavagna 90",
+          "away": "SC Quinto",
+          "date": "21 febbraio 2027",
+          "time": "14:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "8ª Giornata",
+          "home": "Bogliasco 1951",
+          "away": "RN Arenzano",
+          "date": "21 febbraio 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "9ª Giornata",
+          "home": "SC Quinto",
+          "away": "Bogliasco 1951",
+          "date": "7 marzo 2027",
+          "time": "09:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "9ª Giornata",
+          "home": "RN Sori",
+          "away": "Lavagna 90",
+          "date": "7 marzo 2027",
+          "time": "10:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "9ª Giornata",
+          "home": "Torino 81",
+          "away": "RN Savona",
+          "date": "7 marzo 2027",
+          "time": "14:00",
+          "venue": "Comunale, Leinì (TO)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "9ª Giornata",
+          "home": "RN Arenzano",
+          "away": "Pro Recco Waterpolo",
+          "date": "7 marzo 2027",
+          "time": "14:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "10ª Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "SC Quinto",
+          "date": "21 marzo 2027",
+          "time": "12:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "10ª Giornata",
+          "home": "Torino 81",
+          "away": "RN Arenzano",
+          "date": "21 marzo 2027",
+          "time": "14:00",
+          "venue": "Monumentale, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "10ª Giornata",
+          "home": "Bogliasco 1951",
+          "away": "RN Sori",
+          "date": "21 marzo 2027",
+          "time": "20:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "10ª Giornata",
+          "home": "RN Savona",
+          "away": "Lavagna 90",
+          "date": "25 marzo 2027",
+          "time": "19:15",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "11ª Giornata",
+          "home": "Lavagna 90",
+          "away": "Bogliasco 1951",
+          "date": "4 aprile 2027",
+          "time": "14:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "11ª Giornata",
+          "home": "RN Arenzano",
+          "away": "RN Savona",
+          "date": "4 aprile 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "11ª Giornata",
+          "home": "SC Quinto",
+          "away": "Torino 81",
+          "date": "4 aprile 2027",
+          "time": "17:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "11ª Giornata",
+          "home": "RN Sori",
+          "away": "Pro Recco Waterpolo",
+          "date": "4 aprile 2027",
+          "time": "18:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "12ª Giornata",
+          "home": "Torino 81",
+          "away": "RN Sori",
+          "date": "11 aprile 2027",
+          "time": "14:00",
+          "venue": "Monumentale, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "12ª Giornata",
+          "home": "RN Savona",
+          "away": "Bogliasco 1951",
+          "date": "11 aprile 2027",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "12ª Giornata",
+          "home": "RN Arenzano",
+          "away": "SC Quinto",
+          "date": "11 aprile 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "12ª Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "Lavagna 90",
+          "date": "11 aprile 2027",
+          "time": "19:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "13ª Giornata",
+          "home": "RN Savona",
+          "away": "SC Quinto",
+          "date": "18 aprile 2027",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "13ª Giornata",
+          "home": "RN Sori",
+          "away": "RN Arenzano",
+          "date": "18 aprile 2027",
+          "time": "19:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "13ª Giornata",
+          "home": "Torino 81",
+          "away": "Lavagna 90",
+          "date": "18 aprile 2027",
+          "time": "19:00",
+          "venue": "Comunale, Leinì (TO)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "13ª Giornata",
+          "home": "Bogliasco 1951",
+          "away": "Pro Recco Waterpolo",
+          "date": "18 aprile 2027",
+          "time": "20:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "14ª Giornata",
+          "home": "Torino 81",
+          "away": "Bogliasco 1951",
+          "date": "9 maggio 2027",
+          "time": "14:00",
+          "venue": "Monumentale, Torino",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "14ª Giornata",
+          "home": "RN Arenzano",
+          "away": "Lavagna 90",
+          "date": "9 maggio 2027",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "14ª Giornata",
+          "home": "Pro Recco Waterpolo",
+          "away": "RN Savona",
+          "date": "9 maggio 2027",
+          "time": "17:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        },
+        {
+          "round": "14ª Giornata",
+          "home": "SC Quinto",
+          "away": "RN Sori",
+          "date": "9 maggio 2027",
+          "time": "19:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Calendario informativo GUG"
+        }
+      ],
+      "standingsWarning": false,
+      "informational": true,
+      "officialStandingsUrl": "https://www.federnuoto.it/home/federazione/giustizia/giustizia-2026/11930-giudice-sportivo-nazionale-provvedimenti-junior-maschile-notiziario-n-3-del-23-12-2026/file.html",
+      "sharedRegions": [
+        "Piemonte"
+      ]
+    },
+    "lig-gug-11-girone-bro": {
+      "id": "lig-gug-11-girone-bro",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 2a fase",
+      "phase": "",
+      "group": "Girone BRO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+BRO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Sori B",
+          "points": 12,
+          "played": 4,
+          "goalsFor": 61,
+          "goalsAgainst": 32,
+          "goalDifference": 29,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Us. L. Locatelli",
+          "points": 9,
+          "played": 4,
+          "goalsFor": 56,
+          "goalsAgainst": 30,
+          "goalDifference": 26,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Gs Aragno",
+          "points": 9,
+          "played": 5,
+          "goalsFor": 61,
+          "goalsAgainst": 44,
+          "goalDifference": 17,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Venere Azzurra",
+          "points": 6,
+          "played": 4,
+          "goalsFor": 43,
+          "goalsAgainst": 39,
+          "goalDifference": 4,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lerici Sport",
+          "points": 4,
+          "played": 5,
+          "goalsFor": 39,
+          "goalsAgainst": 48,
+          "goalDifference": -9,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Doria N. Loano",
+          "points": 4,
+          "played": 4,
+          "goalsFor": 29,
+          "goalsAgainst": 41,
+          "goalDifference": -12,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "San Giorgio Wp",
+          "points": 0,
+          "played": 4,
+          "goalsFor": 23,
+          "goalsAgainst": 78,
+          "goalDifference": -55,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "GS Aragno",
+          "away": "Venere Azzurra",
+          "date": "31 ottobre 2026",
+          "time": "17:45",
+          "venue": "I Delfini, Genova",
+          "homeScore": 10,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Sori B",
+          "away": "Lerici Sport",
+          "date": "1 novembre 2026",
+          "time": "09:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 11,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Doria N. Loano",
+          "away": "US. L. Locatelli",
+          "date": "1 novembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 8,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "San Giorgio WP",
+          "away": "Venere Azzurra",
+          "date": "8 novembre 2026",
+          "time": "13:30",
+          "venue": "Comunale, Ronco Scrivia (GE)",
+          "homeScore": 6,
+          "awayScore": 19,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Lerici Sport",
+          "away": "Doria N. Loano",
+          "date": "8 novembre 2026",
+          "time": "16:00",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": 7,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "US. L. Locatelli",
+          "away": "GS Aragno",
+          "date": "8 novembre 2026",
+          "time": "20:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": 12,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "San Giorgio WP",
+          "away": "US. L. Locatelli",
+          "date": "22 novembre 2026",
+          "time": "13:30",
+          "venue": "Comunale, Ronco Scrivia (GE)",
+          "homeScore": 6,
+          "awayScore": 21,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "GS Aragno",
+          "away": "Lerici Sport",
+          "date": "22 novembre 2026",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 14,
+          "awayScore": 4,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Doria N. Loano",
+          "away": "RN Sori B",
+          "date": "22 novembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 10,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 4",
+          "home": "RN Sori B",
+          "away": "GS Aragno",
+          "date": "8 dicembre 2026",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 16,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 4",
+          "home": "Lerici Sport",
+          "away": "San Giorgio WP",
+          "date": "8 dicembre 2026",
+          "time": "16:00",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": 15,
+          "awayScore": 5,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 4",
+          "home": "US. L. Locatelli",
+          "away": "Venere Azzurra",
+          "date": "8 dicembre 2026",
+          "time": "18:00",
+          "venue": "Sciorba, Genova",
+          "homeScore": 16,
+          "awayScore": 5,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 5",
+          "home": "San Giorgio WP",
+          "away": "RN Sori B",
+          "date": "13 dicembre 2026",
+          "time": "13:30",
+          "venue": "Comunale, Ronco Scrivia (GE)",
+          "homeScore": 6,
+          "awayScore": 23,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 5",
+          "home": "GS Aragno",
+          "away": "Doria N. Loano",
+          "date": "13 dicembre 2026",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 16,
+          "awayScore": 4,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 5",
+          "home": "Venere Azzurra",
+          "away": "Lerici Sport",
+          "date": "13 dicembre 2026",
+          "time": "18:15",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 11,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 6",
+          "home": "RN Sori B",
+          "away": "Venere Azzurra",
+          "date": "9 gennaio 2027",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 6",
+          "home": "Lerici Sport",
+          "away": "US. L. Locatelli",
+          "date": "9 gennaio 2027",
+          "time": "16:00",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 6",
+          "home": "Doria N. Loano",
+          "away": "San Giorgio WP",
+          "date": "9 gennaio 2027",
+          "time": "19:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 7",
+          "home": "San Giorgio WP",
+          "away": "GS Aragno",
+          "date": "31 gennaio 2027",
+          "time": "13:30",
+          "venue": "Comunale, Ronco Scrivia (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 7",
+          "home": "Venere Azzurra",
+          "away": "Doria N. Loano",
+          "date": "31 gennaio 2027",
+          "time": "16:00",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 7",
+          "home": "US. L. Locatelli",
+          "away": "RN Sori B",
+          "date": "31 gennaio 2027",
+          "time": "16:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 8",
+          "home": "US. L. Locatelli",
+          "away": "Doria N. Loano",
+          "date": "14 febbraio 2027",
+          "time": "15:00",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 8",
+          "home": "Venere Azzurra",
+          "away": "GS Aragno",
+          "date": "14 febbraio 2027",
+          "time": "16:00",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 8",
+          "home": "Lerici Sport",
+          "away": "RN Sori B",
+          "date": "14 febbraio 2027",
+          "time": "16:00",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 9",
+          "home": "GS Aragno",
+          "away": "US. L. Locatelli",
+          "date": "28 febbraio 2027",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 9",
+          "home": "Doria N. Loano",
+          "away": "Lerici Sport",
+          "date": "28 febbraio 2027",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 9",
+          "home": "Venere Azzurra",
+          "away": "San Giorgio WP",
+          "date": "28 febbraio 2027",
+          "time": "16:00",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 10",
+          "home": "RN Sori B",
+          "away": "Doria N. Loano",
+          "date": "14 marzo 2027",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 10",
+          "home": "US. L. Locatelli",
+          "away": "San Giorgio WP",
+          "date": "14 marzo 2027",
+          "time": "16:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 10",
+          "home": "Lerici Sport",
+          "away": "GS Aragno",
+          "date": "14 marzo 2027",
+          "time": "16:00",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 11",
+          "home": "San Giorgio WP",
+          "away": "Lerici Sport",
+          "date": "11 aprile 2027",
+          "time": "13:30",
+          "venue": "Comunale, Ronco Scrivia (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 11",
+          "home": "GS Aragno",
+          "away": "RN Sori B",
+          "date": "11 aprile 2027",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 11",
+          "home": "Venere Azzurra",
+          "away": "US. L. Locatelli",
+          "date": "11 aprile 2027",
+          "time": "16:00",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 12",
+          "home": "RN Sori B",
+          "away": "San Giorgio WP",
+          "date": "25 aprile 2027",
+          "time": "09:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 12",
+          "home": "Doria N. Loano",
+          "away": "GS Aragno",
+          "date": "25 aprile 2027",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 12",
+          "home": "Lerici Sport",
+          "away": "Venere Azzurra",
+          "date": "25 aprile 2027",
+          "time": "16:00",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 13",
+          "home": "San Giorgio WP",
+          "away": "Doria N. Loano",
+          "date": "2 maggio 2027",
+          "time": "13:30",
+          "venue": "Comunale, Ronco Scrivia (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 13",
+          "home": "Venere Azzurra",
+          "away": "RN Sori B",
+          "date": "2 maggio 2027",
+          "time": "16:00",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 13",
+          "home": "US. L. Locatelli",
+          "away": "Lerici Sport",
+          "date": "3 maggio 2027",
+          "time": "21:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 14",
+          "home": "Doria N. Loano",
+          "away": "Venere Azzurra",
+          "date": "",
+          "time": "",
+          "venue": "",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "Data da definire"
+        },
+        {
+          "round": "Turno 14",
+          "home": "RN Sori B",
+          "away": "US. L. Locatelli",
+          "date": "8 maggio 2027",
+          "time": "09:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 14",
+          "home": "GS Aragno",
+          "away": "San Giorgio WP",
+          "date": "8 maggio 2027",
+          "time": "15:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-11-girone-o": {
+      "id": "lig-gug-11-girone-o",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 2a fase",
+      "phase": "",
+      "group": "Girone O",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+O",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sc Quinto A",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 88,
+          "goalsAgainst": 15,
+          "goalDifference": 73,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Chiavari Nuoto",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 47,
+          "goalsAgainst": 45,
+          "goalDifference": 2,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Arenzano",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 34,
+          "goalsAgainst": 39,
+          "goalDifference": -5,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Bogliasco 1951",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 12,
+          "goalsAgainst": 82,
+          "goalDifference": -70,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Chiavari Nuoto",
+          "away": "Bogliasco 1951",
+          "date": "4 novembre 2026",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 26,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Arenzano",
+          "away": "SC Quinto A",
+          "date": "4 novembre 2026",
+          "time": "18:45",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 3,
+          "awayScore": 24,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "SC Quinto A",
+          "away": "Chiavari Nuoto",
+          "date": "8 novembre 2026",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 29,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Arenzano",
+          "away": "Bogliasco 1951",
+          "date": "18 novembre 2026",
+          "time": "19:00",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 21,
+          "awayScore": 4,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Bogliasco 1951",
+          "away": "SC Quinto A",
+          "date": "22 novembre 2026",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 2,
+          "awayScore": 35,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Chiavari Nuoto",
+          "away": "RN Arenzano",
+          "date": "22 novembre 2026",
+          "time": "15:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 11,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-11-girone-oo": {
+      "id": "lig-gug-11-girone-oo",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 2a fase",
+      "phase": "",
+      "group": "Girone OO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+OO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Sori A",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 77,
+          "goalsAgainst": 15,
+          "goalDifference": 62,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Pro Recco Waterpolo",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 56,
+          "goalsAgainst": 28,
+          "goalDifference": 28,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sc Quinto B",
+          "points": 1,
+          "played": 3,
+          "goalsFor": 19,
+          "goalsAgainst": 60,
+          "goalDifference": -41,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sg Andrea Doria",
+          "points": 1,
+          "played": 3,
+          "goalsFor": 22,
+          "goalsAgainst": 71,
+          "goalDifference": -49,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "SC Quinto B",
+          "away": "Pro Recco Waterpolo",
+          "date": "1 novembre 2026",
+          "time": "17:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 5,
+          "awayScore": 19,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "SG Andrea Doria",
+          "away": "RN Sori A",
+          "date": "4 novembre 2026",
+          "time": "21:15",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 5,
+          "awayScore": 30,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Pro Recco Waterpolo",
+          "away": "RN Sori A",
+          "date": "8 novembre 2026",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 9,
+          "awayScore": 19,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "SC Quinto B",
+          "away": "SG Andrea Doria",
+          "date": "8 novembre 2026",
+          "time": "11:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 13,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Sori A",
+          "away": "SC Quinto B",
+          "date": "22 novembre 2026",
+          "time": "11:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 28,
+          "awayScore": 1,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "SG Andrea Doria",
+          "away": "Pro Recco Waterpolo",
+          "date": "22 novembre 2026",
+          "time": "14:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 4,
+          "awayScore": 28,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-11-girone-ooo": {
+      "id": "lig-gug-11-girone-ooo",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 2a fase",
+      "phase": "",
+      "group": "Girone OOO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+OOO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Savona",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 50,
+          "goalsAgainst": 40,
+          "goalDifference": 10,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Imperia",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 42,
+          "goalsAgainst": 40,
+          "goalDifference": 2,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Camogli",
+          "points": 1,
+          "played": 3,
+          "goalsFor": 45,
+          "goalsAgainst": 47,
+          "goalDifference": -2,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lavagna 90",
+          "points": 1,
+          "played": 3,
+          "goalsFor": 30,
+          "goalsAgainst": 40,
+          "goalDifference": -10,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Savona",
+          "away": "RN Imperia",
+          "date": "1 novembre 2026",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 15,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Lavagna 90",
+          "away": "RN Camogli",
+          "date": "4 novembre 2026",
+          "time": "15:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 12,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Imperia",
+          "away": "RN Camogli",
+          "date": "8 novembre 2026",
+          "time": "10:30",
+          "venue": "F. Cascione, Imperia (IM)",
+          "homeScore": 16,
+          "awayScore": 15,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Savona",
+          "away": "Lavagna 90",
+          "date": "8 novembre 2026",
+          "time": "16:45",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 16,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Lavagna 90",
+          "away": "RN Imperia",
+          "date": "22 novembre 2026",
+          "time": "13:30",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 10,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Camogli",
+          "away": "RN Savona",
+          "date": "22 novembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 18,
+          "awayScore": 19,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-19-girone-bro": {
+      "id": "lig-gug-19-girone-bro",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone BRO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+BRO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Sori B",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 48,
+          "goalsAgainst": 11,
+          "goalDifference": 37,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sportiva Sturla",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 57,
+          "goalsAgainst": 6,
+          "goalDifference": 51,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Gs Aragno",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 38,
+          "goalsAgainst": 11,
+          "goalDifference": 27,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sori Pool Beach 2",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 44,
+          "goalsAgainst": 37,
+          "goalDifference": 7,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rapallo Pn Rag.",
+          "points": 3,
+          "played": 1,
+          "goalsFor": 15,
+          "goalsAgainst": 9,
+          "goalDifference": 6,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rapallo Nuoto",
+          "points": 3,
+          "played": 1,
+          "goalsFor": 10,
+          "goalsAgainst": 8,
+          "goalDifference": 2,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Venere Azzurra",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 30,
+          "goalsAgainst": 75,
+          "goalDifference": -45,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Us. L. Locatelli Femm. Rag.",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 14,
+          "goalsAgainst": 30,
+          "goalDifference": -16,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Cn Sestri",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 28,
+          "goalsAgainst": 51,
+          "goalDifference": -23,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lerici Sport",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 17,
+          "goalsAgainst": 63,
+          "goalDifference": -46,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "GS Aragno",
+          "away": "US. L. Locatelli Femm. Rag.",
+          "date": "29 novembre 2026",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 20,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Lerici Sport",
+          "away": "Sportiva Sturla",
+          "date": "29 novembre 2026",
+          "time": "16:00",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": 1,
+          "awayScore": 23,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Sori Pool Beach 2",
+          "away": "CN Sestri",
+          "date": "29 novembre 2026",
+          "time": "18:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 18,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Sori B",
+          "away": "Venere Azzurra",
+          "date": "29 novembre 2026",
+          "time": "19:15",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 35,
+          "awayScore": 4,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Lerici Sport",
+          "away": "Venere Azzurra",
+          "date": "6 dicembre 2026",
+          "time": "13:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": 6,
+          "awayScore": 21,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Sori B",
+          "away": "Sori Pool Beach 2",
+          "date": "6 dicembre 2026",
+          "time": "19:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 13,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "CN Sestri",
+          "away": "Rapallo PN Rag.",
+          "date": "9 dicembre 2026",
+          "time": "20:30",
+          "venue": "T. Benedetti, Genova",
+          "homeScore": 9,
+          "awayScore": 15,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "US. L. Locatelli Femm. Rag.",
+          "away": "Rapallo Nuoto",
+          "date": "19 dicembre 2026",
+          "time": "20:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": 8,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Venere Azzurra",
+          "away": "Sportiva Sturla",
+          "date": "19 dicembre 2026",
+          "time": "18:15",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 5,
+          "awayScore": 34,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Sori Pool Beach 2",
+          "away": "Lerici Sport",
+          "date": "20 dicembre 2026",
+          "time": "10:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 19,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "CN Sestri",
+          "away": "GS Aragno",
+          "date": "20 dicembre 2026",
+          "time": "15:00",
+          "venue": "T. Benedetti, Genova",
+          "homeScore": 5,
+          "awayScore": 18,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Rapallo PN Rag.",
+          "away": "RN Sori B",
+          "date": "3 gennaio 2027",
+          "time": "15:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 4",
+          "home": "Lerici Sport",
+          "away": "Rapallo PN Rag.",
+          "date": "9 gennaio 2027",
+          "time": "14:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 4",
+          "home": "CN Sestri",
+          "away": "Rapallo Nuoto",
+          "date": "10 gennaio 2027",
+          "time": "15:00",
+          "venue": "T. Benedetti, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 4",
+          "home": "Sportiva Sturla",
+          "away": "Sori Pool Beach 2",
+          "date": "10 gennaio 2027",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 4",
+          "home": "RN Sori B",
+          "away": "GS Aragno",
+          "date": "10 gennaio 2027",
+          "time": "18:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 5",
+          "home": "Rapallo PN Rag.",
+          "away": "Sportiva Sturla",
+          "date": "16 gennaio 2027",
+          "time": "16:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 5",
+          "home": "Sori Pool Beach 2",
+          "away": "Venere Azzurra",
+          "date": "17 gennaio 2027",
+          "time": "14:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 5",
+          "home": "Lerici Sport",
+          "away": "GS Aragno",
+          "date": "17 gennaio 2027",
+          "time": "15:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 5",
+          "home": "Rapallo Nuoto",
+          "away": "RN Sori B",
+          "date": "17 gennaio 2027",
+          "time": "16:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 6",
+          "home": "Lerici Sport",
+          "away": "Rapallo Nuoto",
+          "date": "23 gennaio 2027",
+          "time": "17:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 6",
+          "home": "Venere Azzurra",
+          "away": "Rapallo PN Rag.",
+          "date": "24 gennaio 2027",
+          "time": "10:00",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 6",
+          "home": "RN Sori B",
+          "away": "US. L. Locatelli Femm. Rag.",
+          "date": "24 gennaio 2027",
+          "time": "12:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 6",
+          "home": "Sportiva Sturla",
+          "away": "GS Aragno",
+          "date": "24 gennaio 2027",
+          "time": "13:15",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 7",
+          "home": "US. L. Locatelli Femm. Rag.",
+          "away": "Lerici Sport",
+          "date": "6 febbraio 2027",
+          "time": "15:00",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 7",
+          "home": "Rapallo PN Rag.",
+          "away": "Sori Pool Beach 2",
+          "date": "6 febbraio 2027",
+          "time": "16:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 7",
+          "home": "GS Aragno",
+          "away": "Venere Azzurra",
+          "date": "7 febbraio 2027",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 7",
+          "home": "Rapallo Nuoto",
+          "away": "Sportiva Sturla",
+          "date": "7 febbraio 2027",
+          "time": "17:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 8",
+          "home": "Venere Azzurra",
+          "away": "Rapallo Nuoto",
+          "date": "21 febbraio 2027",
+          "time": "10:00",
+          "venue": "A. Mori, La Spezia",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 8",
+          "home": "RN Sori B",
+          "away": "CN Sestri",
+          "date": "21 febbraio 2027",
+          "time": "11:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 8",
+          "home": "Sori Pool Beach 2",
+          "away": "GS Aragno",
+          "date": "21 febbraio 2027",
+          "time": "16:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 8",
+          "home": "Sportiva Sturla",
+          "away": "US. L. Locatelli Femm. Rag.",
+          "date": "21 febbraio 2027",
+          "time": "18:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 9",
+          "home": "US. L. Locatelli Femm. Rag.",
+          "away": "Venere Azzurra",
+          "date": "7 marzo 2027",
+          "time": "",
+          "venue": "Piscina X",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 9",
+          "home": "Lerici Sport",
+          "away": "CN Sestri",
+          "date": "7 marzo 2027",
+          "time": "15:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 9",
+          "home": "GS Aragno",
+          "away": "Rapallo PN Rag.",
+          "date": "7 marzo 2027",
+          "time": "16:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 9",
+          "home": "Rapallo Nuoto",
+          "away": "Sori Pool Beach 2",
+          "date": "7 marzo 2027",
+          "time": "17:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 10",
+          "home": "Rapallo PN Rag.",
+          "away": "Rapallo Nuoto",
+          "date": "20 marzo 2027",
+          "time": "16:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 10",
+          "home": "Lerici Sport",
+          "away": "RN Sori B",
+          "date": "20 marzo 2027",
+          "time": "16:45",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 10",
+          "home": "Sori Pool Beach 2",
+          "away": "US. L. Locatelli Femm. Rag.",
+          "date": "21 marzo 2027",
+          "time": "10:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 10",
+          "home": "Sportiva Sturla",
+          "away": "CN Sestri",
+          "date": "21 marzo 2027",
+          "time": "13:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 11",
+          "home": "RN Sori B",
+          "away": "Sportiva Sturla",
+          "date": "4 aprile 2027",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 11",
+          "home": "CN Sestri",
+          "away": "Venere Azzurra",
+          "date": "4 aprile 2027",
+          "time": "15:00",
+          "venue": "T. Benedetti, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 11",
+          "home": "Rapallo Nuoto",
+          "away": "GS Aragno",
+          "date": "4 aprile 2027",
+          "time": "17:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 11",
+          "home": "US. L. Locatelli Femm. Rag.",
+          "away": "Rapallo PN Rag.",
+          "date": "10 aprile 2027",
+          "time": "20:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-19-girone-o": {
+      "id": "lig-gug-19-girone-o",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone O",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+O",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Pro Recco Waterpolo",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 61,
+          "goalsAgainst": 9,
+          "goalDifference": 52,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lavagna 90",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 30,
+          "goalsAgainst": 43,
+          "goalDifference": -13,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Camogli B",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 24,
+          "goalsAgainst": 42,
+          "goalDifference": -18,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Crocera Stadium",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 26,
+          "goalsAgainst": 47,
+          "goalDifference": -21,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Crocera Stadium",
+          "away": "Pro Recco Waterpolo",
+          "date": "29 novembre 2026",
+          "time": "16:45",
+          "venue": "Crocera Stadium, Genova",
+          "homeScore": 3,
+          "awayScore": 20,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Camogli B",
+          "away": "Lavagna 90",
+          "date": "29 novembre 2026",
+          "time": "20:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 8,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Lavagna 90",
+          "away": "Pro Recco Waterpolo",
+          "date": "6 dicembre 2026",
+          "time": "15:30",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 3,
+          "awayScore": 23,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Crocera Stadium",
+          "away": "RN Camogli B",
+          "date": "6 dicembre 2026",
+          "time": "18:30",
+          "venue": "Crocera Stadium, Genova",
+          "homeScore": 11,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Lavagna 90",
+          "away": "Crocera Stadium",
+          "date": "20 dicembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 14,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Pro Recco Waterpolo",
+          "away": "RN Camogli B",
+          "date": "20 dicembre 2026",
+          "time": "18:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 18,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-19-girone-oo": {
+      "id": "lig-gug-19-girone-oo",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone OO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+OO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sc Quinto A",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 90,
+          "goalsAgainst": 11,
+          "goalDifference": 79,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Chiavari Nuoto",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 41,
+          "goalsAgainst": 52,
+          "goalDifference": -11,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sc Quinto B",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 38,
+          "goalsAgainst": 52,
+          "goalDifference": -14,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sg Andrea Doria",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 21,
+          "goalsAgainst": 75,
+          "goalDifference": -54,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "SC Quinto B",
+          "away": "SC Quinto A",
+          "date": "29 novembre 2026",
+          "time": "11:00",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 7,
+          "awayScore": 23,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Chiavari Nuoto",
+          "away": "SG Andrea Doria",
+          "date": "29 novembre 2026",
+          "time": "17:00",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 20,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Chiavari Nuoto",
+          "away": "SC Quinto B",
+          "date": "6 dicembre 2026",
+          "time": "17:00",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 18,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "SG Andrea Doria",
+          "away": "SC Quinto A",
+          "date": "6 dicembre 2026",
+          "time": "18:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 1,
+          "awayScore": 38,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "SC Quinto A",
+          "away": "Chiavari Nuoto",
+          "date": "20 dicembre 2026",
+          "time": "15:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 29,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "SC Quinto B",
+          "away": "SG Andrea Doria",
+          "date": "20 dicembre 2026",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 17,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-19-girone-ooo": {
+      "id": "lig-gug-19-girone-ooo",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone OOO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+OOO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Camogli A",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 56,
+          "goalsAgainst": 6,
+          "goalDifference": 50,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sori Pool Beach 1",
+          "points": 4,
+          "played": 3,
+          "goalsFor": 25,
+          "goalsAgainst": 26,
+          "goalDifference": -1,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Arenzano",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 13,
+          "goalsAgainst": 30,
+          "goalDifference": -17,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Us. L. Locatelli",
+          "points": 1,
+          "played": 3,
+          "goalsFor": 14,
+          "goalsAgainst": 46,
+          "goalDifference": -32,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Sori Pool Beach 1",
+          "away": "RN Camogli A",
+          "date": "28 novembre 2026",
+          "time": "16:45",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 4,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Arenzano",
+          "away": "US. L. Locatelli",
+          "date": "29 novembre 2026",
+          "time": "09:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 9,
+          "awayScore": 4,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Camogli A",
+          "away": "RN Arenzano",
+          "date": "6 dicembre 2026",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 14,
+          "awayScore": 1,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Sori Pool Beach 1",
+          "away": "US. L. Locatelli",
+          "date": "6 dicembre 2026",
+          "time": "14:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 9,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Arenzano",
+          "away": "Sori Pool Beach 1",
+          "date": "20 dicembre 2026",
+          "time": "09:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 3,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "US. L. Locatelli",
+          "away": "RN Camogli A",
+          "date": "20 dicembre 2026",
+          "time": "16:15",
+          "venue": "Sciorba, Genova",
+          "homeScore": 1,
+          "awayScore": 28,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-19-girone-oooo": {
+      "id": "lig-gug-19-girone-oooo",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone OOOO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+OOOO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Sori A",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 84,
+          "goalsAgainst": 9,
+          "goalDifference": 75,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Bogliasco 1951 F",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 51,
+          "goalsAgainst": 35,
+          "goalDifference": 16,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Doria N. Loano",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 19,
+          "goalsAgainst": 62,
+          "goalDifference": -43,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Savona",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 22,
+          "goalsAgainst": 70,
+          "goalDifference": -48,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Bogliasco 1951 F",
+          "away": "Doria N. Loano",
+          "date": "28 novembre 2026",
+          "time": "16:30",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 21,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Sori A",
+          "away": "RN Savona",
+          "date": "28 novembre 2026",
+          "time": "18:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 35,
+          "awayScore": 2,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Doria N. Loano",
+          "away": "RN Savona",
+          "date": "6 dicembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 11,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Sori A",
+          "away": "Bogliasco 1951 F",
+          "date": "7 dicembre 2026",
+          "time": "10:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 17,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Savona",
+          "away": "Bogliasco 1951 F",
+          "date": "20 dicembre 2026",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 11,
+          "awayScore": 24,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Doria N. Loano",
+          "away": "RN Sori A",
+          "date": "20 dicembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 1,
+          "awayScore": 32,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-22-girone-bro": {
+      "id": "lig-gug-22-girone-bro",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 2a fase",
+      "phase": "",
+      "group": "Girone BRO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=22&fase_filtro=Girone+BRO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sori Pool Beach",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 27,
+          "goalsAgainst": 7,
+          "goalDifference": 20,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Sori B",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 12,
+          "goalsAgainst": 15,
+          "goalDifference": -3,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Ge Nervi",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 17,
+          "goalsAgainst": 11,
+          "goalDifference": 6,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Doria N. Loano",
+          "points": 3,
+          "played": 1,
+          "goalsFor": 14,
+          "goalsAgainst": 9,
+          "goalDifference": 5,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Cn Sestri",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 9,
+          "goalsAgainst": 14,
+          "goalDifference": -5,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sg Andrea Doria",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 5,
+          "goalsAgainst": 12,
+          "goalDifference": -7,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Crocera Stadium",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 1,
+          "goalsAgainst": 17,
+          "goalDifference": -16,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Sori B",
+          "away": "Sori Pool Beach",
+          "date": "5 dicembre 2026",
+          "time": "11:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 6,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "GE Nervi",
+          "away": "SG Andrea Doria",
+          "date": "12 dicembre 2026",
+          "time": "16:30",
+          "venue": "T. Benedetti, Genova",
+          "homeScore": 12,
+          "awayScore": 5,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "GE Nervi",
+          "away": "RN Sori B",
+          "date": "13 dicembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 5,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Doria N. Loano",
+          "away": "CN Sestri",
+          "date": "13 dicembre 2026",
+          "time": "17:15",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 14,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Crocera Stadium",
+          "away": "Sori Pool Beach",
+          "date": "19 dicembre 2026",
+          "time": "18:30",
+          "venue": "Crocera Stadium, Genova",
+          "homeScore": 1,
+          "awayScore": 17,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Sori B",
+          "away": "SG Andrea Doria",
+          "date": "9 gennaio 2027",
+          "time": "15:00",
+          "venue": "T. Benedetti, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Crocera Stadium",
+          "away": "GE Nervi",
+          "date": "9 gennaio 2027",
+          "time": "16:00",
+          "venue": "T. Benedetti, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 3",
+          "home": "CN Sestri",
+          "away": "Sori Pool Beach",
+          "date": "9 gennaio 2027",
+          "time": "17:00",
+          "venue": "T. Benedetti, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-22-girone-o": {
+      "id": "lig-gug-22-girone-o",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 2a fase",
+      "phase": "",
+      "group": "Girone O",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=22&fase_filtro=Girone+O",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Sori A",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 51,
+          "goalsAgainst": 6,
+          "goalDifference": 45,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Arenzano",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 34,
+          "goalsAgainst": 11,
+          "goalDifference": 23,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lavagna 90",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 9,
+          "goalsAgainst": 33,
+          "goalDifference": -24,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Gs Aragno",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 8,
+          "goalsAgainst": 52,
+          "goalDifference": -44,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "GS Aragno",
+          "away": "RN Sori A",
+          "date": "8 dicembre 2026",
+          "time": "17:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 2,
+          "awayScore": 31,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Lavagna 90",
+          "away": "RN Arenzano",
+          "date": "8 dicembre 2026",
+          "time": "18:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 5,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Sori A",
+          "away": "Lavagna 90",
+          "date": "13 dicembre 2026",
+          "time": "09:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 20,
+          "awayScore": 4,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Arenzano",
+          "away": "GS Aragno",
+          "date": "13 dicembre 2026",
+          "time": "10:45",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 21,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-22-girone-oo": {
+      "id": "lig-gug-22-girone-oo",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 2a fase",
+      "phase": "",
+      "group": "Girone OO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=22&fase_filtro=Girone+OO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sc Quinto A",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 64,
+          "goalsAgainst": 3,
+          "goalDifference": 61,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Camogli",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 33,
+          "goalsAgainst": 17,
+          "goalDifference": 16,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Us. L. Locatelli",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 12,
+          "goalsAgainst": 43,
+          "goalDifference": -31,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Savona",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 8,
+          "goalsAgainst": 54,
+          "goalDifference": -46,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "SC Quinto A",
+          "away": "RN Savona",
+          "date": "8 dicembre 2026",
+          "time": "08:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 38,
+          "awayScore": 1,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Camogli",
+          "away": "US. L. Locatelli",
+          "date": "8 dicembre 2026",
+          "time": "09:45",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 17,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Camogli",
+          "away": "RN Savona",
+          "date": "13 dicembre 2026",
+          "time": "12:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 16,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "US. L. Locatelli",
+          "away": "SC Quinto A",
+          "date": "13 dicembre 2026",
+          "time": "15:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 2,
+          "awayScore": 26,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "SC Quinto A",
+          "away": "RN Camogli",
+          "date": "9 gennaio 2027",
+          "time": "14:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 3",
+          "home": "US. L. Locatelli",
+          "away": "RN Savona",
+          "date": "9 gennaio 2027",
+          "time": "15:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-22-girone-ooo": {
+      "id": "lig-gug-22-girone-ooo",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 2a fase",
+      "phase": "",
+      "group": "Girone OOO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=22&fase_filtro=Girone+OOO",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rapallo Nuoto",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 52,
+          "goalsAgainst": 5,
+          "goalDifference": 47,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sportiva Sturla",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 37,
+          "goalsAgainst": 5,
+          "goalDifference": 32,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Chiavari Nuoto",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 7,
+          "goalsAgainst": 41,
+          "goalDifference": -34,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sc Quinto B",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 3,
+          "goalsAgainst": 48,
+          "goalDifference": -45,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Sportiva Sturla",
+          "away": "SC Quinto B",
+          "date": "8 dicembre 2026",
+          "time": "15:00",
+          "venue": "Sturla, Genova",
+          "homeScore": 20,
+          "awayScore": 2,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Chiavari Nuoto",
+          "away": "Rapallo Nuoto",
+          "date": "13 dicembre 2026",
+          "time": "13:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 4,
+          "awayScore": 24,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "SC Quinto B",
+          "away": "Rapallo Nuoto",
+          "date": "13 dicembre 2026",
+          "time": "15:00",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 1,
+          "awayScore": 28,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Sportiva Sturla",
+          "away": "Chiavari Nuoto",
+          "date": "13 dicembre 2026",
+          "time": "16:15",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 17,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Chiavari Nuoto",
+          "away": "SC Quinto B",
+          "date": "9 gennaio 2027",
+          "time": "16:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Rapallo Nuoto",
+          "away": "Sportiva Sturla",
+          "date": "9 gennaio 2027",
+          "time": "17:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-24-girone-1": {
+      "id": "lig-gug-24-girone-1",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Invernale - Semifinali",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=24&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sori Pool Beach",
+          "points": 7,
+          "played": 3,
+          "goalsFor": 38,
+          "goalsAgainst": 16,
+          "goalDifference": 22,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Aquademia",
+          "points": 4,
+          "played": 3,
+          "goalsFor": 29,
+          "goalsAgainst": 38,
+          "goalDifference": -9,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Plebiscito Padova",
+          "points": 4,
+          "played": 3,
+          "goalsFor": 32,
+          "goalsAgainst": 30,
+          "goalDifference": 2,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Pn Trieste",
+          "points": 1,
+          "played": 3,
+          "goalsFor": 35,
+          "goalsAgainst": 50,
+          "goalDifference": -15,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "PN Trieste",
+          "away": "Sori Pool Beach",
+          "date": "5 dicembre 2026",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 6,
+          "awayScore": 16,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Aquademia",
+          "away": "Plebiscito Padova",
+          "date": "5 dicembre 2026",
+          "time": "18:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 10,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Plebiscito Padova",
+          "away": "PN Trieste",
+          "date": "6 dicembre 2026",
+          "time": "10:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 17,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Sori Pool Beach",
+          "away": "Aquademia",
+          "date": "6 dicembre 2026",
+          "time": "12:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 14,
+          "awayScore": 2,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "PN Trieste",
+          "away": "Aquademia",
+          "date": "6 dicembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 17,
+          "awayScore": 17,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Sori Pool Beach",
+          "away": "Plebiscito Padova",
+          "date": "6 dicembre 2026",
+          "time": "17:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 8,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-24-girone-2": {
+      "id": "lig-gug-24-girone-2",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Invernale - Semifinali",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=24&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "An Brescia",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 60,
+          "goalsAgainst": 29,
+          "goalDifference": 31,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Bogliasco 1951",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 49,
+          "goalsAgainst": 43,
+          "goalDifference": 6,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sport Center Parma",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 30,
+          "goalsAgainst": 40,
+          "goalDifference": -10,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lions Napoli",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 20,
+          "goalsAgainst": 47,
+          "goalDifference": -27,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Lions Napoli",
+          "away": "Sport Center Parma",
+          "date": "5 dicembre 2026",
+          "time": "19:45",
+          "venue": "CN Mompiano, Brescia",
+          "homeScore": 3,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Bogliasco 1951",
+          "away": "AN Brescia",
+          "date": "5 dicembre 2026",
+          "time": "21:15",
+          "venue": "CN Mompiano, Brescia",
+          "homeScore": 12,
+          "awayScore": 22,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "AN Brescia",
+          "away": "Lions Napoli",
+          "date": "6 dicembre 2026",
+          "time": "10:00",
+          "venue": "CN Mompiano, Brescia",
+          "homeScore": 20,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Sport Center Parma",
+          "away": "Bogliasco 1951",
+          "date": "6 dicembre 2026",
+          "time": "11:30",
+          "venue": "CN Mompiano, Brescia",
+          "homeScore": 14,
+          "awayScore": 19,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Lions Napoli",
+          "away": "Bogliasco 1951",
+          "date": "6 dicembre 2026",
+          "time": "15:00",
+          "venue": "CN Mompiano, Brescia",
+          "homeScore": 7,
+          "awayScore": 18,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Sport Center Parma",
+          "away": "AN Brescia",
+          "date": "6 dicembre 2026",
+          "time": "16:30",
+          "venue": "CN Mompiano, Brescia",
+          "homeScore": 7,
+          "awayScore": 18,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-24-girone-3": {
+      "id": "lig-gug-24-girone-3",
+      "region": "Liguria",
+      "category": "u16-f",
+      "title": "Allieve Invernale - Semifinali",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=24&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rapallo Pn",
+          "points": 7,
+          "played": 3,
+          "goalsFor": 48,
+          "goalsAgainst": 26,
+          "goalDifference": 22,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sis Roma",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 38,
+          "goalsAgainst": 25,
+          "goalDifference": 13,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Florentia",
+          "points": 4,
+          "played": 3,
+          "goalsFor": 30,
+          "goalsAgainst": 27,
+          "goalDifference": 3,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "S.s. Lazio Nuoto",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 12,
+          "goalsAgainst": 50,
+          "goalDifference": -38,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Florentia",
+          "away": "SIS Roma",
+          "date": "5 dicembre 2026",
+          "time": "16:00",
+          "venue": "Centro Federale Ostia, Roma",
+          "homeScore": 6,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Rapallo PN",
+          "away": "S.S. Lazio Nuoto",
+          "date": "5 dicembre 2026",
+          "time": "17:15",
+          "venue": "Centro Federale Ostia, Roma",
+          "homeScore": 21,
+          "awayScore": 5,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "S.S. Lazio Nuoto",
+          "away": "RN Florentia",
+          "date": "5 dicembre 2026",
+          "time": "09:00",
+          "venue": "Centro Federale Ostia, Roma",
+          "homeScore": 2,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "SIS Roma",
+          "away": "Rapallo PN",
+          "date": "5 dicembre 2026",
+          "time": "10:15",
+          "venue": "Centro Federale Ostia, Roma",
+          "homeScore": 8,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Florentia",
+          "away": "Rapallo PN",
+          "date": "6 dicembre 2026",
+          "time": "15:30",
+          "venue": "Centro Federale Ostia, Roma",
+          "homeScore": 13,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "SIS Roma",
+          "away": "S.S. Lazio Nuoto",
+          "date": "6 dicembre 2026",
+          "time": "16:45",
+          "venue": "Centro Federale Ostia, Roma",
+          "homeScore": 18,
+          "awayScore": 5,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-10-girone-1": {
+      "id": "lig-gug-10-girone-1",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Preliminary Round",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=10&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sc Quinto",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 43,
+          "goalsAgainst": 19,
+          "goalDifference": 24,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Bogliasco 1951",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 27,
+          "goalsAgainst": 32,
+          "goalDifference": -5,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Gs Aragno",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 21,
+          "goalsAgainst": 40,
+          "goalDifference": -19,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "GS Aragno",
+          "away": "SC Quinto",
+          "date": "15 novembre 2026",
+          "time": "14:00",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 8,
+          "awayScore": 24,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "SC Quinto",
+          "away": "Bogliasco 1951",
+          "date": "15 novembre 2026",
+          "time": "15:45",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 19,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "GS Aragno",
+          "away": "Bogliasco 1951",
+          "date": "15 novembre 2026",
+          "time": "17:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 13,
+          "awayScore": 16,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-10-girone-2": {
+      "id": "lig-gug-10-girone-2",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Preliminary Round",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=10&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Sori",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 49,
+          "goalsAgainst": 16,
+          "goalDifference": 33,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lavagna 90",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 27,
+          "goalsAgainst": 29,
+          "goalDifference": -2,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Chiavari Nuoto",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 11,
+          "goalsAgainst": 42,
+          "goalDifference": -31,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Lavagna 90",
+          "away": "Chiavari Nuoto",
+          "date": "15 novembre 2026",
+          "time": "17:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 15,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Chiavari Nuoto",
+          "away": "RN Sori",
+          "date": "15 novembre 2026",
+          "time": "18:20",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 4,
+          "awayScore": 27,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Lavagna 90",
+          "away": "RN Sori",
+          "date": "15 novembre 2026",
+          "time": "19:30",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 12,
+          "awayScore": 22,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-10-girone-3": {
+      "id": "lig-gug-10-girone-3",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Preliminary Round",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=10&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Pro Recco Waterpolo",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 42,
+          "goalsAgainst": 19,
+          "goalDifference": 23,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Torino 81",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 25,
+          "goalsAgainst": 34,
+          "goalDifference": -9,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Camogli",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 17,
+          "goalsAgainst": 31,
+          "goalDifference": -14,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Camogli",
+          "away": "Pro Recco Waterpolo",
+          "date": "10 novembre 2026",
+          "time": "18:45",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 8,
+          "awayScore": 17,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Camogli",
+          "away": "Torino 81",
+          "date": "15 novembre 2026",
+          "time": "12:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 9,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Pro Recco Waterpolo",
+          "away": "Torino 81",
+          "date": "15 novembre 2026",
+          "time": "15:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 25,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-10-girone-4": {
+      "id": "lig-gug-10-girone-4",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores Preliminary Round",
+      "phase": "",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=10&fase_filtro=Girone+4",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Arenzano",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 29,
+          "goalsAgainst": 17,
+          "goalDifference": 12,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Savona",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 21,
+          "goalsAgainst": 27,
+          "goalDifference": -6,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Florentia",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 23,
+          "goalsAgainst": 29,
+          "goalDifference": -6,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Savona",
+          "away": "RN Arenzano",
+          "date": "3 novembre 2026",
+          "time": "19:30",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 7,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Arenzano",
+          "away": "RN Florentia",
+          "date": "11 novembre 2026",
+          "time": "20:45",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 15,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Florentia",
+          "away": "RN Savona",
+          "date": "15 novembre 2026",
+          "time": "15:00",
+          "venue": "G. Nannini, Firenze",
+          "homeScore": 13,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-15-girone-1": {
+      "id": "lig-gug-15-girone-1",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Sori A",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 64,
+          "goalsAgainst": 4,
+          "goalDifference": 60,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sc Quinto B",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 1,
+          "goalsAgainst": 29,
+          "goalDifference": -28,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Doria N. Loano",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 3,
+          "goalsAgainst": 35,
+          "goalDifference": -32,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Sori A",
+          "away": "SC Quinto B",
+          "date": "28 novembre 2026",
+          "time": "09:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 29,
+          "awayScore": 1,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Sori A",
+          "away": "Doria N. Loano",
+          "date": "28 novembre 2026",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 35,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "SC Quinto B",
+          "away": "Doria N. Loano",
+          "date": "28 novembre 2026",
+          "time": "11:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        }
+      ]
+    },
+    "lig-gug-15-girone-2": {
+      "id": "lig-gug-15-girone-2",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sc Quinto A",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 70,
+          "goalsAgainst": 7,
+          "goalDifference": 63,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rapallo Nuoto",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 69,
+          "goalsAgainst": 15,
+          "goalDifference": 54,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lavagna 90",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 22,
+          "goalsAgainst": 69,
+          "goalDifference": -47,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Sori B",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 13,
+          "goalsAgainst": 83,
+          "goalDifference": -70,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "SC Quinto A",
+          "away": "Lavagna 90",
+          "date": "21 novembre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 32,
+          "awayScore": 1,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Rapallo Nuoto",
+          "away": "SC Quinto A",
+          "date": "21 novembre 2026",
+          "time": "17:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 6,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Sori B",
+          "away": "SC Quinto A",
+          "date": "22 novembre 2026",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 0,
+          "awayScore": 27,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Rapallo Nuoto",
+          "away": "RN Sori B",
+          "date": "22 novembre 2026",
+          "time": "17:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 37,
+          "awayScore": 2,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Lavagna 90",
+          "away": "RN Sori B",
+          "date": "22 novembre 2026",
+          "time": "18:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 19,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Rapallo Nuoto",
+          "away": "Lavagna 90",
+          "date": "22 novembre 2026",
+          "time": "19:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 26,
+          "awayScore": 2,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-15-girone-3": {
+      "id": "lig-gug-15-girone-3",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sportiva Sturla",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 66,
+          "goalsAgainst": 6,
+          "goalDifference": 60,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Camogli",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 31,
+          "goalsAgainst": 20,
+          "goalDifference": 11,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Savona",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 25,
+          "goalsAgainst": 49,
+          "goalDifference": -24,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Ge Nervi",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 12,
+          "goalsAgainst": 59,
+          "goalDifference": -47,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Sportiva Sturla",
+          "away": "GE Nervi",
+          "date": "21 novembre 2026",
+          "time": "16:00",
+          "venue": "Sturla, Genova",
+          "homeScore": 25,
+          "awayScore": 0,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Camogli",
+          "away": "GE Nervi",
+          "date": "21 novembre 2026",
+          "time": "17:00",
+          "venue": "Sturla, Genova",
+          "homeScore": 18,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Sportiva Sturla",
+          "away": "RN Camogli",
+          "date": "21 novembre 2026",
+          "time": "18:00",
+          "venue": "Sturla, Genova",
+          "homeScore": 11,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Camogli",
+          "away": "RN Savona",
+          "date": "22 novembre 2026",
+          "time": "15:00",
+          "venue": "Sturla, Genova",
+          "homeScore": 10,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Sportiva Sturla",
+          "away": "RN Savona",
+          "date": "22 novembre 2026",
+          "time": "16:00",
+          "venue": "Sturla, Genova",
+          "homeScore": 30,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "GE Nervi",
+          "away": "RN Savona",
+          "date": "22 novembre 2026",
+          "time": "17:00",
+          "venue": "Sturla, Genova",
+          "homeScore": 9,
+          "awayScore": 16,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-15-girone-4": {
+      "id": "lig-gug-15-girone-4",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+4",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Arenzano",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 28,
+          "goalsAgainst": 9,
+          "goalDifference": 19,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Chiavari Nuoto",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 22,
+          "goalsAgainst": 15,
+          "goalDifference": 7,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sori Pool Beach",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 13,
+          "goalsAgainst": 39,
+          "goalDifference": -26,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Arenzano",
+          "away": "Chiavari Nuoto",
+          "date": "22 novembre 2026",
+          "time": "09:00",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 8,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Chiavari Nuoto",
+          "away": "Sori Pool Beach",
+          "date": "22 novembre 2026",
+          "time": "10:15",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 19,
+          "awayScore": 7,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "RN Arenzano",
+          "away": "Sori Pool Beach",
+          "date": "22 novembre 2026",
+          "time": "11:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 20,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-15-girone-5": {
+      "id": "lig-gug-15-girone-5",
+      "region": "Liguria",
+      "category": "u12-x",
+      "title": "Esordienti 1a fase",
+      "phase": "",
+      "group": "Girone 5",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=15&fase_filtro=Girone+5",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Us. L. Locatelli",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 35,
+          "goalsAgainst": 12,
+          "goalDifference": 23,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Gs Aragno",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 25,
+          "goalsAgainst": 26,
+          "goalDifference": -1,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sg Andrea Doria",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 14,
+          "goalsAgainst": 36,
+          "goalDifference": -22,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "GS Aragno",
+          "away": "SG Andrea Doria",
+          "date": "22 novembre 2026",
+          "time": "17:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 16,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "GS Aragno",
+          "away": "US. L. Locatelli",
+          "date": "23 novembre 2026",
+          "time": "21:15",
+          "venue": "Sturla, Genova",
+          "homeScore": 9,
+          "awayScore": 15,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "SG Andrea Doria",
+          "away": "US. L. Locatelli",
+          "date": "28 novembre 2026",
+          "time": "14:30",
+          "venue": "Sciorba, Genova",
+          "homeScore": 3,
+          "awayScore": 20,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-9-unico": {
+      "id": "lig-gug-9-unico",
+      "region": "Liguria",
+      "category": "u18-m",
+      "title": "Juniores A Spareggio",
+      "phase": "",
+      "group": "",
+      "sourceUrl": "https://www.gugliguria.it/jun-maschile-spar?view=campionato&id=9",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [],
+      "fixtures": [
+        {
+          "round": "Gara 1",
+          "home": "GS Aragno",
+          "away": "US. L. Locatelli",
+          "date": "17 ottobre 2026",
+          "time": "17:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 14,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Gara 1",
+          "home": "GS Aragno",
+          "away": "Dream Sport",
+          "date": "21 ottobre 2026",
+          "time": "20:45",
+          "venue": "I Delfini, Genova",
+          "homeScore": 11,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-6-girone-1": {
+      "id": "lig-gug-6-girone-1",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sc Quinto",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 65,
+          "goalsAgainst": 15,
+          "goalDifference": 50,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Savona",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 47,
+          "goalsAgainst": 32,
+          "goalDifference": 15,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Venere Azzurra",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 13,
+          "goalsAgainst": 78,
+          "goalDifference": -65,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Savona",
+          "away": "SC Quinto",
+          "date": "24 ottobre 2026",
+          "time": "18:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 11,
+          "awayScore": 23,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Savona",
+          "away": "Venere Azzurra",
+          "date": "25 ottobre 2026",
+          "time": "13:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 36,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Venere Azzurra",
+          "away": "SC Quinto",
+          "date": "25 ottobre 2026",
+          "time": "15:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 4,
+          "awayScore": 42,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-6-girone-2": {
+      "id": "lig-gug-6-girone-2",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Camogli",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 47,
+          "goalsAgainst": 14,
+          "goalDifference": 33,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Bogliasco 1951",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 17,
+          "goalsAgainst": 37,
+          "goalDifference": -20,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lerici Sport",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 18,
+          "goalsAgainst": 31,
+          "goalDifference": -13,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Lerici Sport",
+          "away": "Bogliasco 1951",
+          "date": "25 ottobre 2026",
+          "time": "13:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": 10,
+          "awayScore": 11,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Lerici Sport",
+          "away": "RN Camogli",
+          "date": "25 ottobre 2026",
+          "time": "15:00",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": 8,
+          "awayScore": 20,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Camogli",
+          "away": "Bogliasco 1951",
+          "date": "25 ottobre 2026",
+          "time": "16:30",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": 27,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-6-girone-3": {
+      "id": "lig-gug-6-girone-3",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Chiavari Nuoto",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 39,
+          "goalsAgainst": 24,
+          "goalDifference": 15,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sg Andrea Doria",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 26,
+          "goalsAgainst": 25,
+          "goalDifference": 1,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Us. L. Locatelli",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 18,
+          "goalsAgainst": 34,
+          "goalDifference": -16,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Chiavari Nuoto",
+          "away": "US. L. Locatelli",
+          "date": "25 ottobre 2026",
+          "time": "14:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 22,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "SG Andrea Doria",
+          "away": "US. L. Locatelli",
+          "date": "25 ottobre 2026",
+          "time": "16:00",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 12,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Chiavari Nuoto",
+          "away": "SG Andrea Doria",
+          "date": "25 ottobre 2026",
+          "time": "17:30",
+          "venue": "M. Ravera, Chiavari (GE)",
+          "homeScore": 17,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-6-girone-4": {
+      "id": "lig-gug-6-girone-4",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+4",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Sori",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 76,
+          "goalsAgainst": 4,
+          "goalDifference": 72,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Imperia",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 17,
+          "goalsAgainst": 36,
+          "goalDifference": -19,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Gs Aragno",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 6,
+          "goalsAgainst": 59,
+          "goalDifference": -53,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Imperia",
+          "away": "RN Sori",
+          "date": "25 ottobre 2026",
+          "time": "10:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 2,
+          "awayScore": 32,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "GS Aragno",
+          "away": "RN Imperia",
+          "date": "25 ottobre 2026",
+          "time": "11:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 4,
+          "awayScore": 15,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "GS Aragno",
+          "away": "RN Sori",
+          "date": "25 ottobre 2026",
+          "time": "13:00",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 2,
+          "awayScore": 44,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-6-girone-5": {
+      "id": "lig-gug-6-girone-5",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 5",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+5",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Pro Recco Waterpolo",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 76,
+          "goalsAgainst": 12,
+          "goalDifference": 64,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Arenzano",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 43,
+          "goalsAgainst": 28,
+          "goalDifference": 15,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "San Giorgio Wp",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 3,
+          "goalsAgainst": 82,
+          "goalDifference": -79,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Pro Recco Waterpolo",
+          "away": "RN Arenzano",
+          "date": "25 ottobre 2026",
+          "time": "09:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 27,
+          "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "San Giorgio WP",
+          "away": "Pro Recco Waterpolo",
+          "date": "25 ottobre 2026",
+          "time": "11:00",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 2,
+          "awayScore": 49,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Arenzano",
+          "away": "San Giorgio WP",
+          "date": "25 ottobre 2026",
+          "time": "12:45",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 33,
+          "awayScore": 1,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-6-girone-6": {
+      "id": "lig-gug-6-girone-6",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili - 1a Fase",
+      "phase": "",
+      "group": "Girone 6",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=6&fase_filtro=Girone+6",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Lavagna 90",
+          "points": 9,
+          "played": 3,
+          "goalsFor": 54,
+          "goalsAgainst": 24,
+          "goalDifference": 30,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sc Quinto B",
+          "points": 6,
+          "played": 3,
+          "goalsFor": 46,
+          "goalsAgainst": 41,
+          "goalDifference": 5,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Sori B",
+          "points": 3,
+          "played": 3,
+          "goalsFor": 40,
+          "goalsAgainst": 42,
+          "goalDifference": -2,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Doria N. Loano",
+          "points": 0,
+          "played": 3,
+          "goalsFor": 21,
+          "goalsAgainst": 54,
+          "goalDifference": -33,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Doria N. Loano",
+          "away": "RN Sori B",
+          "date": "25 ottobre 2026",
+          "time": "11:30",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 7,
+          "awayScore": 15,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 1",
+          "home": "Lavagna 90",
+          "away": "SC Quinto B",
+          "date": "25 ottobre 2026",
+          "time": "13:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 17,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Lavagna 90",
+          "away": "Doria N. Loano",
+          "date": "25 ottobre 2026",
+          "time": "14:30",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 18,
+          "awayScore": 5,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "SC Quinto B",
+          "away": "RN Sori B",
+          "date": "25 ottobre 2026",
+          "time": "16:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 16,
+          "awayScore": 15,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Doria N. Loano",
+          "away": "SC Quinto B",
+          "date": "25 ottobre 2026",
+          "time": "17:30",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 9,
+          "awayScore": 21,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Sori B",
+          "away": "Lavagna 90",
+          "date": "25 ottobre 2026",
+          "time": "19:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 10,
+          "awayScore": 19,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-12-girone-1": {
+      "id": "lig-gug-12-girone-1",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 1",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+1",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Pro Recco Waterpolo",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 27,
+          "goalsAgainst": 18,
+          "goalDifference": 9,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Camogli A",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 26,
+          "goalsAgainst": 16,
+          "goalDifference": 10,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Gs Aragno",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 11,
+          "goalsAgainst": 30,
+          "goalDifference": -19,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Camogli A",
+          "away": "Pro Recco Waterpolo",
+          "date": "14 novembre 2026",
+          "time": "14:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 10,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Pro Recco Waterpolo",
+          "away": "GS Aragno",
+          "date": "14 novembre 2026",
+          "time": "15:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 14,
+          "awayScore": 8,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "GS Aragno",
+          "away": "RN Camogli A",
+          "date": "14 novembre 2026",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 3,
+          "awayScore": 16,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-12-girone-2": {
+      "id": "lig-gug-12-girone-2",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 2",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+2",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Bogliasco 1951 F",
+          "points": 4,
+          "played": 2,
+          "goalsFor": 61,
+          "goalsAgainst": 15,
+          "goalDifference": 46,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sc Quinto A",
+          "points": 1,
+          "played": 1,
+          "goalsFor": 14,
+          "goalsAgainst": 14,
+          "goalDifference": 0,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Lerici Sport",
+          "points": 0,
+          "played": 1,
+          "goalsFor": 1,
+          "goalsAgainst": 47,
+          "goalDifference": -46,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Lerici Sport",
+          "away": "SC Quinto A",
+          "date": "15 novembre 2026",
+          "time": "16:00",
+          "venue": "Cicci Rolla, Lerici (SP)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "In programma"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Lerici Sport",
+          "away": "Bogliasco 1951 F",
+          "date": "22 novembre 2026",
+          "time": "18:15",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 1,
+          "awayScore": 47,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Bogliasco 1951 F",
+          "away": "SC Quinto A",
+          "date": "21 novembre 2026",
+          "time": "19:30",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 14,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-12-girone-3": {
+      "id": "lig-gug-12-girone-3",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 3",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+3",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sori Pool Beach F",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 38,
+          "goalsAgainst": 4,
+          "goalDifference": 34,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Camogli B",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 13,
+          "goalsAgainst": 31,
+          "goalDifference": -18,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rapallo Nuoto",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 11,
+          "goalsAgainst": 27,
+          "goalDifference": -16,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Sori Pool Beach F",
+          "away": "Rapallo Nuoto",
+          "date": "14 novembre 2026",
+          "time": "14:30",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 15,
+          "awayScore": 3,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Rapallo Nuoto",
+          "away": "RN Camogli B",
+          "date": "14 novembre 2026",
+          "time": "15:45",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 8,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Camogli B",
+          "away": "Sori Pool Beach F",
+          "date": "14 novembre 2026",
+          "time": "20:00",
+          "venue": "Comunale, Rapallo (GE)",
+          "homeScore": 1,
+          "awayScore": 23,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-12-girone-4": {
+      "id": "lig-gug-12-girone-4",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 4",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+4",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Sori A",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 68,
+          "goalsAgainst": 2,
+          "goalDifference": 66,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sg Andrea Doria",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 14,
+          "goalsAgainst": 50,
+          "goalDifference": -36,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sori Pool Beach F 2",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 12,
+          "goalsAgainst": 42,
+          "goalDifference": -30,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "SG Andrea Doria",
+          "away": "RN Sori A",
+          "date": "15 novembre 2026",
+          "time": "16:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 0,
+          "awayScore": 40,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Sori Pool Beach F 2",
+          "away": "SG Andrea Doria",
+          "date": "15 novembre 2026",
+          "time": "17:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 10,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Sori Pool Beach F 2",
+          "away": "RN Sori A",
+          "date": "15 novembre 2026",
+          "time": "18:30",
+          "venue": "Comunale, Sori (GE)",
+          "homeScore": 2,
+          "awayScore": 28,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-12-girone-5": {
+      "id": "lig-gug-12-girone-5",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 5",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+5",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Lavagna 90",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 54,
+          "goalsAgainst": 13,
+          "goalDifference": 41,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Us. L. Locatelli",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 57,
+          "goalsAgainst": 21,
+          "goalDifference": 36,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Venere Azzurra",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 7,
+          "goalsAgainst": 84,
+          "goalDifference": -77,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Lavagna 90",
+          "away": "Venere Azzurra",
+          "date": "15 novembre 2026",
+          "time": "13:00",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 39,
+          "awayScore": 1,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "US. L. Locatelli",
+          "away": "Venere Azzurra",
+          "date": "15 novembre 2026",
+          "time": "14:15",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 45,
+          "awayScore": 6,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Lavagna 90",
+          "away": "US. L. Locatelli",
+          "date": "15 novembre 2026",
+          "time": "15:30",
+          "venue": "Comunale, Lavagna (GE)",
+          "homeScore": 15,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-12-girone-6": {
+      "id": "lig-gug-12-girone-6",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 6",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+6",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Sc Quinto B",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 36,
+          "goalsAgainst": 25,
+          "goalDifference": 11,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Savona",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 26,
+          "goalsAgainst": 26,
+          "goalDifference": 0,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Cn Sestri",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 21,
+          "goalsAgainst": 32,
+          "goalDifference": -11,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "RN Savona",
+          "away": "SC Quinto B",
+          "date": "15 novembre 2026",
+          "time": "14:00",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 12,
+          "awayScore": 18,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "SC Quinto B",
+          "away": "CN Sestri",
+          "date": "15 novembre 2026",
+          "time": "15:15",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 18,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "CN Sestri",
+          "away": "RN Savona",
+          "date": "15 novembre 2026",
+          "time": "16:30",
+          "venue": "C. Zanelli, Savona",
+          "homeScore": 8,
+          "awayScore": 14,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-12-girone-7": {
+      "id": "lig-gug-12-girone-7",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 7",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+7",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Rn Arenzano",
+          "points": 4,
+          "played": 2,
+          "goalsFor": 18,
+          "goalsAgainst": 14,
+          "goalDifference": 4,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Crocera Stadium",
+          "points": 2,
+          "played": 2,
+          "goalsFor": 22,
+          "goalsAgainst": 22,
+          "goalDifference": 0,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Rn Sori B",
+          "points": 1,
+          "played": 2,
+          "goalsFor": 18,
+          "goalsAgainst": 22,
+          "goalDifference": -4,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Crocera Stadium",
+          "away": "RN Arenzano",
+          "date": "15 novembre 2026",
+          "time": "09:00",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 9,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "RN Sori B",
+          "away": "Crocera Stadium",
+          "date": "15 novembre 2026",
+          "time": "10:15",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 13,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "RN Arenzano",
+          "away": "RN Sori B",
+          "date": "15 novembre 2026",
+          "time": "11:30",
+          "venue": "Comunale, Arenzano (GE)",
+          "homeScore": 9,
+          "awayScore": 5,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    },
+    "lig-gug-12-girone-8": {
+      "id": "lig-gug-12-girone-8",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 1a Fase",
+      "phase": "",
+      "group": "Girone 8",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=12&fase_filtro=Girone+8",
+      "informational": true,
+      "partialStandings": true,
+      "season": "2026/27",
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "standings": [
+        {
+          "name": "Doria N. Loano",
+          "points": 6,
+          "played": 2,
+          "goalsFor": 27,
+          "goalsAgainst": 21,
+          "goalDifference": 6,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Chiavari Nuoto",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 24,
+          "goalsAgainst": 24,
+          "goalDifference": 0,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        },
+        {
+          "name": "Sportiva Sturla",
+          "points": 0,
+          "played": 2,
+          "goalsFor": 17,
+          "goalsAgainst": 23,
+          "goalDifference": -6,
+          "won": null,
+          "drawn": null,
+          "lost": null
+        }
+      ],
+      "fixtures": [
+        {
+          "round": "Turno 1",
+          "home": "Doria N. Loano",
+          "away": "Chiavari Nuoto",
+          "date": "15 novembre 2026",
+          "time": "15:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 15,
+          "awayScore": 13,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 2",
+          "home": "Chiavari Nuoto",
+          "away": "Sportiva Sturla",
+          "date": "15 novembre 2026",
+          "time": "16:30",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 11,
+          "awayScore": 9,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Sportiva Sturla",
+          "away": "Doria N. Loano",
+          "date": "15 novembre 2026",
+          "time": "18:00",
+          "venue": "Comunale, Loano (SV)",
+          "homeScore": 8,
+          "awayScore": 12,
+          "status": "Risultato pubblicato GUG"
+        }
+      ]
+    }
+  },
+  "attempts": {
+    "lig-juniores-18": {
+      "ok": true
+    },
+    "lig-gug-23-unico": {
+      "ok": false,
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "error": "Colonne classifica"
+    },
+    "lig-gug-20-unico": {
+      "ok": false,
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "error": "Colonne classifica"
+    },
+    "lig-gug-14-unico": {
+      "ok": false,
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "error": "Colonne classifica"
+    },
+    "lig-gug-11-girone-bro": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-11-girone-o": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-11-girone-oo": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-11-girone-ooo": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-21-unico": {
+      "ok": false,
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "error": "Colonne classifica"
+    },
+    "lig-gug-17-unico": {
+      "ok": false,
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "error": "Colonne classifica"
+    },
+    "lig-gug-27-unico": {
+      "ok": false,
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "error": "Colonne classifica"
+    },
+    "lig-gug-19-girone-bro": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-19-girone-o": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-19-girone-oo": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-19-girone-ooo": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-19-girone-oooo": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-22-girone-bro": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-22-girone-o": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-22-girone-oo": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-22-girone-ooo": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-25-unico": {
+      "ok": false,
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "error": "Colonne classifica"
+    },
+    "lig-gug-24-girone-1": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-24-girone-2": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-24-girone-3": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-10-girone-1": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-10-girone-2": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-10-girone-3": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-10-girone-4": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-15-girone-1": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-15-girone-2": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-15-girone-3": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-15-girone-4": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-15-girone-5": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-9-unico": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-8-unico": {
+      "ok": false,
+      "checkedAt": "2026-12-29T14:12:04.675Z",
+      "error": "Colonne classifica"
+    },
+    "lig-gug-6-girone-1": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-6-girone-2": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-6-girone-3": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-6-girone-4": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-6-girone-5": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-6-girone-6": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-12-girone-1": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-12-girone-2": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-12-girone-3": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-12-girone-4": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-12-girone-5": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-12-girone-6": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-12-girone-7": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    },
+    "lig-gug-12-girone-8": {
+      "ok": true,
+      "checkedAt": "2026-12-29T14:12:04.675Z"
+    }
+  }
+}
