@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-28T11:29:36.574Z",
+  "checkedAt": "2026-12-29T00:16:03.163Z",
   "catalog": [
     {
       "id": "laz-cadetti-141",
@@ -73,10 +73,7 @@
       "title": "Juniores A - gir 3",
       "phase": "",
       "group": "",
-      "sourceUrl": "https://www.finlazio.it/pn-juniores/",
-      "sharedRegions": [
-        "Abruzzo"
-      ]
+      "sourceUrl": "https://www.finlazio.it/pn-juniores/"
     },
     {
       "id": "laz-juniores-64",
@@ -112,10 +109,7 @@
       "title": "Juniores A prelim. gir 12 - Laz",
       "phase": "",
       "group": "",
-      "sourceUrl": "https://www.finlazio.it/pn-juniores/",
-      "sharedRegions": [
-        "Abruzzo"
-      ]
+      "sourceUrl": "https://www.finlazio.it/pn-juniores/"
     },
     {
       "id": "laz-allievi-103",
@@ -358,10 +352,7 @@
       "title": "B Fem.le - C.R. Lazio gir 4",
       "phase": "",
       "group": "",
-      "sourceUrl": "https://www.finlazio.it/reg-li-senior/",
-      "sharedRegions": [
-        "Campania"
-      ]
+      "sourceUrl": "https://www.finlazio.it/reg-li-senior/"
     },
     {
       "id": "laz-senior-27",
@@ -370,11 +361,7 @@
       "title": "C Mas.le - C.R. Lazio gir 5",
       "phase": "",
       "group": "",
-      "sourceUrl": "https://www.finlazio.it/reg-li-senior/",
-      "sharedRegions": [
-        "Abruzzo",
-        "Marche"
-      ]
+      "sourceUrl": "https://www.finlazio.it/reg-li-senior/"
     }
   ],
   "groups": {
@@ -387,7 +374,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-cadetti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T11:29:36.574Z",
+      "checkedAt": "2026-12-29T00:15:19.061Z",
       "standings": [
         {
           "name": "Villa Aurelia SC",
@@ -958,7 +945,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T11:29:36.574Z",
+      "checkedAt": "2026-12-29T00:15:23.386Z",
       "standings": [
         {
           "name": "Team Centro Italia",
@@ -4215,7 +4202,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T11:29:36.574Z",
+      "checkedAt": "2026-12-29T00:15:32.283Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -6800,7 +6787,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T11:29:36.574Z",
+      "checkedAt": "2026-12-29T00:15:43.449Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -8406,7 +8393,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-esordienti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T11:29:36.574Z",
+      "checkedAt": "2026-12-29T00:15:54.481Z",
       "standings": [
         {
           "name": "Olympic Roma",
@@ -9625,7 +9612,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/reg-li-senior/",
       "season": "2026/27",
-      "checkedAt": "2026-12-28T11:29:36.574Z",
+      "checkedAt": "2026-12-29T00:16:02.149Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -10026,10 +10013,7 @@
           "status": "Da disputare / esito non pubblicato"
         }
       ],
-      "standingsWarning": false,
-      "sharedRegions": [
-        "Campania"
-      ]
+      "standingsWarning": false
     },
     "laz-senior-27": {
       "id": "laz-senior-27",
@@ -11157,121 +11141,121 @@
       "ok": true
     },
     "laz-cadetti-142": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-102": {
       "ok": true
     },
     "laz-juniores-143": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-144": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-145": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-146": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-21": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-64": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-65": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-66": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-67": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-103": {
       "ok": true
     },
     "laz-allievi-105": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-106": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-107": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-108": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-134": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-135": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-136": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-634": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-635": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-637": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-104": {
       "ok": true
     },
     "laz-ragazzi-112": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-113": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-114": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-115": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-116": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-117": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-118": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-119": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-120": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-121": {
-      "ok": true
+      "ok": false
     },
     "laz-esordienti-126": {
       "ok": true
     },
     "laz-esordienti-127": {
-      "ok": true
+      "ok": false
     },
     "laz-esordienti-128": {
-      "ok": true
+      "ok": false
     },
     "laz-esordienti-129": {
-      "ok": true
+      "ok": false
     },
     "laz-senior-34": {
       "ok": true
     },
     "laz-senior-27": {
-      "ok": true
+      "ok": false
     }
   },
   "sections": {
