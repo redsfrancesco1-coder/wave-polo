@@ -23,7 +23,7 @@ jobs:
       - name: Copia iniziale dei dati verificati
         run: |
           mkdir -p public/data
-          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json; do
+          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json fin-sicilia.json fin-toscana.json fin-sardegna.json; do
             if [ ! -s "public/data/$f" ]; then
               if curl --fail --silent --show-error --location --max-time 30 "https://wave-polo-anteprima-352.juicycabin.chatgpt.site/data/$f" -o "public/data/$f.tmp"; then
                 if node -e 'JSON.parse(require("fs").readFileSync(process.argv[1]))' "public/data/$f.tmp"; then mv "public/data/$f.tmp" "public/data/$f"; fi
@@ -102,11 +102,71 @@ jobs:
           data.checkedAt=stamp;fs.writeFileSync(path+'.tmp',JSON.stringify(data,null,2));fs.renameSync(path+'.tmp',path);console.log('Veneto: '+ok+'/'+data.catalog.length+' verificati');
           JS
         continue-on-error: true
+      - name: Sicilia - calendari e classifiche ufficiali
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import {loadBuffer} from 'cheerio';
+          const clean=s=>String(s??'').replace(/\s+/g,' ').trim(), check=(v,m)=>{if(!v)throw Error(m)};
+          const key=f=>[f.round,f.home,f.away].map(clean).join('|');
+          const path='public/data/fin-sicilia.json',d=JSON.parse(fs.readFileSync(path)),stamp=new Date().toISOString();let ok=0;
+          check(d.season==='2026/27','stagione iniziale');
+          for(const m of d.catalog){try{
+            check(m.sourceUrl==='https://www.finsicilia.it/pallanuoto/campionato/'+m.id.slice(4)&&/^sic-\d+$/.test(m.id),'fonte inattesa');
+            const res=await fetch(m.sourceUrl,{signal:AbortSignal.timeout(20000)});check(res.ok,'HTTP '+res.status);
+            const $=loadBuffer(Buffer.from(await res.arrayBuffer()));check(/stagione\s*2026\/27/i.test($('main').text())&&clean($('h1').text()).startsWith(clean(m.title)),'stagione o titolo non riconosciuto');
+            const standings=[],fixtures=[];const table=$('table.clstab');
+            if(table.length){check(table.length===1&&table.find('tr').first().find('th').toArray().map(e=>clean($(e).text())).join('|')==='|Squadra|Pt|G|V|N|P|GF|GS|DR','intestazione classifica');
+              for(const tr of table.find('tr').slice(1).toArray()){const a=$(tr).children('td').toArray().map(e=>clean($(e).text()));check(a.length===10&&a[1]&&a.slice(2).every(s=>/^[+-]?\d+$/.test(s)),'riga classifica');let [points,played,won,drawn,lost,goalsFor,goalsAgainst,goalDifference]=a.slice(2).map(Number);check(played===won+drawn+lost&&goalsFor-goalsAgainst===goalDifference&&[played,won,drawn,lost,goalsFor,goalsAgainst].every(n=>n>=0),'statistiche incoerenti');standings.push({name:a[1],points,played,won,drawn,lost,goalsFor,goalsAgainst,goalDifference});}}
+            const months=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+            for(const sess of $('.sess').toArray()){const round=clean($(sess).find('.sh b').text()),raw=clean($(sess).find('.gdate').text());let date='';const dm=raw.match(/^(\d{1,2})\s+(\w+)\s+(202[67])$/i);if(dm){let mo=months.indexOf(dm[2].toLowerCase())+1;check(mo>0,'mese');date=dm[1].padStart(2,'0')+'/'+String(mo).padStart(2,'0')+'/'+dm[3];}else check(!raw||!/20\d\d/.test(raw),'data non riconosciuta');
+              for(const p of $(sess).find('.pnm').toArray()){const teams=$(p).children('.sq').toArray().map(e=>{const x=$(e).clone();x.find('.mg').remove();return clean(x.text())});check(teams.length===2&&teams[0]&&teams[1]&&round,'partita incompleta');const value=clean($(p).find('.sc').text()),sc=value.match(/^(\d+)\s*[-–—:]\s*(\d+)$/),time=/^\d{1,2}:\d{2}$/.test(value)?value:'';check(sc||time||!value||/^[-–—]$|rinviat|annullat|da definire/i.test(value),'esito non riconosciuto '+value);fixtures.push({round,home:teams[0],away:teams[1],date,time,venue:clean($(p).find('.prt').text()),homeScore:sc?Number(sc[1]):null,awayScore:sc?Number(sc[2]):null,status:sc?'Risultato pubblicato':time?'In programma':value||'Data da definire'});}}
+            const old=d.groups[m.id],byKey=new Map(fixtures.map(f=>[key(f),f]));check(old&&fixtures.length>=old.fixtures.length&&standings.length>=old.standings.length&&byKey.size===fixtures.length,'dati incompleti');check(old.fixtures.every(f=>{let n=byKey.get(key(f));return n&&(f.homeScore==null||n.homeScore!=null)}),'partite o risultati mancanti');check(old.standings.every(r=>standings.some(n=>clean(n.name)===clean(r.name)&&n.played>=r.played)),'classifica arretrata');
+            d.groups[m.id]={...old,checkedAt:stamp,fixtures,standings};d.attempts[m.id]={ok:true,checkedAt:stamp};ok++;console.log(m.id,'OK',fixtures.length,standings.length);
+          }catch(e){d.attempts[m.id]={ok:false,checkedAt:stamp,error:e.message};console.warn(m.id,e.message)}await new Promise(r=>setTimeout(r,350));}
+          check(ok>0,'Nessun girone Sicilia verificato');d.checkedAt=stamp;fs.writeFileSync(path+'.tmp',JSON.stringify(d,null,2));fs.renameSync(path+'.tmp',path);console.log('Sicilia: '+ok+'/'+d.catalog.length+' verificati');
+          JS
+        continue-on-error: true
+      - name: Toscana e Sardegna - risultati FIN
+        run: |
+          npm install --prefix "$RUNNER_TEMP/wave-lazio" --no-save --package-lock=false playwright@1.56.1
+          WAVE_PLAYWRIGHT_PATH="$RUNNER_TEMP/wave-lazio" node --input-type=module <<'JS'
+          import fs from 'node:fs';import {createRequire} from 'node:module';import {join} from 'node:path';
+          const {chromium}=createRequire(join(process.env.WAVE_PLAYWRIGHT_PATH,'package.json'))('playwright');
+          const check=(v,m)=>{if(!v)throw Error(m)},clean=s=>String(s??'').replace(/\s+/g,' ').trim(), key=f=>[f.round,f.home,f.away].map(clean).join('|');
+          const browser=await chromium.launch({channel:'chrome',headless:true}),stamp=new Date().toISOString();
+          try{for(const region of ['toscana','sardegna']){const path='public/data/fin-'+region+'.json',d=JSON.parse(fs.readFileSync(path));check(d.season==='2026/27','stagione iniziale');let ok=0,target=0;
+            for(const m of d.catalog){if(m.id==='tos-junb-boll')continue;target++;const page=await browser.newPage({locale:'it-IT'});try{
+              const url=region==='sardegna'?'https://ac.1x2db.it/framer/finlazio-rs/frame.html':m.sourceUrl;check(/^https:\/\/ac\.1x2db\.it\/framer\/(fintos-[\w-]+|finlazio-rs)\/frame\.html$/.test(url),'fonte inattesa');
+              await page.goto(url,{waitUntil:'domcontentloaded',timeout:30000});await page.locator('#selectedChampionship').waitFor({state:'attached',timeout:15000});
+              const title=m.id==='tos-bf-3'?'B Fem.le gir 3 - C.R. Toscana':m.title;const id=m.id.split('-').pop();
+              if(clean(await page.locator('#selectedChampionship').textContent())!==clean(title)){const choice=page.locator('#groupInclude li[id="'+id+'"] a');if(!await page.locator('#groupInclude').isVisible())await page.getByText('Seleziona Campionato',{exact:true}).click({timeout:8000});check(clean(await choice.textContent({timeout:8000}))===clean(title),'titolo diverso');await choice.click({timeout:8000});}
+              await page.waitForFunction(t=>document.querySelector('#selectedChampionship')?.textContent.trim()===t&&!!document.querySelector('#calendario table.matchtable'),title,{timeout:15000});
+              const raw=await page.evaluate(()=>{const t=e=>e?.textContent?.trim()??'',tbl=document.querySelector('table.standingstable');return {headers:tbl?[...tbl.querySelectorAll('tr:first-child th')].map(t):[],ranks:tbl?[...tbl.querySelectorAll('tr')].slice(1).map(r=>[...r.querySelectorAll('td')].map(t)).filter(r=>r.length):[],matches:[...document.querySelectorAll('#calendario table.matchtable tr')].slice(1).map(r=>({round:t(r.querySelector('.match-head-day')),teams:t(r.querySelector('.match strong')),detail:t(r.querySelector('.match_datelocation')),score:t(r.querySelector('td.score'))}))}});
+              const standings=[],fixtures=[];if(raw.headers.length){check(raw.headers.map(s=>clean(s).toLowerCase()).join('|')==='pos|squadra|pti|v|p|n|g|gf|gs|dr','colonne classifica');for(const a of raw.ranks){if(a.length===1)continue;check(a.length===10&&a[1]&&a.slice(2).every(s=>/^[+-]?\d+$/.test(clean(s))),'riga classifica');let [points,won,lost,drawn,played,goalsFor,goalsAgainst,goalDifference]=a.slice(2).map(Number);check(played===won+drawn+lost&&goalsFor-goalsAgainst===goalDifference&&[played,won,drawn,lost,goalsFor,goalsAgainst].every(n=>n>=0),'statistiche incoerenti');standings.push({name:clean(a[1]),points,played,won,drawn,lost,goalsFor,goalsAgainst,goalDifference});}}
+              let round='';for(const r of raw.matches){if(r.round){round=clean(r.round);continue}if(!clean(r.teams)||/\bripos[ao]\b|turno di riposo/i.test(r.teams))continue;const teams=clean(r.teams).split(/\s+[-–—]\s+/),sc=clean(r.score).match(/^(\d+)\s*[-–:]\s*(\d+)$/);check(teams.length===2&&round,'squadre non riconosciute');let date='',time='',venue=clean(r.detail);const dm=venue.match(/^(\d{1,2}\s+[a-zà]+\s+202[67])(?:\s+(\d{1,2}:\d{2}))?(?:\s*-\s*(.*))?$/i);if(dm){date=dm[1];time=dm[2]||'';if(time.startsWith('00:'))time='';venue=dm[3]||'';}else check(!/20\d\d/.test(venue),'data non riconosciuta');fixtures.push({round,home:teams[0],away:teams[1],date,time,venue,homeScore:sc?Number(sc[1]):null,awayScore:sc?Number(sc[2]):null,status:sc?'Risultato pubblicato FIN':clean(r.score)||'In programma'});}
+              const old=d.groups[m.id],map=new Map(fixtures.map(f=>[key(f),f]));check(old&&fixtures.length>=old.fixtures.length&&standings.length>=old.standings.length&&map.size===fixtures.length,'dati incompleti');check(old.fixtures.every(f=>{const n=map.get(key(f));return n&&(f.homeScore==null||n.homeScore!=null)}),'partite o risultati mancanti');check(old.standings.every(r=>standings.some(n=>clean(n.name)===clean(r.name)&&n.played>=r.played)),'classifica arretrata');
+              d.groups[m.id]={...old,checkedAt:stamp,fixtures,standings};d.attempts[m.id]={ok:true,checkedAt:stamp};ok++;console.log(m.id,'OK',fixtures.length,standings.length);
+              }catch(e){d.attempts[m.id]={ok:false,checkedAt:stamp,error:e.message};console.warn(m.id,e.message)}finally{await page.close();}}
+            if(ok){d.checkedAt=stamp;fs.writeFileSync(path+'.tmp',JSON.stringify(d,null,2));fs.renameSync(path+'.tmp',path);}console.log(region+': '+ok+'/'+target+' verificati');}}
+          finally{await browser.close()}
+          JS
+        continue-on-error: true
+      - name: Controllo disponibilita fonti regionali
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';import {createHash} from 'node:crypto';import {loadBuffer} from 'cheerio';
+          const sources={Lazio:'https://www.finlazio.it/pallanuoto/',Lombardia:'https://portale.federnuoto.lombardia.it/PN/PN-ElencoCampionati.php?Stagione=2026-2027',Piemonte:'https://www.federnuoto.piemonte.it/finpiemonte/pallanuoto/visualizzazione_class_pn_2.asp?menu=agonismo&read=pallanuoto&stagione=2027','Valle d’Aosta':'https://www.federnuoto.piemonte.it/finpiemonte/pallanuoto/visualizzazione_class_pn_2.asp?menu=agonismo&read=pallanuoto&stagione=2027',Liguria:'https://www.federnuoto.liguria.it/pallanuoto/norme-e-documenti/',Sicilia:'https://www.finsicilia.it/pallanuoto/campionati',Toscana:'https://www.federnuoto.toscana.it/pallanuoto/index_pallanuoto.asp','Emilia-Romagna':'https://www.finemiliaromagna.it/PALLANUOTO/Calendario.aspx',Marche:'https://finmarche.it/category/pallanuoto/risultati-pallanuoto/',Umbria:'https://www.finumbria.it/umbria/index.php',Abruzzo:'https://www.finabruzzo.it/',Basilicata:'https://www.finbasilicata.com/',Calabria:'https://www.fincalabria.com/?view=featured',Veneto:'https://www.finveneto.org/pallanuoto_campionati.php',Puglia:'https://federnuotopuglia.it/fin-puglia/circolari/',Sardegna:'https://www.nuotosardegna.it/',Campania:'https://www.fincampania.net/settore-pallanuoto.asp',Molise:'https://www.finmolise.eu/organigramma-delegazione','Friuli-Venezia Giulia':'https://federnuotofriuliveneziagiulia.it/','Trentino-Alto Adige':'https://fintrentino.it/pagina.asp?pid=647'};
+          const path='public/data/fin-sources-status.json',stamp=new Date().toISOString();let previous={};try{previous=JSON.parse(fs.readFileSync(path)).regions||{}}catch{}const regions={};
+          for(const [region,url] of Object.entries(sources)){try{const res=await fetch(url,{signal:AbortSignal.timeout(12000)});if(!res.ok)throw Error('HTTP '+res.status);const $=loadBuffer(Buffer.from(await res.arrayBuffer()));const links=$('a[href]').toArray().map(e=>({label:$(e).text().replace(/\s+/g,' ').trim(),url:$(e).attr('href')})).filter(x=>/pallanuoto|campionat|calendar|risultat|classific|comunicat|bollettin/i.test(x.label)).map(x=>x.label+'|'+x.url).sort();const hash=createHash('sha256').update(JSON.stringify(links)).digest('hex');regions[region]={url,checkedAt:stamp,ok:true,links:links.length,hash,changedAt:previous[region]?.hash===hash?previous[region].changedAt:stamp};}catch(e){regions[region]={...previous[region],url,checkedAt:stamp,ok:false,error:String(e.message).slice(0,120)};}await new Promise(r=>setTimeout(r,300));}
+          fs.writeFileSync(path+'.tmp',JSON.stringify({schema:1,checkedAt:stamp,regions},null,2));fs.renameSync(path+'.tmp',path);console.log('Fonti raggiungibili: '+Object.values(regions).filter(r=>r.ok).length+'/'+Object.keys(regions).length);
+          JS
+        continue-on-error: true
       - name: Salva i dati separatamente dal sito
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json; do
+          for f in fin-a1-maschile.json fin-national.json fin-regional.json fin-lazio.json fin-veneto.json fin-sicilia.json fin-toscana.json fin-sardegna.json fin-sources-status.json; do
             if [ -s "public/data/$f" ] && node -e 'JSON.parse(require("fs").readFileSync(process.argv[1]))' "public/data/$f"; then
               git add "public/data/$f"
             fi
