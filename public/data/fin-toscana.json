@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-30T06:15:38.420Z",
+  "checkedAt": "2026-12-30T14:16:45.568Z",
   "catalog": [
     {
       "id": "tos-ragazzi-181",
@@ -102,7 +102,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-cat-Ragazzi/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-30T06:15:38.420Z",
+      "checkedAt": "2026-12-30T14:16:45.568Z",
       "standings": [
         {
           "name": "Aquatempra",
@@ -596,7 +596,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-Femminili/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-30T06:15:38.420Z",
+      "checkedAt": "2026-12-30T14:16:45.568Z",
       "standings": [
         {
           "name": "RN Florentia",
@@ -788,7 +788,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-cat-Allievi/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-30T06:15:38.420Z",
+      "checkedAt": "2026-12-30T14:16:45.568Z",
       "standings": [
         {
           "name": "RN Florentia A",
@@ -1033,6 +1033,72 @@
           "homeScore": 29,
           "awayScore": 6,
           "status": "Risultato pubblicato FIN"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "Siena Nuoto",
+          "away": "Esseci Nuoto",
+          "date": "09 gennaio 2027",
+          "time": "18:30",
+          "venue": "Fiammetta, Certaldo (FI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "-"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "Argentario Nuoto",
+          "away": "Livorno Aquatics",
+          "date": "10 gennaio 2027",
+          "time": "11:00",
+          "venue": "I Tre Ragazzi, Porto S. Stefano (GR)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "-"
+        },
+        {
+          "round": "6° Giornata",
+          "home": "RN Florentia A",
+          "away": "Aquatempra",
+          "date": "15 gennaio 2027",
+          "time": "21:15",
+          "venue": "G. Nannini, Firenze",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "-"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "Livorno Aquatics",
+          "away": "Aquatempra",
+          "date": "16 gennaio 2027",
+          "time": "18:45",
+          "venue": "S. Camalich, Livorno",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "-"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "Pol. Olimpia C.V. Elsa",
+          "away": "Argentario Nuoto",
+          "date": "17 gennaio 2027",
+          "time": "14:00",
+          "venue": "Olimpia, Colle V.E.(SI)",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "-"
+        },
+        {
+          "round": "7° Giornata",
+          "home": "RN Florentia A",
+          "away": "Siena Nuoto",
+          "date": "17 gennaio 2027",
+          "time": "16:15",
+          "venue": "G. Nannini, Firenze",
+          "homeScore": null,
+          "awayScore": null,
+          "status": "-"
         }
       ],
       "standingsWarning": false
@@ -3140,39 +3206,39 @@
   "attempts": {
     "tos-ragazzi-181": {
       "ok": true,
-      "checkedAt": "2026-12-30T06:15:38.420Z"
+      "checkedAt": "2026-12-30T14:16:45.568Z"
     },
     "tos-ragazzi-182": {
       "ok": false,
-      "checkedAt": "2026-12-30T06:15:38.420Z",
+      "checkedAt": "2026-12-30T14:16:45.568Z",
       "error": "page.waitForFunction: Timeout 25000ms exceeded."
     },
     "tos-femminili-188": {
       "ok": true,
-      "checkedAt": "2026-12-30T06:15:38.420Z"
+      "checkedAt": "2026-12-30T14:16:45.568Z"
     },
     "tos-allievi-176": {
       "ok": true,
-      "checkedAt": "2026-12-30T06:15:38.420Z"
+      "checkedAt": "2026-12-30T14:16:45.568Z"
     },
     "tos-femminili-189": {
       "ok": false,
-      "checkedAt": "2026-12-30T06:15:38.420Z",
+      "checkedAt": "2026-12-30T14:16:45.568Z",
       "error": "page.waitForFunction: Timeout 25000ms exceeded."
     },
     "tos-allievi-177": {
       "ok": false,
-      "checkedAt": "2026-12-30T06:15:38.420Z",
+      "checkedAt": "2026-12-30T14:16:45.568Z",
       "error": "page.waitForFunction: Timeout 25000ms exceeded."
     },
     "tos-senior-4": {
       "ok": false,
-      "checkedAt": "2026-12-30T06:15:38.420Z",
+      "checkedAt": "2026-12-30T14:16:45.568Z",
       "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Seleziona Campionato', exact: true })\n"
     },
     "tos-bf-3": {
       "ok": false,
-      "checkedAt": "2026-12-30T06:15:38.420Z",
+      "checkedAt": "2026-12-30T14:16:45.568Z",
       "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Seleziona Campionato', exact: true })\n"
     },
     "tos-junb-boll": {

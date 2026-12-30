@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-30T06:15:05.762Z",
+  "checkedAt": "2026-12-30T14:16:20.362Z",
   "catalog": [
     {
       "id": "laz-cadetti-141",
@@ -374,7 +374,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-cadetti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-30T06:14:26.903Z",
+      "checkedAt": "2026-12-30T14:15:36.982Z",
       "standings": [
         {
           "name": "Villa Aurelia SC",
@@ -945,7 +945,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-30T06:14:31.105Z",
+      "checkedAt": "2026-12-30T14:15:41.183Z",
       "standings": [
         {
           "name": "Team Centro Italia",
@@ -4196,7 +4196,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-30T06:14:40.204Z",
+      "checkedAt": "2026-12-30T14:15:51.964Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -6781,7 +6781,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-30T06:14:49.717Z",
+      "checkedAt": "2026-12-30T14:16:01.579Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -8387,7 +8387,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-esordienti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-30T06:14:59.268Z",
+      "checkedAt": "2026-12-30T14:16:12.462Z",
       "standings": [
         {
           "name": "Olympic Roma",
@@ -9606,7 +9606,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/reg-li-senior/",
       "season": "2026/27",
-      "checkedAt": "2026-12-30T06:15:04.650Z",
+      "checkedAt": "2026-12-30T14:16:19.330Z",
       "standings": [
         {
           "name": "Aquademia",
