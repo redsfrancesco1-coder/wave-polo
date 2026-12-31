@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-31T14:29:40.253Z",
+  "checkedAt": "2026-12-31T21:27:15.040Z",
   "catalog": [
     {
       "id": "sic-757",
@@ -95,7 +95,7 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/757",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:40.253Z",
+      "checkedAt": "2026-12-31T21:27:15.040Z",
       "standings": [
         {
           "name": "TELIMAR",
@@ -288,7 +288,7 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/765",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:40.253Z",
+      "checkedAt": "2026-12-31T21:27:15.040Z",
       "standings": [
         {
           "name": "L'EKIPE ORIZZONTE",
@@ -547,7 +547,7 @@
       "group": "Girone B",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/766",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:40.253Z",
+      "checkedAt": "2026-12-31T21:27:15.040Z",
       "standings": [
         {
           "name": "CUS PALERMO",
@@ -652,7 +652,7 @@
       "group": "",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/755",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:40.253Z",
+      "checkedAt": "2026-12-31T21:27:15.040Z",
       "standings": [
         {
           "name": "NUOTO CATANIA",
@@ -735,7 +735,7 @@
       "group": "",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/756",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:40.253Z",
+      "checkedAt": "2026-12-31T21:27:15.040Z",
       "standings": [
         {
           "name": "C.C. ORTIGIA 1928",
@@ -862,7 +862,7 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/758",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:40.253Z",
+      "checkedAt": "2026-12-31T21:27:15.040Z",
       "standings": [
         {
           "name": "L'EKIPE ORIZZONTE",
@@ -1110,7 +1110,7 @@
       "group": "Girone B",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/759",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:40.253Z",
+      "checkedAt": "2026-12-31T21:27:15.040Z",
       "standings": [
         {
           "name": "OSSIDIANA",
@@ -1292,7 +1292,7 @@
       "group": "Girone C",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/760",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:40.253Z",
+      "checkedAt": "2026-12-31T21:27:15.040Z",
       "standings": [
         {
           "name": "AQUARIUS TP",
@@ -1474,7 +1474,7 @@
       "group": "Girone Unico",
       "sourceUrl": "https://www.finsicilia.it/pallanuoto/campionato/768",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:40.253Z",
+      "checkedAt": "2026-12-31T21:27:15.040Z",
       "standings": [],
       "fixtures": [
         {
@@ -1584,39 +1584,39 @@
   "attempts": {
     "sic-757": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:40.253Z"
+      "checkedAt": "2026-12-31T21:27:15.040Z"
     },
     "sic-765": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:40.253Z"
+      "checkedAt": "2026-12-31T21:27:15.040Z"
     },
     "sic-766": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:40.253Z"
+      "checkedAt": "2026-12-31T21:27:15.040Z"
     },
     "sic-755": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:40.253Z"
+      "checkedAt": "2026-12-31T21:27:15.040Z"
     },
     "sic-756": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:40.253Z"
+      "checkedAt": "2026-12-31T21:27:15.040Z"
     },
     "sic-758": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:40.253Z"
+      "checkedAt": "2026-12-31T21:27:15.040Z"
     },
     "sic-759": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:40.253Z"
+      "checkedAt": "2026-12-31T21:27:15.040Z"
     },
     "sic-760": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:40.253Z"
+      "checkedAt": "2026-12-31T21:27:15.040Z"
     },
     "sic-768": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:40.253Z"
+      "checkedAt": "2026-12-31T21:27:15.040Z"
     }
   }
 }

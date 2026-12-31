@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-31T14:32:02.085Z",
+  "checkedAt": "2026-12-31T21:29:39.609Z",
   "catalog": [
     {
       "id": "lig-juniores-18",
@@ -16,6 +16,39 @@
       "sharedRegions": [
         "Piemonte"
       ]
+    },
+    {
+      "id": "lig-gug-11-girone-bro",
+      "region": "Liguria",
+      "category": "u16-m",
+      "title": "Allievi Maschili 2a fase",
+      "phase": "",
+      "group": "Girone BRO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+BRO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-19-girone-bro",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone BRO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+BRO",
+      "informational": true,
+      "partialStandings": true
+    },
+    {
+      "id": "lig-gug-19-girone-oooo",
+      "region": "Liguria",
+      "category": "u14-m",
+      "title": "Ragazzi 2a Fase",
+      "phase": "",
+      "group": "Girone OOOO",
+      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+OOOO",
+      "informational": true,
+      "partialStandings": true
     },
     {
       "id": "lig-gug-23-unico",
@@ -49,17 +82,6 @@
       "sourceUrl": "https://www.gugliguria.it/jun-femm?view=campionato&id=14",
       "informational": true,
       "partialStandings": false
-    },
-    {
-      "id": "lig-gug-11-girone-bro",
-      "region": "Liguria",
-      "category": "u16-m",
-      "title": "Allievi Maschili 2a fase",
-      "phase": "",
-      "group": "Girone BRO",
-      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=11&fase_filtro=Girone+BRO",
-      "informational": true,
-      "partialStandings": true
     },
     {
       "id": "lig-gug-11-girone-o",
@@ -128,17 +150,6 @@
       "partialStandings": false
     },
     {
-      "id": "lig-gug-19-girone-bro",
-      "region": "Liguria",
-      "category": "u14-m",
-      "title": "Ragazzi 2a Fase",
-      "phase": "",
-      "group": "Girone BRO",
-      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+BRO",
-      "informational": true,
-      "partialStandings": true
-    },
-    {
       "id": "lig-gug-19-girone-o",
       "region": "Liguria",
       "category": "u14-m",
@@ -168,17 +179,6 @@
       "phase": "",
       "group": "Girone OOO",
       "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+OOO",
-      "informational": true,
-      "partialStandings": true
-    },
-    {
-      "id": "lig-gug-19-girone-oooo",
-      "region": "Liguria",
-      "category": "u14-m",
-      "title": "Ragazzi 2a Fase",
-      "phase": "",
-      "group": "Girone OOOO",
-      "sourceUrl": "https://www.gugliguria.it/?option=com_waterpolo&view=campionato&id=19&fase_filtro=Girone+OOOO",
       "informational": true,
       "partialStandings": true
     },
@@ -1828,7 +1828,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sc Quinto A",
@@ -1922,17 +1922,6 @@
         },
         {
           "round": "Turno 3",
-          "home": "Bogliasco 1951",
-          "away": "SC Quinto A",
-          "date": "22 novembre 2026",
-          "time": "15:30",
-          "venue": "Comunale Voltri, Genova",
-          "homeScore": 2,
-          "awayScore": 35,
-          "status": "Risultato pubblicato GUG"
-        },
-        {
-          "round": "Turno 3",
           "home": "Chiavari Nuoto",
           "away": "RN Arenzano",
           "date": "22 novembre 2026",
@@ -1940,6 +1929,17 @@
           "venue": "M. Ravera, Chiavari (GE)",
           "homeScore": 11,
           "awayScore": 10,
+          "status": "Risultato pubblicato GUG"
+        },
+        {
+          "round": "Turno 3",
+          "home": "Bogliasco 1951",
+          "away": "SC Quinto A",
+          "date": "22 novembre 2026",
+          "time": "15:30",
+          "venue": "Comunale Voltri, Genova",
+          "homeScore": 2,
+          "awayScore": 35,
           "status": "Risultato pubblicato GUG"
         }
       ]
@@ -1955,7 +1955,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Sori A",
@@ -2082,7 +2082,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Savona",
@@ -2820,7 +2820,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Pro Recco Waterpolo",
@@ -2947,7 +2947,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sc Quinto A",
@@ -3074,7 +3074,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Camogli A",
@@ -3328,7 +3328,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sori Pool Beach",
@@ -3510,7 +3510,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Sori A",
@@ -3615,7 +3615,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sc Quinto A",
@@ -3742,7 +3742,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rapallo Nuoto",
@@ -3869,7 +3869,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sori Pool Beach",
@@ -3996,7 +3996,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "An Brescia",
@@ -4123,7 +4123,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rapallo Pn",
@@ -4250,7 +4250,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sc Quinto",
@@ -4333,7 +4333,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Sori",
@@ -4416,7 +4416,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Pro Recco Waterpolo",
@@ -4499,7 +4499,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Arenzano",
@@ -4582,7 +4582,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Sori A",
@@ -4665,7 +4665,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sc Quinto A",
@@ -4792,7 +4792,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sportiva Sturla",
@@ -4919,7 +4919,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Arenzano",
@@ -5002,7 +5002,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Us. L. Locatelli",
@@ -5085,7 +5085,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [],
       "fixtures": [
         {
@@ -5123,7 +5123,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sc Quinto",
@@ -5206,7 +5206,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Camogli",
@@ -5289,7 +5289,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Chiavari Nuoto",
@@ -5372,7 +5372,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Sori",
@@ -5455,7 +5455,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Pro Recco Waterpolo",
@@ -5538,7 +5538,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Lavagna 90",
@@ -5665,7 +5665,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Pro Recco Waterpolo",
@@ -5748,7 +5748,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Bogliasco 1951 F",
@@ -5831,7 +5831,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sori Pool Beach F",
@@ -5914,7 +5914,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Sori A",
@@ -5997,7 +5997,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Lavagna 90",
@@ -6080,7 +6080,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sc Quinto B",
@@ -6163,7 +6163,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Rn Arenzano",
@@ -6246,7 +6246,7 @@
       "informational": true,
       "partialStandings": true,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Doria N. Loano",
@@ -6329,7 +6329,7 @@
       "informational": true,
       "partialStandings": false,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "WP Novara",
@@ -7446,7 +7446,7 @@
       "informational": true,
       "partialStandings": false,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Chiavari Nuoto",
@@ -7524,6 +7524,17 @@
           "won": 1,
           "drawn": 0,
           "lost": 2
+        },
+        {
+          "name": "Lerici Sport",
+          "points": 3,
+          "played": 2,
+          "goalsFor": 22,
+          "goalsAgainst": 29,
+          "goalDifference": -7,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1
         },
         {
           "name": "Venere Azzurra",
@@ -8178,7 +8189,7 @@
       "informational": true,
       "partialStandings": false,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Bogliasco 1951",
@@ -8591,7 +8602,7 @@
       "informational": true,
       "partialStandings": false,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "RN Sori A",
@@ -9004,7 +9015,7 @@
       "informational": true,
       "partialStandings": false,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "RN Camogli",
@@ -9417,7 +9428,7 @@
       "informational": true,
       "partialStandings": false,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Aquatica Torino",
@@ -9577,7 +9588,7 @@
       "informational": true,
       "partialStandings": false,
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "standings": [
         {
           "name": "Sori Pool Beach",
@@ -9755,15 +9766,15 @@
     },
     "lig-gug-23-unico": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-20-unico": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-14-unico": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-11-girone-bro": {
       "ok": true,
@@ -9771,27 +9782,27 @@
     },
     "lig-gug-11-girone-o": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-11-girone-oo": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-11-girone-ooo": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-21-unico": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-17-unico": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-27-unico": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-19-girone-bro": {
       "ok": true,
@@ -9799,152 +9810,153 @@
     },
     "lig-gug-19-girone-o": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-19-girone-oo": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-19-girone-ooo": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-19-girone-oooo": {
-      "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "ok": false,
+      "checkedAt": "2026-12-31T21:29:39.609Z",
+      "error": "Dati precedenti non preservati"
     },
     "lig-gug-22-girone-bro": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-22-girone-o": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-22-girone-oo": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-22-girone-ooo": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-25-unico": {
       "ok": false,
-      "checkedAt": "2026-12-31T14:32:02.085Z",
+      "checkedAt": "2026-12-31T21:29:39.609Z",
       "error": "Colonne classifica pos|squadra|pti|g|dr"
     },
     "lig-gug-24-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-24-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-24-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-10-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-10-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-10-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-10-girone-4": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-15-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-15-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-15-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-15-girone-4": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-15-girone-5": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-9-unico": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-8-unico": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-6-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-6-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-6-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-6-girone-4": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-6-girone-5": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-6-girone-6": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-12-girone-1": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-12-girone-2": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-12-girone-3": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-12-girone-4": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-12-girone-5": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-12-girone-6": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-12-girone-7": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     },
     "lig-gug-12-girone-8": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:32:02.085Z"
+      "checkedAt": "2026-12-31T21:29:39.609Z"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-31T14:29:24.719Z",
+  "checkedAt": "2026-12-31T21:26:59.071Z",
   "catalog": [
     {
       "id": "laz-cadetti-141",
@@ -374,7 +374,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-cadetti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:28:47.390Z",
+      "checkedAt": "2026-12-31T21:26:20.182Z",
       "standings": [
         {
           "name": "Villa Aurelia SC",
@@ -945,7 +945,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-juniores/",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:28:51.272Z",
+      "checkedAt": "2026-12-31T21:26:24.456Z",
       "standings": [
         {
           "name": "Team Centro Italia",
@@ -4196,7 +4196,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-allievi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:00.053Z",
+      "checkedAt": "2026-12-31T21:26:33.500Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -6781,7 +6781,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-ragazzi/",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:09.402Z",
+      "checkedAt": "2026-12-31T21:26:43.012Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -8387,7 +8387,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/pn-esordienti/",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:18.719Z",
+      "checkedAt": "2026-12-31T21:26:52.514Z",
       "standings": [
         {
           "name": "Olympic Roma",
@@ -9606,7 +9606,7 @@
       "group": "",
       "sourceUrl": "https://www.finlazio.it/reg-li-senior/",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:23.736Z",
+      "checkedAt": "2026-12-31T21:26:58.016Z",
       "standings": [
         {
           "name": "Aquademia",
@@ -11131,121 +11131,121 @@
       "ok": true
     },
     "laz-cadetti-142": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-102": {
       "ok": true
     },
     "laz-juniores-143": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-144": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-145": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-146": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-21": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-64": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-65": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-66": {
-      "ok": true
+      "ok": false
     },
     "laz-juniores-67": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-103": {
       "ok": true
     },
     "laz-allievi-105": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-106": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-107": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-108": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-134": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-135": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-136": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-634": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-635": {
-      "ok": true
+      "ok": false
     },
     "laz-allievi-637": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-104": {
       "ok": true
     },
     "laz-ragazzi-112": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-113": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-114": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-115": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-116": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-117": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-118": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-119": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-120": {
-      "ok": true
+      "ok": false
     },
     "laz-ragazzi-121": {
-      "ok": true
+      "ok": false
     },
     "laz-esordienti-126": {
       "ok": true
     },
     "laz-esordienti-127": {
-      "ok": true
+      "ok": false
     },
     "laz-esordienti-128": {
-      "ok": true
+      "ok": false
     },
     "laz-esordienti-129": {
-      "ok": true
+      "ok": false
     },
     "laz-senior-34": {
       "ok": true
     },
     "laz-senior-27": {
-      "ok": true
+      "ok": false
     }
   },
   "sections": {

@@ -30,7 +30,7 @@
       ],
       "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a1-femminile/2026-2027-pn-f/regular-season-pn-f-2026-2027.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:25:55.348Z",
+      "checkedAt": "2026-12-31T21:23:13.494Z",
       "standings": [
         {
           "teamId": "12853",
@@ -1278,7 +1278,7 @@
       ],
       "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a2-maschile/2026-2027-a2m/pn-a2-m-regular-season-2026-2027/a2m-girone-nord-2026-2027.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:26:16.334Z",
+      "checkedAt": "2026-12-31T21:23:34.084Z",
       "standings": [
         {
           "teamId": "12872",
@@ -3048,7 +3048,7 @@
       ],
       "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a2-femminile/2026-2027-a2f/pn-a2-f-regular-season-2026-2027/girone-nord-a2f-2026-2027.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:26:30.583Z",
+      "checkedAt": "2026-12-31T21:23:48.030Z",
       "standings": [
         {
           "teamId": "13163",
@@ -3862,7 +3862,7 @@
       ],
       "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a2-maschile/2026-2027-a2m/pn-a2-m-regular-season-2026-2027/a2m-girone-sud-2026-2027.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:26:51.424Z",
+      "checkedAt": "2026-12-31T21:24:08.918Z",
       "standings": [
         {
           "teamId": "12886",
@@ -5632,7 +5632,7 @@
       ],
       "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-a2-femminile/2026-2027-a2f/pn-a2-f-regular-season-2026-2027/girone-sud-a2f-2026-2027.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:27:04.739Z",
+      "checkedAt": "2026-12-31T21:24:23.325Z",
       "standings": [
         {
           "teamId": "13155",
@@ -6442,7 +6442,7 @@
       ],
       "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-b-maschile/pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027-girone-1.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:27:21.664Z",
+      "checkedAt": "2026-12-31T21:24:41.110Z",
       "standings": [
         {
           "teamId": "13288",
@@ -7686,7 +7686,7 @@
       ],
       "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-b-maschile/pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027-girone-2.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:27:38.650Z",
+      "checkedAt": "2026-12-31T21:24:58.540Z",
       "standings": [
         {
           "teamId": "13308",
@@ -8930,7 +8930,7 @@
       ],
       "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-b-maschile/pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027-girone-3.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:27:55.620Z",
+      "checkedAt": "2026-12-31T21:25:15.792Z",
       "standings": [
         {
           "teamId": "13317",
@@ -10174,7 +10174,7 @@
       ],
       "sourceUrl": "https://www.federnuoto.it/home/pallanuoto/campionato-b-maschile/pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027/regular-season-pn-m-b-2026-2027-girone-4.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:28:13.066Z",
+      "checkedAt": "2026-12-31T21:25:32.942Z",
       "standings": [
         {
           "teamId": "13330",
@@ -11393,41 +11393,41 @@
   },
   "attempts": {
     "a1f": {
-      "at": "2026-12-31T14:25:55.348Z",
+      "at": "2026-12-31T21:23:13.494Z",
       "ok": true
     },
     "a2m-nord": {
-      "at": "2026-12-31T14:26:16.335Z",
+      "at": "2026-12-31T21:23:34.084Z",
       "ok": true
     },
     "a2f-nord": {
-      "at": "2026-12-31T14:26:30.583Z",
+      "at": "2026-12-31T21:23:48.030Z",
       "ok": true
     },
     "a2m-sud": {
-      "at": "2026-12-31T14:26:51.424Z",
+      "at": "2026-12-31T21:24:08.919Z",
       "ok": true
     },
     "a2f-sud": {
-      "at": "2026-12-31T14:27:04.739Z",
+      "at": "2026-12-31T21:24:23.325Z",
       "ok": true
     },
     "bm-1": {
-      "at": "2026-12-31T14:27:21.665Z",
+      "at": "2026-12-31T21:24:41.110Z",
       "ok": true
     },
     "bm-2": {
-      "at": "2026-12-31T14:27:38.650Z",
+      "at": "2026-12-31T21:24:58.541Z",
       "ok": true
     },
     "bm-3": {
-      "at": "2026-12-31T14:27:55.620Z",
+      "at": "2026-12-31T21:25:15.792Z",
       "ok": true
     },
     "bm-4": {
-      "at": "2026-12-31T14:28:13.066Z",
+      "at": "2026-12-31T21:25:32.942Z",
       "ok": true
     }
   },
-  "checkedAt": "2026-12-31T14:28:13.567Z"
+  "checkedAt": "2026-12-31T21:25:33.443Z"
 }

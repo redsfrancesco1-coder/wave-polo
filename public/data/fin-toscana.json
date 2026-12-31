@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-31T14:29:47.983Z",
+  "checkedAt": "2026-12-31T21:27:24.243Z",
   "catalog": [
     {
       "id": "tos-ragazzi-181",
@@ -102,7 +102,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-cat-Ragazzi/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:47.983Z",
+      "checkedAt": "2026-12-31T21:27:24.243Z",
       "standings": [
         {
           "name": "Aquatempra",
@@ -596,7 +596,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-Femminili/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:47.983Z",
+      "checkedAt": "2026-12-31T21:27:24.243Z",
       "standings": [
         {
           "name": "RN Florentia",
@@ -788,7 +788,7 @@
       "group": "",
       "sourceUrl": "https://ac.1x2db.it/framer/fintos-cat-Allievi/frame.html",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T14:29:47.983Z",
+      "checkedAt": "2026-12-31T21:27:24.243Z",
       "standings": [
         {
           "name": "RN Florentia A",
@@ -3206,39 +3206,39 @@
   "attempts": {
     "tos-ragazzi-181": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:47.983Z"
+      "checkedAt": "2026-12-31T21:27:24.243Z"
     },
     "tos-ragazzi-182": {
       "ok": false,
-      "checkedAt": "2026-12-31T14:29:47.983Z",
+      "checkedAt": "2026-12-31T21:27:24.243Z",
       "error": "page.waitForFunction: Timeout 25000ms exceeded."
     },
     "tos-femminili-188": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:47.983Z"
+      "checkedAt": "2026-12-31T21:27:24.243Z"
     },
     "tos-allievi-176": {
       "ok": true,
-      "checkedAt": "2026-12-31T14:29:47.983Z"
+      "checkedAt": "2026-12-31T21:27:24.243Z"
     },
     "tos-femminili-189": {
       "ok": false,
-      "checkedAt": "2026-12-31T14:29:47.983Z",
+      "checkedAt": "2026-12-31T21:27:24.243Z",
       "error": "page.waitForFunction: Timeout 25000ms exceeded."
     },
     "tos-allievi-177": {
       "ok": false,
-      "checkedAt": "2026-12-31T14:29:47.983Z",
+      "checkedAt": "2026-12-31T21:27:24.243Z",
       "error": "page.waitForFunction: Timeout 25000ms exceeded."
     },
     "tos-senior-4": {
       "ok": false,
-      "checkedAt": "2026-12-31T14:29:47.983Z",
+      "checkedAt": "2026-12-31T21:27:24.243Z",
       "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Seleziona Campionato', exact: true })\n"
     },
     "tos-bf-3": {
       "ok": false,
-      "checkedAt": "2026-12-31T14:29:47.983Z",
+      "checkedAt": "2026-12-31T21:27:24.243Z",
       "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('link', { name: 'Seleziona Campionato', exact: true })\n"
     },
     "tos-junb-boll": {
