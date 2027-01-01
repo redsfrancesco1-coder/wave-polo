@@ -1140,7 +1140,7 @@
   "attempts": {
     "sar-senior-28": {
       "ok": false,
-      "checkedAt": "2026-12-31T21:27:24.243Z",
+      "checkedAt": "2027-01-01T06:49:12.398Z",
       "error": "page.waitForFunction: Timeout 25000ms exceeded."
     }
   }

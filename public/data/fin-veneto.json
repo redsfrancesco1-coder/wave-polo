@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "season": "2026/27",
-  "checkedAt": "2026-12-31T21:26:59.222Z",
+  "checkedAt": "2027-01-01T06:48:48.877Z",
   "catalog": [
     {
       "id": "ven-605",
@@ -218,7 +218,7 @@
       "group": "Girone unico",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=605",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "US TRIESTINA NUOTO",
@@ -733,7 +733,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=606",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "NEO RN VERONA",
@@ -863,7 +863,7 @@
       "group": "Girone 2",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=607",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "SL PREGANZIOL",
@@ -993,7 +993,7 @@
       "group": "Girone 3",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=608",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "ASD MESTRINA NUOTO",
@@ -1123,7 +1123,7 @@
       "group": "Girone 4",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=609",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "TEAM SPORT ISOLA",
@@ -1253,7 +1253,7 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=610",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "RANGERS PN VICENZA",
@@ -1669,7 +1669,7 @@
       "group": "Girone B",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=611",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "SPORTIVAMENTE BL",
@@ -2085,7 +2085,7 @@
       "group": "Girone 2",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=614",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "CS PLEBISCITO",
@@ -2204,7 +2204,7 @@
       "group": "Girone A",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=612",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "NEO RN VERONA",
@@ -2928,7 +2928,7 @@
       "group": "Girone B",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=613",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "SL PREGANZIOL",
@@ -3652,7 +3652,7 @@
       "group": "Girone 2",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=615",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "COMO NUOTO",
@@ -4772,7 +4772,7 @@
       "group": "Girone 1",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=600",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "CSS VR",
@@ -4858,7 +4858,7 @@
       "group": "Girone 2",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=601",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "ASD MESTRINA NUOTO",
@@ -4944,7 +4944,7 @@
       "group": "Girone 3",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=602",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "TEAM SPORT ISOLA",
@@ -5030,7 +5030,7 @@
       "group": "Girone 4",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=603",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "ASD BOLZANO NUOTO",
@@ -5116,7 +5116,7 @@
       "group": "Girone 7",
       "sourceUrl": "https://www.finveneto.org/pallanuoto_schedacampionato.php?id_campionato=604",
       "season": "2026/27",
-      "checkedAt": "2026-12-31T21:26:59.222Z",
+      "checkedAt": "2027-01-01T06:48:48.877Z",
       "standings": [
         {
           "name": "PN TRIESTE",
@@ -5193,67 +5193,67 @@
   "attempts": {
     "ven-605": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-606": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-607": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-608": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-609": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-610": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-611": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-614": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-612": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-613": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-615": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-600": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-601": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-602": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-603": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     },
     "ven-604": {
       "ok": true,
-      "checkedAt": "2026-12-31T21:26:59.222Z"
+      "checkedAt": "2027-01-01T06:48:48.877Z"
     }
   }
 }
